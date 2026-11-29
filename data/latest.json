@@ -1,233 +1,554 @@
 {
- "updated": "2026-11-29T02:18:00+09:00",
+ "updated": "2026-11-29T10:45:00+09:00",
  "countries": {
   "korea": {
    "items": [
     {
-     "id": "cosmetic-surgery-fake-reviews-hacked-accounts-nov-28-2026",
-     "field": "culture",
-     "scores": [
-      8,
-      7,
-      9,
-      6
-     ],
-     "youth": false,
-     "links": [
-      {
-       "p": "naver",
-       "q": "성형 후기 조작"
-      },
-      {
-       "p": "th",
-       "q": "성형 후기 조작"
-      }
-     ],
-     "source": {
-      "name": "SBS 11/28",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868075"
-     },
-     "text": {
-      "ko": {
-       "title": "성형 후기 조작 병원 적발…이 대통령 \"중대 불법행위\"",
-       "summary": "경찰이 해킹한 SNS 계정으로 환자 후기를 꾸민 성형외과와 광고업체 관계자를 검찰에 넘겼다. 이재명 대통령은 28일 \"엄정 대응\"을 밝혔다.",
-       "body": []
-      },
-      "en": {
-       "title": "Cosmetic surgery clinics busted for faking patient reviews; President Lee calls it a 'serious offense'",
-       "summary": "Police referred to prosecutors staff of a plastic surgery clinic and an ad agency who fabricated patient reviews using hacked social media accounts. President Lee Jae-myung vowed a stern response on the 28th.",
-       "body": []
-      },
-      "ja": {
-       "title": "美容整形クリニックの口コミ捏造を摘発 李大統領「重大な不法行為」",
-       "summary": "警察は、乗っ取ったSNSアカウントで患者の口コミを偽造していた美容外科と広告会社の関係者を検察に送致した。李在明大統領は28日、「厳正に対処する」と述べた。",
-       "body": []
-      },
-      "zh": {
-       "title": "整形医院伪造患者评价被查处 李在明称“严重违法行为”",
-       "summary": "警方以盗用黑客入侵的社交媒体账号伪造患者评价为由,将整形外科医院及广告公司相关人员移送检方。总统李在明28日表示将“严厉处理”。",
-       "body": []
-      }
-     }
-    },
-    {
-     "id": "college-essay-exam-ai-cheating-gown-nov-28-2026",
-     "field": "culture",
-     "scores": [
-      7,
-      7,
-      9,
-      6
-     ],
-     "youth": false,
-     "links": [
-      {
-       "p": "naver",
-       "q": "AI 커닝 논술"
-      },
-      {
-       "p": "th",
-       "q": "논술 AI 커닝"
-      }
-     ],
-     "source": {
-      "name": "연합뉴스 11/28",
-      "url": "https://www.yna.co.kr/view/AKR20261128040851051"
-     },
-     "text": {
-      "ko": {
-       "title": "'AI 커닝' 막으려 보안 강화한 부산대 논술…전자기기 2건 적발",
-       "summary": "부산대가 28일 2027학년도 수시 논술에서 AI 부정행위를 막으려 강도 높은 보안 조치를 시행했고 전자기기 2건이 적발됐다. 지원자는 1만291명이다.",
-       "body": []
-      },
-      "en": {
-       "title": "Pusan National University tightens security against AI cheating at essay exam; 2 electronic devices caught",
-       "summary": "Pusan National University imposed strict security measures on the 28th to prevent AI-assisted cheating at its 2027 early-admission essay exam, and two electronic devices were caught. There were 10,291 applicants.",
-       "body": []
-      },
-      "ja": {
-       "title": "「AIカンニング」防止で警備強化の釜山大論述試験 電子機器2件を摘発",
-       "summary": "釜山大学は28日、2027年度の随時募集の論述試験でAIによる不正を防ぐため厳重な警備態勢を敷き、電子機器2件が見つかった。志願者は1万291人。",
-       "body": []
-      },
-      "zh": {
-       "title": "釜山大学论述考试加强防“AI作弊”措施 查获2件电子设备",
-       "summary": "釜山大学28日在2027学年度提前批论述考试中采取严格安保措施防范AI作弊,共查获2件电子设备。报考人数为1万291人。",
-       "body": []
-      }
-     }
-    },
-    {
-     "id": "taiwan-local-elections-nov-28-2026-taipei-mayor-race",
+     "id": "kim-jong-un-china-visit-ahead-of-xi-us-trip-nov-27-2026",
      "field": "politics",
      "scores": [
       8,
       8,
-      10,
+      9,
       7
      ],
      "youth": false,
      "links": [
       {
        "p": "naver",
-       "q": "대만 지방선거"
+       "q": "북중 정상회담"
       },
       {
-       "p": "x",
-       "q": "대만 지방선거"
+       "p": "th",
+       "q": "김정은 방중"
       }
      ],
      "source": {
-      "name": "Al Jazeera 11/28",
-      "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+      "name": "연합뉴스 11/29",
+      "url": "https://www.yna.co.kr/view/AKR20261129012151073"
      },
      "text": {
       "ko": {
-       "title": "대만 지방선거 국민당 11곳·민진당 10곳…타이베이는 장완안 재선",
-       "summary": "28일 대만 통합지방선거에서 제1야당 국민당이 타이베이를 지켰고 연합뉴스는 국민당 11곳, 민진당 10곳 승리로 집계했다. 결과는 2028년 총통 선거의 전초전으로 읽힌다.",
+       "title": "12월 초 북중 정상회담 가능성…단둥 철교 가림막·호텔 예약 중단",
+       "summary": "교도통신이 김정은·시진핑 정상회담이 다음 달 초순 중국에서 열리는 방안이 부상했다고 보도했다. 단둥 압록강철교 주변에 가림막이 설치되고 인근 호텔 예약이 막히는 등 사전 준비로 볼 만한 움직임이 포착됐다.",
        "body": [
-        "대만에서 28일 통합지방선거가 치러졌다. 약 1만1천 개 자리를 뽑았으며, 국민당 소속 장완안 현 시장이 타이베이 시장에 재선했다. 알자지라는 두 자릿수 격차였고 민진당 후보가 패배를 인정했다고 전했다. 연합뉴스는 국민당이 11곳, 민진당이 10곳을 차지했다고 집계했다.",
-        "타이베이는 민진당이 총력전을 편 격전지였고, 선거 막바지 민진당 후보에 대한 지지가 예상보다 높았다는 보도도 나왔다. 중국이 대만에 대한 영유권을 주장하는 만큼 국제 언론이 결과를 주시했다. 쟁점은 교통·보육·환경 등 생활 문제 중심이었다.",
-        "SCMP는 국민당이 타이베이와 신베이를 지켰지만 타이중에서는 졌다고 전했다. 알자지라는 민진당이 타이중·타이난·가오슝을 가져갈 것으로 내다봤다. 결과가 엇갈려 양당 모두 승리를 주장할 여지가 있다.",
-        "이번 결과는 2028년 총통 선거 구도에 영향을 줄 전망이다. 알자지라는 라이칭더 총통이 재선에 나설 것으로 보이고, 루슈옌 타이중 시장이 국민당 총통 후보로 거론된다고 전했다. 최종 개표 결과와 각 당의 평가가 이어질 것이다."
+        "교도통신은 29일 외교 소식통을 인용해 김정은 국무위원장과 시진핑 국가주석이 다음 달 초순께 중국에서 정상회담을 갖는 방안이 부상하고 있다고 보도했다. 김 위원장이 중국 내 여러 도시를 방문하는 방향으로 검토가 진행 중이라고 전했다.",
+        "연합뉴스에 따르면 28일 밤 단둥 압록강철교 주변에 공사용 가림막이 설치됐는데 27일 오전까지는 없던 시설이다. 철교를 바라보는 중롄호텔은 28일 오후부터 다음 달 4일까지 객실 예약이 불가능하다. 지난해 9월 김 위원장 방중 때도 철로 주변에 가림막이 설치된 전례가 있다.",
+        "국가정보원은 연합뉴스 질의에 \"여러 동향을 주시 중\"이라고 밝혔다. 청와대는 시 주석이 APEC 한중 정상회담에서 방중 가능성을 언급했다는 보도에 \"보도된 취지와 같은 언급은 없었다\"면서도 북중 관계 동향을 예의주시한다고 했다. 호텔 측은 연합뉴스에 \"단체 예약으로 만실\"이라고 답했다.",
+        "성사되면 지난 6월 시 주석의 방북 이후 첫 북중 정상회담이 된다. 트럼프 대통령과 시 주석은 다음 달 14~15일 미국 플로리다 G20 정상회의를 계기로 다시 만날 가능성이 있어, 두 정상이 북미회담 여부 등 대미 전략을 논의할지 주목된다."
        ]
       },
       "en": {
-       "title": "Taiwan local elections: KMT wins 11, DPP 10; Chiang Wan-an re-elected Taipei mayor",
-       "summary": "In Taiwan's local elections on the 28th, the main opposition Kuomintang held Taipei, and Yonhap tallied 11 wins for the KMT and 10 for the DPP. The results are seen as a preview of the 2028 presidential race.",
+       "title": "Kim–Xi summit possible in early December as Dandong bridge screened off, hotel bookings halted",
+       "summary": "Kyodo News reports that a Kim Jong Un–Xi Jinping summit in China in early next month is being floated. Screens have gone up around the Yalu River bridge at Dandong and nearby hotel bookings are blocked, moves that look like advance preparations.",
        "body": [
-        "Taiwan held its unified local elections on the 28th, filling about 11,000 posts. Incumbent Kuomintang mayor Chiang Wan-an was re-elected in Taipei. Al Jazeera reported a double-digit margin and said the Democratic Progressive Party candidate conceded. Yonhap tallied 11 wins for the KMT and 10 for the DPP.",
-        "Taipei was a battleground where the DPP campaigned hard, and some reports said support for its candidate was higher than expected late in the race. With China claiming sovereignty over Taiwan, the international press watched the outcome closely. The campaign focused on everyday issues such as transport, child care and the environment.",
-        "The South China Morning Post reported that the KMT held Taipei and New Taipei but lost Taichung. Al Jazeera expected the DPP to take Taichung, Tainan and Kaohsiung. With mixed results, both parties can claim victory.",
-        "The outcome is expected to shape the 2028 presidential race. Al Jazeera said President Lai Ching-te is likely to seek re-election, and Taichung Mayor Lu Shiow-yen is mentioned as a possible KMT presidential candidate. Final counts and party assessments are expected to follow."
+        "Citing diplomatic sources, Kyodo News reported on the 29th that a summit between North Korean leader Kim Jong Un and Chinese President Xi Jinping in China around early December is emerging as an option. Kim is said to be considering a trip that would take him to several Chinese cities.",
+        "According to Yonhap, construction screens were put up around the Yalu River bridge in Dandong on the night of the 28th; they were not there as of the morning of the 27th. The Zhonglian Hotel, which overlooks the bridge, has no rooms available from the afternoon of the 28th through the 4th of next month. Screens were also set up along the railway when Kim visited China in September last year.",
+        "Asked by Yonhap, South Korea's National Intelligence Service said it is \"monitoring a range of developments.\" The presidential office said no remarks like those reported had been made, in response to reports that Xi mentioned a possible visit to China at the APEC South Korea–China summit, but added that it is closely watching North Korea–China developments. A hotel representative told Yonhap the property was \"full with group bookings.\"",
+        "If it goes ahead, it would be the first North Korea–China summit since Xi's visit to Pyongyang in June. President Trump and Xi may meet again on the sidelines of the G20 summit in Florida on December 14–15, so attention is on whether the two leaders will discuss their US strategy, including whether to pursue a North Korea–US summit."
        ]
       },
       "ja": {
-       "title": "台湾統一地方選、国民党11・民進党10 台北は蔣万安氏が再選",
-       "summary": "28日投開票の台湾統一地方選で、最大野党の国民党が台北市を守った。聯合ニュースは国民党11、民進党10の勝利と集計。2028年総統選の前哨戦と受け止められている。",
+       "title": "12月初めに中朝首脳会談の可能性　丹東の鉄橋に目隠し、ホテル予約も停止",
+       "summary": "共同通信は、金正恩氏と習近平氏の首脳会談が来月上旬に中国で開かれる案が浮上していると報じた。丹東の鴨緑江鉄橋周辺には目隠しの囲いが設置され、近くのホテルの予約も止まっており、事前準備とみられる動きが確認された。",
        "body": [
-        "台湾で28日、統一地方選が行われた。約1万1000の議席・首長ポストが争われ、国民党所属の蔣万安市長が台北市長に再選された。アルジャジーラは2桁の大差だったと伝え、民進党候補は敗北を認めた。聯合ニュースは国民党が11、民進党が10を獲得したと集計した。",
-        "台北は民進党が総力戦を展開した激戦区で、終盤には同党候補への支持が予想以上に高かったとの報道もあった。中国が台湾の領有権を主張していることから、国際メディアも結果に注目した。争点は交通、保育、環境など生活に身近な問題が中心だった。",
-        "サウス・チャイナ・モーニング・ポストは、国民党が台北と新北を守ったものの台中では敗れたと報じた。アルジャジーラは民進党が台中、台南、高雄を取ると予測していた。結果がまちまちのため、両党とも勝利を主張できる余地がある。",
-        "今回の結果は2028年総統選の構図に影響を与えるとみられる。アルジャジーラは、頼清徳総統が再選を目指す見通しで、盧秀燕台中市長が国民党の総統候補に取り沙汰されていると伝えた。今後、最終開票結果と各党の総括が出そろう見込みだ。"
+        "共同通信は29日、外交筋の話として、金正恩朝鮮労働党総書記（国務委員長）と習近平国家主席が来月上旬ごろ中国で首脳会談を行う案が浮上していると報じた。金氏が中国国内の複数の都市を訪れる方向で検討が進んでいるという。",
+        "聯合ニュースによると、28日夜、丹東の鴨緑江鉄橋周辺に工事用の囲いが設置された。27日午前まではなかったものだ。鉄橋を望む中聯ホテルは、28日午後から来月4日まで客室の予約ができない。昨年9月の金氏の訪中時にも、線路沿いに囲いが設置された前例がある。",
+        "韓国国家情報院は聯合ニュースの問い合わせに「さまざまな動向を注視している」と答えた。大統領府は、習氏がAPECでの韓中首脳会談で訪中の可能性に言及したとの報道について「報じられたような発言はなかった」としつつ、中朝関係の動向を注視するとした。ホテル側は聯合ニュースに「団体予約で満室」と答えた。",
+        "実現すれば、6月の習氏の訪朝以来、初の中朝首脳会談となる。トランプ大統領と習氏は来月14～15日に米フロリダ州で開かれるG20首脳会議の場で再び会談する可能性があり、両首脳が米朝会談の是非など対米戦略を協議するかが注目される。"
        ]
       },
       "zh": {
-       "title": "台湾“九合一”选举:国民党赢11席、民进党10席 蒋万安连任台北市长",
-       "summary": "28日台湾“九合一”地方选举中,最大在野党国民党守住台北。韩联社统计国民党11席、民进党10席。结果被视为2028年“总统”选举的前哨战。",
+       "title": "朝中首脑会晤或于12月初举行　丹东铁桥现围挡、酒店停止预订",
+       "summary": "共同社报道称，金正恩与习近平的首脑会晤有望下月上旬在中国举行。丹东鸭绿江铁桥周边已设置围挡，附近酒店也停止接受预订，出现了疑似事前准备的迹象。",
        "body": [
-        "台湾28日举行“九合一”地方选举,约1.1万个职位待选,国民党籍现任市长蒋万安成功连任台北市长。半岛电视台称双方差距达两位数,民进党候选人已认败。韩联社统计国民党赢得11席,民进党10席。",
-        "台北是民进党全力争夺的激战区,也有报道称选战后期民进党候选人的支持度高于预期。由于中国主张对台湾拥有主权,国际媒体高度关注选举结果。选战议题主要围绕交通、托育、环保等民生问题。",
-        "《南华早报》报道,国民党守住台北和新北,但在台中失利。半岛电视台预计民进党将拿下台中、台南和高雄。结果互有胜负,两党都有理由宣称获胜。",
-        "此次结果预计将影响2028年“总统”选举的格局。半岛电视台称,赖清德预计将寻求连任,台中市长卢秀燕被视为国民党可能的“总统”人选。最终计票结果和各党的检讨随后将陆续公布。"
+        "共同社29日援引外交消息人士的话报道称，朝鲜国务委员长金正恩与中国国家主席习近平有望于下月上旬前后在中国举行首脑会晤。据称，金正恩正考虑访问中国多个城市。",
+        "据韩联社报道，28日晚丹东鸭绿江铁桥周边设置了施工围挡，而27日上午还没有。可远眺铁桥的中联酒店从28日下午起至下月4日无法预订客房。去年9月金正恩访华时，铁路沿线也曾设置围挡。",
+        "韩国国家情报院回应韩联社询问时表示“正在关注各种动向”。针对习近平在APEC韩中首脑会晤上提及可能访韩的报道，青瓦台称“并无报道所述的表态”，同时表示将密切关注朝中关系动向。酒店方面向韩联社表示“因团体预订已满房”。",
+        "若会晤成行，将是6月习近平访朝以来朝中首次首脑会晤。特朗普总统与习近平有可能在下月14日至15日于美国佛罗里达州举行的G20峰会期间再次会面，外界关注两国领导人是否会讨论是否举行朝美会谈等对美战略。"
        ]
+      }
+     }
+    },
+    {
+     "id": "chief-justice-impeachment-judges-council-nov-30-2026",
+     "field": "politics",
+     "scores": [
+      8,
+      8,
+      9,
+      7
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "조희대 탄핵"
+      },
+      {
+       "p": "th",
+       "q": "조희대 탄핵"
+      }
+     ],
+     "source": {
+      "name": "연합뉴스 11/28",
+      "url": "https://www.yna.co.kr/view/AKR20261128030400004"
+     },
+     "text": {
+      "ko": {
+       "title": "조희대 대법원장 탄핵 추진 속 30일 전국법관대표회의…입장 낼까",
+       "summary": "더불어민주당이 조희대 대법원장 탄핵 추진을 당론으로 채택한 가운데 전국법관대표회의가 30일 앞당겨 열린다. 창원지법 판사들이 먼저 우려를 표명해 법원 내부 분위기에 관심이 쏠린다.",
+       "body": [
+        "전국법관대표회의는 30일 오전 10시 경기 고양시 사법연수원에서 올해 하반기 정기회의를 연다. 당초 12월 7일로 잡혀 있었으나 법관들의 의견에 따라 일주일 앞당겨졌다. 19일 대법원 전원합의체가 한덕수 전 총리의 12·3 계엄 관련 내란 혐의 사건을 일부 무죄 취지로 파기환송했고, 민주당은 이튿날 조 대법원장 탄핵 추진을 당론으로 채택했다.",
+        "정치적으로 민감한 사안에 신중했던 일선 판사들이 이례적으로 목소리를 냈다는 점이 화제다. 회의 의장인 강동원 서울가정법원 부장판사는 22일 법원 내부망에 \"탄핵 소추는 도를 넘어선 것\"이라는 글을 올렸다. 창원지법 판사들은 25일 판사회의에서 \"재판을 이유로 한 법관 탄핵 등 헌법질서를 위태롭게 하는 시도에 깊은 우려를 표한다\"는 입장을 채택했다.",
+        "서울중앙지법 법관 대표 이호선 판사는 \"정치권은 사법부 독립에 대한 위협을 즉시 중단하라\"는 취지의 안건을 제안했다. 정용신 부장판사는 탄핵 추진 중단을 직접 요구하는 안건을 내겠다고 했다. 이 안건들은 사전 상정된 4건과 별도로 현장에서 발의될 전망이다.",
+        "연합뉴스는 이번 회의가 판사들의 대응 수위를 가를 분수령이 될 것으로 전했다. 한편 민주당은 탄핵소추안의 연내 처리를 목표로 하고 있고, 이르면 정기국회 마지막 날인 12월 9일 본회의에서 처리를 시도할 수 있다는 관측이 나온다. 국민의힘은 탄핵안이 발의되면 국회 전면 보이콧을 검토하겠다는 입장이다."
+       ]
+      },
+      "en": {
+       "title": "As Democrats push to impeach Chief Justice Jo Hee-de, judges' representative council meets on the 30th — will it issue a statement?",
+       "summary": "With the Democratic Party adopting the impeachment of Chief Justice Jo Hee-de as party policy, the National Council of Judges' Representatives has been moved up to the 30th. Judges at the Changwon District Court spoke out first, drawing attention to the mood inside the judiciary.",
+       "body": [
+        "The National Council of Judges' Representatives will hold its regular second-half meeting at 10 a.m. on the 30th at the Judicial Research and Training Institute in Goyang, Gyeonggi Province. It was originally scheduled for December 7 but was moved up a week at judges' request. On the 19th, the Supreme Court's full bench sent back part of former Prime Minister Han Duck-soo's insurrection case over the December 3 martial law for retrial, with a partial acquittal in mind, and the next day the Democratic Party adopted the impeachment of Chief Justice Jo as party policy.",
+        "Front-line judges, who are usually cautious on politically sensitive matters, have unusually spoken out. Kang Dong-won, chief judge of the Seoul Family Court and chair of the council, posted on the court's internal network on the 22nd that \"the impeachment move has gone too far.\" On the 25th, judges at the Changwon District Court adopted a position at a judges' meeting saying they \"deeply regret attempts that endanger the constitutional order, such as impeaching a judge over a ruling.\"",
+        "Lee Ho-sun, a representative from the Seoul Central District Court, proposed an agenda item calling on politicians to \"immediately stop threatening judicial independence.\" Chief Judge Jung Yong-shin said he would bring an item directly demanding that the impeachment push be halted. These items are expected to be put forward on the floor, separate from the four items already filed.",
+        "Yonhap said the meeting could set the level of the judges' response. Meanwhile, the Democratic Party aims to pass the impeachment motion within the year, and some expect it could try to do so at the plenary session on December 9, the last day of the regular National Assembly session. The People Power Party says it will consider a full boycott of the Assembly if the motion is submitted."
+       ]
+      },
+      "ja": {
+       "title": "民主党が趙大法院長の弾劾を推進、30日に全国法官代表会議　声明を出すか",
+       "summary": "共に民主党が趙喜大（チョ・ヒデ）大法院長の弾劾推進を党論として決めるなか、全国法官代表会議が30日に前倒しで開かれる。昌原地裁の裁判官らが先に懸念を表明しており、裁判所内部の空気に関心が集まっている。",
+       "body": [
+        "全国法官代表会議は30日午前10時、京畿道高陽市の司法研修院で今年下半期の定例会議を開く。当初は12月7日の予定だったが、裁判官らの意見で1週間前倒しとなった。19日に大法院の全員合議体が、韓悳洙（ハン・ドクス）元首相の12・3戒厳をめぐる内乱容疑事件を一部無罪の趣旨で破棄差し戻しにし、民主党は翌20日に趙大法院長の弾劾推進を党論として採択した。",
+        "政治的に敏感な問題には慎重だった現場の裁判官らが、異例の声を上げたことが話題だ。会議の議長を務める姜東元（カン・ドンウォン）ソウル家庭裁判所部長判事は22日、裁判所内部ネットワークに「弾劾訴追は度を越している」と投稿した。昌原地裁の裁判官らは25日の裁判官会議で「裁判を理由とした裁判官の弾劾など、憲法秩序を危うくする試みに深い懸念を表明する」との立場を採択した。",
+        "ソウル中央地裁の法官代表である李昊善（イ・ホソン）判事は「政界は司法の独立への脅威を直ちにやめよ」との趣旨の議案を提案した。鄭溶信（チョン・ヨンシン）部長判事は弾劾推進の中止を直接求める議案を出すと述べた。これらの議案は、事前に上程された4件とは別に、当日会場で発議される見通しだ。",
+        "聯合ニュースは、今回の会議が裁判官らの対応の強さを左右する分水嶺になると伝えた。一方、民主党は弾劾訴追案の年内処理を目指しており、早ければ定期国会最終日の12月9日の本会議で処理を試みる可能性があるとの見方が出ている。国民の力は、弾劾案が発議されれば国会の全面ボイコットを検討するとの立場だ。"
+       ]
+      },
+      "zh": {
+       "title": "共同民主党推动弹劾赵熙大首席大法官，全国法官代表会议30日召开，是否表态受关注",
+       "summary": "共同民主党已将弹劾赵熙大首席大法官定为党论，全国法官代表会议因此提前至30日召开。昌原地方法院的法官已率先表达担忧，法院内部的氛围备受关注。",
+       "body": [
+        "全国法官代表会议将于30日上午10时在京畿道高阳市的司法研修院召开今年下半年例会。会议原定12月7日举行，应法官们的意见提前了一周。19日，大法院全员合议庭就前总理韩德洙涉及12·3戒严的内乱嫌疑案作出部分无罪、发回重审的裁决，民主党次日便将弹劾赵首席大法官定为党论。",
+        "平时对政治敏感问题持谨慎态度的一线法官此次罕见发声，成为话题。担任会议议长的首尔家庭法院部长法官姜东元22日在法院内网发帖称“弹劾追诉已经过分”。昌原地方法院的法官们25日在法官会议上通过立场，表示“对以裁判为由弹劾法官等危及宪法秩序的企图深表忧虑”。",
+        "首尔中央地方法院法官代表李昊善提出议案，主张“政界应立即停止对司法独立的威胁”。郑溶信部长法官表示，将直接提出要求停止推动弹劾的议案。这些议案预计将与事先上报的4项议案分开，在会场当场提出。",
+        "韩联社称，此次会议将成为决定法官们应对力度的分水岭。另一方面，民主党力争年内处理弹劾追诉案，有观点认为最早可能在例行国会最后一天12月9日的全体会议上尝试表决。国民力量党表示，一旦弹劾案提出，将考虑全面抵制国会。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "future-response-fund-162tn-30pct-spending-nov-27-2026",
+     "field": "politics",
+     "scores": [
+      7,
+      8,
+      9,
+      7
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "미래대응기금"
+      },
+      {
+       "p": "th",
+       "q": "예산안 처리"
+      }
+     ],
+     "source": {
+      "name": "연합뉴스 11/28",
+      "url": "https://www.yna.co.kr/view/AKR20261128038400001"
+     },
+     "text": {
+      "ko": {
+       "title": "예산안 처리 시한 12월 2일…미래대응기금 여야 평행선, 與 단독 처리설",
+       "summary": "162조 원 규모 미래대응기금을 둘러싼 여야 대립이 이어지며 민주당이 예산안을 단독 처리할 수 있다는 전망이 나온다. 국민의힘은 기금 전액 삭감을 요구한다.",
+       "body": [
+        "내년도 예산안의 법정 처리 시한이 12월 2일인데 162조 원 규모 미래대응기금 신설을 둘러싼 여야 이견이 해소되지 않고 있다. 예산결산특별위원회 소소위에서 보류된 미래대응기금 사업은 135개다. 예결위가 30일까지 심사를 마치지 못하면 정부 예산안은 본회의에 자동 부의된다.",
+        "민주당은 기금이 중장기 재정 안정을 지킬 방파제라며 정부안을 사수해야 한다는 입장이다. 국민의힘은 전액 삭감을 요구하며, 정부가 국회 의결 없이 주요 항목 지출을 30%까지 바꿀 수 있게 한 것이 국회의 예산 심의권을 박탈한다고 주장한다. 국민의힘은 기금 적립보다 국채 상환을 우선해야 한다고 본다.",
+        "민주당 원내 지도부는 12월 2일까지 예산안을 반드시 처리하겠다는 입장이고, 12월 1일 의원총회에서 의원들에게 예산안을 보고할 계획이다. 연합뉴스는 합의 가능성이 작아지면서 민주당 단독 처리 전망이 나온다고 전했다. 이 경우 국민의힘은 본회의 불참 등 비협조로 대응할 것이라는 관측이 뒤따른다.",
+        "예산안이 어떻게 처리되든 연말 여야 대치는 이어질 전망이다. 민주당은 조희대 대법원장 탄핵소추안을 연내 처리하는 것을 목표로 하고 있고, 국민의힘은 탄핵안이 발의되면 국회 전면 보이콧을 검토한다는 입장이다."
+       ]
+      },
+      "en": {
+       "title": "Budget deadline Dec. 2: no give on the Future Response Fund, talk of Democrats going it alone",
+       "summary": "The standoff over the 162 trillion won Future Response Fund continues, and there is talk that the Democratic Party may pass the budget on its own. The People Power Party wants the fund cut entirely.",
+       "body": [
+        "The legal deadline for passing next year's budget is December 2, but the parties remain divided over creating a 162 trillion won Future Response Fund. The subcommittee of the Special Committee on Budget and Accounts has put 135 Future Response Fund projects on hold. If the committee fails to finish its review by the 30th, the government's budget proposal will automatically go to the plenary session.",
+        "The Democratic Party says the fund is a bulwark for medium- to long-term fiscal stability and the government's plan must be defended. The People Power Party demands that it be cut in full, arguing that letting the government shift up to 30% of spending on major items without a National Assembly vote strips the Assembly of its budget review power. The PPP believes repaying government bonds should come before building up the fund.",
+        "The Democratic floor leadership says it will pass the budget by December 2 without fail and plans to brief lawmakers at a caucus meeting on December 1. Yonhap reported that as the chance of a deal shrinks, a solo Democratic passage is being predicted. In that case, the PPP is expected to respond with non-cooperation such as staying away from the plenary session.",
+        "However the budget is handled, year-end confrontation between the parties is likely to continue. The Democratic Party aims to pass the impeachment motion against Chief Justice Jo Hee-de within the year, and the PPP says it will consider a full boycott of the National Assembly if the motion is submitted."
+       ]
+      },
+      "ja": {
+       "title": "予算案の処理期限は12月2日　未来対応基金めぐり与野党平行線、与党単独処理説も",
+       "summary": "162兆ウォン規模の未来対応基金をめぐる与野党の対立が続き、共に民主党が予算案を単独で処理する可能性があるとの見方が出ている。国民の力は基金の全額削減を求めている。",
+       "body": [
+        "来年度予算案の法定処理期限は12月2日だが、162兆ウォン規模の未来対応基金の新設をめぐる与野党の溝は埋まっていない。予算決算特別委員会の小々委員会で保留となった未来対応基金事業は135件にのぼる。予決委が30日までに審査を終えられなければ、政府予算案は本会議に自動付議される。",
+        "民主党は、基金は中長期の財政安定を守る防波堤であり政府案を死守すべきだとの立場だ。国民の力は全額削減を求め、国会の議決なしに主要項目の支出を最大30%まで政府が変更できるようにした点が国会の予算審議権を奪うと主張する。同党は、基金の積み立てよりも国債の償還を優先すべきだと考えている。",
+        "民主党の院内執行部は12月2日までに予算案を必ず処理する方針で、12月1日の議員総会で議員らに予算案を報告する計画だ。聯合ニュースは、合意の可能性が小さくなり、民主党の単独処理が取り沙汰されていると伝えた。その場合、国民の力は本会議への欠席など非協力で対抗するとの見方が続く。",
+        "予算案がどう処理されても、年末の与野党対立は続く見通しだ。民主党は趙喜大大法院長の弾劾訴追案の年内処理を目指しており、国民の力は弾劾案が発議されれば国会の全面ボイコットを検討するとの立場だ。"
+       ]
+      },
+      "zh": {
+       "title": "预算案处理期限12月2日，未来应对基金朝野僵持，执政党或单独表决",
+       "summary": "围绕162万亿韩元规模的未来应对基金，朝野对立持续，有预测称共同民主党可能单独表决预算案。国民力量党要求全额削减该基金。",
+       "body": [
+        "明年度预算案的法定处理期限为12月2日，但围绕设立162万亿韩元规模未来应对基金，朝野分歧仍未消除。在预算决算特别委员会小小组会议上被搁置的未来应对基金项目有135个。若预决委到30日仍未完成审议，政府预算案将自动提交全体会议。",
+        "民主党称，该基金是守护中长期财政稳定的防波堤，必须坚守政府方案。国民力量党要求全额削减，并主张政府无需国会表决即可将主要项目支出调整多达30%，等于剥夺国会的预算审议权。国民力量党认为，应优先偿还国债而非积累基金。",
+        "民主党党团领导层表示，一定会在12月2日前处理预算案，并计划12月1日在议员大会上向议员们汇报。韩联社报道称，随着达成协议的可能性变小，出现了民主党单独表决的预测。若如此，外界预计国民力量党将以缺席全体会议等不合作方式应对。",
+        "无论预算案如何处理，年末朝野对峙都将持续。民主党的目标是年内处理弹劾赵熙大首席大法官的追诉案，国民力量党则表示，一旦弹劾案提出，将考虑全面抵制国会。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "park-seo-judiciary-committee-clash-nov-27-2026",
+     "field": "politics",
+     "scores": [
+      6,
+      5,
+      8,
+      5
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "박홍근 법사위"
+      },
+      {
+       "p": "th",
+       "q": "법사위 상원"
+      }
+     ],
+     "source": {
+      "name": "연합뉴스 11/28",
+      "url": "https://www.yna.co.kr/view/AKR20261128048900001"
+     },
+     "text": {
+      "ko": {
+       "title": "박홍근 장관 \"법사위가 상원처럼 군림\"…서영교 위원장과 SNS 공방",
+       "summary": "박홍근 기획예산처 장관이 법사위가 다른 상임위 위에 \"상원처럼 군림\"한다고 비판하자 서영교 법사위원장이 \"장관의 말은 틀렸다\"고 반박했다. 같은 당 소속 두 사람의 충돌이 법사위 기능 개편 논란으로 번졌다.",
+       "body": [
+        "박홍근 기획예산처 장관은 27일 국회 법사위 전체회의에서 김의겸 여당 간사가 새만금 사업을 질의하자 \"예산과 관련된 질문은 여기서는 답변 안 드리겠다\"고 답했다. 서영교 위원장은 \"이런 경우는 처음 봤다\"고 했고, 박 장관은 \"법사위가 그동안 그렇게 제대로 작동이 안 된 것\"이라고 맞받았다.",
+        "박 장관은 28일 페이스북에서 \"법사위가 다른 상임위 위에 '상원'처럼 군림하는 문제는 하루 이틀 사이의 일이 아니다\"라며 체계·자구 심사 기능의 분리와 전담 기구 설치 등 제도 개선을 논의하자고 제안했다. 내년도 예산안 처리를 앞두고 지역구 사업 예산 질의가 나온 상황에서 공방이 법사위 역할 논쟁으로 확대됐다.",
+        "서 위원장은 전날 밤 페이스북에 \"상원을 운운하다니 장관의 말은 틀렸다\"며 \"정부 관계자는 성실히 겸손한 자세로 답변해야 하고 장관이 고압적이어서는 안 된다\"고 적었다. 그는 김의겸 간사가 낮은 목소리로 장관을 존중하며 질문했다고 강조했다.",
+        "두 사람은 각각 중랑을·중랑갑을 지역구로 둔 더불어민주당 4선 의원 출신으로 지역구 이웃이기도 하다. 예산안 법정 처리 시한이 12월 2일로 다가온 만큼 지역구 사업 예산을 둘러싼 질의와 갈등이 이어질지가 관전 포인트다."
+       ]
+      },
+      "en": {
+       "title": "Minister Park Hong-keun says Judiciary Committee 'lords over others like an upper house' — social media spat with chair Seo Young-kyo",
+       "summary": "After Planning and Budget Minister Park Hong-keun criticized the Legislation and Judiciary Committee for \"lording over\" other committees \"like an upper house,\" committee chair Seo Young-kyo fired back that \"the minister is wrong.\" The clash between two members of the same party has grown into a debate over reforming the committee's role.",
+       "body": [
+        "At a full session of the National Assembly's Legislation and Judiciary Committee on the 27th, Planning and Budget Minister Park Hong-keun answered a question about the Saemangeum project from ruling-party secretary Kim Eui-kyeom by saying, \"I won't answer budget-related questions here.\" Chair Seo Young-kyo said, \"I've never seen anything like this,\" and Park shot back that \"the committee hasn't been working properly all this time.\"",
+        "On Facebook on the 28th, Park wrote that \"the Judiciary Committee lording over other standing committees like an 'upper house' is not a matter of a day or two,\" and proposed discussing reforms such as separating its systematic and wording review function and creating a dedicated body. With a question about a constituency project budget coming up just ahead of the passage of next year's budget, the spat widened into a debate over the committee's role.",
+        "On Facebook the previous night, Seo wrote, \"Talking about an upper house — the minister is wrong,\" adding, \"Government officials must answer sincerely and humbly, and a minister must not be high-handed.\" She stressed that Kim had asked his questions in a low voice and with respect for the minister.",
+        "Both are former four-term Democratic Party lawmakers whose districts, Jungnang-eul and Jungnang-gap, are neighbors. With the legal budget deadline of December 2 approaching, the question is whether the questioning and conflict over constituency project budgets will continue."
+       ]
+      },
+      "ja": {
+       "title": "朴洪根長官「法司委は上院のように君臨」　徐瑛教委員長とSNSで応酬",
+       "summary": "朴洪根（パク・ホングン）企画予算処長官が、法制司法委員会が他の常任委員会の上に「上院のように君臨」していると批判すると、徐瑛教（ソ・ヨンギョ）委員長は「長官の言葉は間違いだ」と反論した。同じ党に所属する2人の衝突は、法司委の機能改編をめぐる論争に発展した。",
+       "body": [
+        "朴洪根企画予算処長官は27日、国会法制司法委員会の全体会議で、与党幹事の金義謙（キム・ウィギョム）議員がセマングム事業について質問すると「予算に関する質問はここでは答えない」と答えた。徐瑛教委員長が「こんなケースは初めて見た」と述べると、朴長官は「法司委がこれまでそれほどきちんと機能してこなかった」と切り返した。",
+        "朴長官は28日、フェイスブックで「法司委が他の常任委員会の上に『上院』のように君臨する問題は、一日二日のことではない」と述べ、体系・字句審査機能の分離や専担機関の設置といった制度改善を議論しようと提案した。来年度予算案の処理を前に地元事業の予算に関する質問が出たことから、応酬は法司委の役割をめぐる論争へと広がった。",
+        "徐委員長は前夜、フェイスブックに「上院などと言うとは、長官の言葉は間違いだ」「政府関係者は誠実かつ謙虚な姿勢で答弁すべきで、長官が高圧的であってはならない」と書き込んだ。金幹事は低い声で長官に敬意を払って質問したと強調した。",
+        "2人はそれぞれ中浪乙・中浪甲を地盤とする共に民主党の元4選議員で、選挙区が隣り合う間柄でもある。予算案の法定処理期限が12月2日に迫るなか、地元事業予算をめぐる質疑や対立が続くかが焦点だ。"
+       ]
+      },
+      "zh": {
+       "title": "朴洪根部长称“法司委如上院般君临”，与委员长徐映教在社交媒体上交锋",
+       "summary": "企划预算处部长朴洪根批评法制司法委员会“像上院一样君临”其他常任委员会后，法司委委员长徐映教反驳称“部长的话是错的”。同属一党的两人之间的冲突，已演变为关于法司委职能改革的争论。",
+       "body": [
+        "27日在国会法制司法委员会全体会议上，当执政党干事金义谦就新万金项目提问时，企划预算处部长朴洪根回答说“与预算相关的问题在这里不作答复”。委员长徐映教表示“第一次见到这种情况”，朴部长则回敬道“法司委这段时间就没能好好运作”。",
+        "朴部长28日在脸书上写道：“法司委像‘上院’一样君临其他常任委员会的问题，不是一天两天了”，并提议讨论分离体系·字句审查职能、设立专门机构等制度改进。在明年预算案即将处理之际出现了有关选区项目预算的质询，争执由此扩大为对法司委角色的争论。",
+        "徐委员长前一晚在脸书上写道：“竟然提什么上院，部长的话是错的”，“政府官员应以诚恳谦逊的态度答复，部长不能盛气凌人”。她强调，金干事是以低沉的声音、尊重部长的态度提问的。",
+        "两人分别是以中浪乙、中浪甲为选区的共同民主党四届议员出身，选区也彼此相邻。随着预算案法定处理期限12月2日临近，围绕选区项目预算的质询和冲突是否会持续成为看点。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "local-public-fees-hike-taxi-water-gas-nov-29-2026",
+     "field": "tech",
+     "scores": [
+      6,
+      8,
+      8,
+      7
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "택시 기본요금 인상"
+      },
+      {
+       "p": "th",
+       "q": "공공요금 인상"
+      }
+     ],
+     "source": {
+      "name": "연합뉴스 11/27",
+      "url": "https://www.yna.co.kr/view/AKR20261127117500054"
+     },
+     "text": {
+      "ko": {
+       "title": "택시·상하수도·가스·종량제봉투…지방 공공요금 연말 줄줄이 인상",
+       "summary": "중동발 물가 불안으로 억제돼 온 지방 공공요금이 연말에 택시·상하수도·도시가스·종량제봉투 등으로 확산해 오른다. 지자체는 인상 폭을 줄이거나 시기를 나누는 방식으로 부담을 덜겠다는 입장이다.",
+       "body": [
+        "충북도는 다음 달부터 택시 기본요금을 4천원에서 4천700원으로 3년 만에 올린다. 대전시는 4천300원에서 4천800원으로, 경남 고성군은 5천원에서 5천500원으로 올린다. 경기 용인시는 다음 달 부과분부터 가정용 상수도 요금을 t당 460원에서 480원으로, 하수도 요금을 700원에서 780원으로 인상한다.",
+        "원가는 오르는데 요금은 오랫동안 묶여 있어 적자와 재정 부담이 커졌다는 것이 지자체 설명이다. 경남 함안군의 상수도 요금은 생산원가의 42.9%에 그치고, 충북 제천시는 공영주차장 요금이 20년 전 수준이라 위탁 운영자를 구하지 못하고 있다. 연합뉴스는 중동발 물가 불안과 경기 부진 때문에 인상을 억제해 왔다고 전했다.",
+        "지자체는 인상 충격을 줄이는 방안을 내놨다. 고성군은 택시 할증액을 낮춰 실제 인상 폭을 600원에서 500원으로 줄였고, 충북도는 이동 거리가 길수록 인상률이 낮아지게 요금 체계를 조정했다. 경남 사천시는 가정용 하수도 사용료 인상을 내년 7월로 1년 미뤘다.",
+        "경기 안성시는 내년 1월 고지분부터 하수도 요금을 평균 12.9% 올리고, 세종시는 내년 가정용 상수도 요금을 t당 710원에서 750원으로 올릴 계획이다. 평택시는 2028년까지 종량제봉투 가격을 매년 평균 8%씩 올리며, 전주·아산·제천도 인상을 검토하고 있다."
+       ]
+      },
+      "en": {
+       "title": "Taxi, water, sewage, gas, waste bags: local public utility fees to rise one after another at year-end",
+       "summary": "Local public fees held down by price jitters from the Middle East are set to rise at year-end across taxis, water and sewage, city gas and volume-based waste bags. Local governments say they will ease the burden by trimming increases or phasing them in.",
+       "body": [
+        "North Chungcheong Province will raise its taxi base fare from 4,000 won to 4,700 won next month, the first increase in three years. Daejeon will go from 4,300 won to 4,800 won, and Goseong County in South Gyeongsang from 5,000 won to 5,500 won. Yongin, Gyeonggi Province, will raise household water rates from 460 won to 480 won per ton and sewage rates from 700 won to 780 won, starting with next month's bills.",
+        "Local governments say costs have risen while fees were frozen for a long time, deepening deficits and fiscal strain. Haman County in South Gyeongsang charges for tap water only 42.9% of production cost, and Jecheon in North Chungcheong cannot find a contractor to run its public parking lots because fees are at 20-year-old levels. Yonhap said increases had been held back because of price jitters from the Middle East and a weak economy.",
+        "Local governments have come up with ways to soften the blow. Goseong cut the taxi surcharge, reducing the actual increase from 600 won to 500 won, and North Chungcheong adjusted its fare structure so the rate of increase falls for longer trips. Sacheon in South Gyeongsang postponed a rise in household sewage fees by a year, to next July.",
+        "Anseong, Gyeonggi Province, will raise sewage fees by an average of 12.9% starting with bills issued in January, and Sejong plans to raise household water rates next year from 710 won to 750 won per ton. Pyeongtaek will raise waste bag prices by an average of 8% a year through 2028, and Jeonju, Asan and Jecheon are also considering increases."
+       ]
+      },
+      "ja": {
+       "title": "タクシー・上下水道・ガス・ごみ袋　地方の公共料金、年末に相次ぎ値上げ",
+       "summary": "中東発の物価不安で抑えられてきた地方の公共料金が、年末にタクシー、上下水道、都市ガス、従量制ごみ袋などで広がって上がる。自治体は、値上げ幅を抑えたり時期を分けたりして負担を和らげる方針だ。",
+       "body": [
+        "忠清北道は来月から、タクシーの基本料金を4000ウォンから4700ウォンへ、3年ぶりに引き上げる。大田市は4300ウォンから4800ウォンへ、慶尚南道固城郡は5000ウォンから5500ウォンへ上げる。京畿道龍仁市は来月請求分から、家庭用水道料金を1トン当たり460ウォンから480ウォンへ、下水道料金を700ウォンから780ウォンへ引き上げる。",
+        "自治体は、原価が上がる一方で料金が長く据え置かれ、赤字と財政負担が膨らんだと説明している。慶尚南道咸安郡の水道料金は生産原価の42.9%にとどまり、忠清北道堤川市では公営駐車場の料金が20年前の水準のため、委託運営者を見つけられずにいる。聯合ニュースは、中東発の物価不安と景気低迷のために値上げが抑えられてきたと伝えた。",
+        "自治体は値上げの衝撃を和らげる策を打ち出した。固城郡はタクシーの割増額を引き下げ、実質的な値上げ幅を600ウォンから500ウォンに縮めた。忠清北道は、移動距離が長いほど上げ幅が小さくなるよう料金体系を調整した。慶尚南道泗川市は、家庭用下水道料金の引き上げを来年7月へ1年先送りした。",
+        "京畿道安城市は来年1月請求分から下水道料金を平均12.9%引き上げ、世宗市は来年、家庭用水道料金を1トン当たり710ウォンから750ウォンへ上げる計画だ。平沢市は2028年まで毎年平均8%ずつごみ袋の価格を引き上げ、全州・牙山・堤川も値上げを検討している。"
+       ]
+      },
+      "zh": {
+       "title": "出租车、自来水、燃气、垃圾袋……地方公共费用年底接连上调",
+       "summary": "受中东局势引发物价不安而被压制的地方公共费用，年底将在出租车、供排水、城市燃气、计量垃圾袋等领域陆续上涨。地方政府表示，将通过缩小涨幅或分期调整来减轻负担。",
+       "body": [
+        "忠清北道将从下月起把出租车起步价由4000韩元上调至4700韩元，为三年来首次上调。大田市由4300韩元调至4800韩元，庆尚南道固城郡由5000韩元调至5500韩元。京畿道龙仁市从下月账单起，将居民自来水费由每吨460韩元上调至480韩元，污水处理费由700韩元上调至780韩元。",
+        "地方政府解释称，成本上涨而费用长期冻结，导致亏损和财政负担加重。庆尚南道咸安郡的自来水费仅为生产成本的42.9%，忠清北道堤川市的公共停车场收费仍停留在20年前的水平，以致找不到受托运营方。韩联社报道称，受中东局势引发的物价不安和经济低迷影响，涨价一直被压制。",
+        "地方政府也提出了缓解涨价冲击的办法。固城郡下调出租车加价额，将实际涨幅由600韩元降至500韩元；忠清北道调整了计价体系，行驶距离越长涨幅越低；庆尚南道泗川市则把居民污水处理费的上调推迟一年，至明年7月。",
+        "京畿道安城市将从明年1月账单起把污水处理费平均上调12.9%，世宗市计划明年将居民自来水费由每吨710韩元上调至750韩元。平泽市到2028年将每年平均上调8%的垃圾袋价格，全州、牙山和堤川也在考虑涨价。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "incheon-daechojido-collision-nov-29-2026",
+     "field": "incidents",
+     "scores": [
+      7,
+      6,
+      10,
+      4
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "대초지도 선박 충돌"
+      },
+      {
+       "p": "th",
+       "q": "인천 선박 충돌"
+      }
+     ],
+     "source": {
+      "name": "연합뉴스 11/29",
+      "url": "https://www.yna.co.kr/view/AKR20261129022400530"
+     },
+     "text": {
+      "ko": {
+       "title": "인천 대초지도 인근 부선·어선 충돌…해경 긴급 대응, 인명피해 확인 중",
+       "summary": "29일 오전 8시 30분께 인천 옹진군 대초지도 인근 해상에서 예인선 측 부선 성진 21호와 어선 민성 2호가 충돌했다. 해경이 구조에 나섰고 윤호중 행안부 장관은 신속한 인명 구조를 지시했다.",
+       "body": []
+      },
+      "en": {
+       "title": "Barge and fishing boat collide off Incheon's Daechoji Island; coast guard responds, casualties being confirmed",
+       "summary": "At around 8:30 a.m. on the 29th, the barge Seongjin 21, being towed, and the fishing boat Minseong 2 collided in waters near Daechoji Island in Ongjin County, Incheon. The coast guard launched a rescue, and Interior Minister Yun Ho-jung ordered swift lifesaving efforts.",
+       "body": []
+      },
+      "ja": {
+       "title": "仁川・大草芝島付近で艀と漁船が衝突　海警が緊急対応、人的被害を確認中",
+       "summary": "29日午前8時30分ごろ、仁川市甕津郡の大草芝島付近の海上で、曳航されていた艀「城進21号」と漁船「民星2号」が衝突した。海洋警察が救助に当たり、尹昊重（ユン・ホジュン）行政安全部長官は迅速な人命救助を指示した。",
+       "body": []
+      },
+      "zh": {
+       "title": "仁川大草芝岛附近驳船与渔船相撞，海警紧急应对，伤亡情况确认中",
+       "summary": "29日上午8时30分左右，仁川市瓮津郡大草芝岛附近海域，被拖带的驳船“成进21号”与渔船“民星2号”相撞。海警展开救援，行政安全部长官尹昊重下令迅速救人。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "daechi-apartment-fire-couple-dead-nov-29-2026",
+     "field": "incidents",
+     "scores": [
+      7,
+      5,
+      10,
+      3
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "대치동 아파트 화재"
+      },
+      {
+       "p": "th",
+       "q": "대치동 화재"
+      }
+     ],
+     "source": {
+      "name": "조선일보 11/29",
+      "url": "https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/"
+     },
+     "text": {
+      "ko": {
+       "title": "대치동 아파트 1층 화재…70대 부부 사망, 아들 2명 부상",
+       "summary": "29일 오전 6시 32분경 서울 강남구 대치동 아파트 1층에서 불이 나 70대 부부가 숨지고 아들 2명이 다쳤다. 불길은 20여 분 만에 잡혔고 1시간여 만에 완전히 진화됐으며 원인은 조사 중이다.",
+       "body": []
+      },
+      "en": {
+       "title": "Fire on first floor of Daechi-dong apartment kills couple in their 70s, injures two sons",
+       "summary": "A fire broke out on the first floor of an apartment in Daechi-dong, Gangnam District, Seoul, at about 6:32 a.m. on the 29th, killing a couple in their 70s and injuring their two sons. The flames were brought under control in about 20 minutes and fully extinguished in a little over an hour; the cause is under investigation.",
+       "body": []
+      },
+      "ja": {
+       "title": "大峙洞のマンション1階で火災　70代夫婦が死亡、息子2人が負傷",
+       "summary": "29日午前6時32分ごろ、ソウル市江南区大峙洞のマンション1階で火災があり、70代の夫婦が死亡、息子2人が負傷した。火は約20分で制御され、1時間余りで完全に消し止められた。原因は調査中。",
+       "body": []
+      },
+      "zh": {
+       "title": "大峙洞公寓一楼起火，70多岁夫妇死亡、两个儿子受伤",
+       "summary": "29日上午6时32分左右，首尔江南区大峙洞一栋公寓一楼起火，70多岁的夫妇死亡，两个儿子受伤。火势约20分钟后得到控制，一个多小时后被完全扑灭，起火原因正在调查。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "gyeongju-yangnam-wildfire-nov-29-2026",
+     "field": "incidents",
+     "scores": [
+      6,
+      5,
+      10,
+      3
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "경주 산불"
+      },
+      {
+       "p": "th",
+       "q": "경주 산불"
+      }
+     ],
+     "source": {
+      "name": "연합뉴스 11/29",
+      "url": "https://www.yna.co.kr/view/AKR20261129018500053"
+     },
+     "text": {
+      "ko": {
+       "title": "강풍 속 경주 양남면 산불…7시간여 만에 주불 진화, 주민 9명 대피",
+       "summary": "29일 오전 1시 36분께 경북 경주시 양남면 상라리 인근 야산에서 난 불이 7시간여 만인 오전 9시께 주불이 잡혔다. 장비 72대와 인력 253명, 헬기 15대가 투입됐고 주민 9명이 대피했다.",
+       "body": []
+      },
+      "en": {
+       "title": "Wildfire in Gyeongju's Yangnam-myeon in strong winds: main fire out after about 7 hours, 9 residents evacuated",
+       "summary": "A fire that broke out in hills near Sangna-ri, Yangnam-myeon, Gyeongju, North Gyeongsang Province, at about 1:36 a.m. on the 29th was brought under control around 9 a.m., about seven hours later. A total of 72 pieces of equipment, 253 personnel and 15 helicopters were deployed, and 9 residents were evacuated.",
+       "body": []
+      },
+      "ja": {
+       "title": "強風のなか慶州・陽南面で山火事　7時間余りで主な火は鎮圧、住民9人が避難",
+       "summary": "29日午前1時36分ごろ、慶尚北道慶州市陽南面の上羅里付近の山で起きた火災は、7時間余り後の午前9時ごろに主な火が鎮圧された。装備72台、人員253人、ヘリ15機が投入され、住民9人が避難した。",
+       "body": []
+      },
+      "zh": {
+       "title": "大风中庆州阳南面发生山火，历时七个多小时主火被扑灭，9名居民撤离",
+       "summary": "29日上午1时36分左右，庆尚北道庆州市阳南面上罗里附近山林起火，七个多小时后的上午9时左右主火被扑灭。现场共投入装备72台、人员253名、直升机15架，9名居民撤离。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "toeic-cheating-glasses-ai-crackdown-nov-29-2026",
+     "field": "culture",
+     "scores": [
+      5,
+      5,
+      8,
+      5
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "토익 부정행위"
+      },
+      {
+       "p": "th",
+       "q": "토익 부정행위"
+      }
+     ],
+     "source": {
+      "name": "연합뉴스 11/29",
+      "url": "https://www.yna.co.kr/view/AKR20261129019700004"
+     },
+     "text": {
+      "ko": {
+       "title": "토익 응시생 \"안경도 투명테로\"…부정행위 오해 살까 긴장",
+       "summary": "연합뉴스가 토익 부정행위로 오해받을까 긴장한 응시생들의 현장을 르포로 전했다. 응시생들이 안경까지 투명테로 바꾸는 등 달라진 시험장 분위기를 다뤘다.",
+       "body": []
+      },
+      "en": {
+       "title": "TOEIC test-takers on edge: \"Even my glasses are clear-framed now\" to avoid cheating suspicion",
+       "summary": "Yonhap filed an on-the-scene report on TOEIC test-takers nervous about being mistaken for cheaters. It describes a changed mood at test sites, with some examinees even switching to clear-framed glasses.",
+       "body": []
+      },
+      "ja": {
+       "title": "TOEIC受験生「メガネも透明フレームに」　不正と誤解されないか緊張",
+       "summary": "聯合ニュースは、TOEICで不正行為と誤解されないかと緊張する受験生たちの現場をルポで伝えた。メガネまで透明フレームに替えるなど、様変わりした試験会場の雰囲気を取り上げている。",
+       "body": []
+      },
+      "zh": {
+       "title": "托业考生：“连眼镜都换成透明镜框”，唯恐被误认作弊而紧张",
+       "summary": "韩联社以现场报道的形式，讲述了生怕被误认为作弊而神经紧绷的托业（TOEIC）考生。报道介绍了考场氛围的变化，有考生甚至把眼镜也换成了透明镜框。",
+       "body": []
       }
      }
     }
    ],
    "cut": [
     {
-     "ko": "로또 1등 16명 17억6천만 원씩 (3.5)",
-     "en": "Lotto first prize: 16 winners, ₩1.76 billion each (3.5)",
-     "ja": "ロト1等16人、各17億6000万ウォン (3.5)",
-     "zh": "乐透头奖16人 每人17.6亿韩元 (3.5)"
+     "ko": "김향기, 월드 태권도 그랑프리 파이널 우승 (4.8)",
+     "en": "Kim Hyang-gi wins World Taekwondo Grand Prix Final (4.8)",
+     "ja": "金香起、ワールドテコンドー・グランプリファイナルで優勝 (4.8)",
+     "zh": "金香起夺得世界跆拳道大奖赛总决赛冠军 (4.8)"
+    },
+    {
+     "ko": "FC서울 K리그 10년 만에 우승 (4.9)",
+     "en": "FC Seoul win K League title for first time in 10 years (4.9)",
+     "ja": "FCソウル、Kリーグ10年ぶり優勝 (4.9)",
+     "zh": "首尔FC时隔10年夺得K联赛冠军 (4.9)"
     }
    ]
   },
   "usa": {
    "items": [
     {
-     "id": "afghanistan-school-blast-10-students-killed-nov-28-2026",
+     "id": "los-angeles-m5-earthquake-manhattan-beach-nov-28-2026",
      "field": "incidents",
      "scores": [
       8,
-      7,
-      10,
-      5
-     ],
-     "youth": false,
-     "links": [
-      {
-       "p": "x",
-       "q": "Afghanistan school explosion"
-      },
-      {
-       "p": "rd",
-       "q": "Afghanistan school explosion"
-      }
-     ],
-     "source": {
-      "name": "BBC (Google News) 11/28",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XMk50RGlkOXd3WG1YOW56UHBybHV5TkpQVkN0RjdUR1k1bEdfMUZUeDRPLXBQcVVrTkN6ZUxVQUlkYkJSV1RRVjh3Y01UbkdLVTc0RXJ3aThxV2M?oc=5"
-     },
-     "text": {
-      "ko": {
-       "title": "아프가니스탄 동부 학교 인근 폭발…학생 10명 사망·110여 명 부상",
-       "summary": "BBC와 NPR는 아프가니스탄 동부 학교에서 일어난 폭발로 학생 10명이 숨지고 110명 이상이 다쳤다고 전했다. 사건 경위는 아직 알려지지 않았다.",
-       "body": []
-      },
-      "en": {
-       "title": "Blast near school in eastern Afghanistan kills 10 students, injures more than 110",
-       "summary": "BBC and NPR reported that an explosion at a school in eastern Afghanistan killed 10 students and injured more than 110. The cause of the blast is not yet known.",
-       "body": []
-      },
-      "ja": {
-       "title": "アフガニスタン東部の学校付近で爆発 生徒10人死亡、110人超負傷",
-       "summary": "BBCとNPRは、アフガニスタン東部の学校で起きた爆発で生徒10人が死亡し、110人以上が負傷したと伝えた。事件の経緯はまだ分かっていない。",
-       "body": []
-      },
-      "zh": {
-       "title": "阿富汗东部学校附近发生爆炸 10名学生死亡、110多人受伤",
-       "summary": "BBC和NPR报道,阿富汗东部一所学校发生爆炸,造成10名学生死亡、110多人受伤。事件经过尚不清楚。",
-       "body": []
-      }
-     }
-    },
-    {
-     "id": "trump-linked-wlfi-token-plunges-50-record-low-nov-28-2026",
-     "field": "tech",
-     "scores": [
-      7,
       6,
       9,
       5
@@ -235,37 +556,246 @@
      "youth": false,
      "links": [
       {
-       "p": "x",
-       "q": "WLFI"
+       "p": "ig",
+       "q": "Los Angeles earthquake"
       },
       {
        "p": "rd",
-       "q": "World Liberty Financial WLFI"
+       "q": "LA earthquake"
+      },
+      {
+       "p": "x",
+       "q": "LA earthquake"
       }
      ],
      "source": {
-      "name": "CoinDesk (Google News) 11/28",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDJXelFqU09tbFZlLXlaNXJZSDJ0NjY1NHRCVm04WjBROVJDaFdoRjlXdkl2WWc5UW9DQ3JRVGFHeGVFbG93VTFqMUpnZHl4aWxJRmlXRGNFbTZlYVdEeGRINVRpQk5fQllkRlB4cGRsTEFYX19xaUU0NzZfTF9fd1dFOElmTmVGZzR5OUxaamV0aml0?oc=5"
+      "name": "CBS News 11/28",
+      "url": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
      },
      "text": {
       "ko": {
-       "title": "트럼프 연계 암호화폐 WLFI, 하루 새 약 50% 급락해 사상 최저",
-       "summary": "코인데스크와 로이터는 트럼프 대통령과 연계된 월드리버티 토큰 WLFI가 밤사이 약 50% 떨어져 사상 최저가를 기록했다고 전했다.",
+       "title": "LA 앞바다 규모 5.0 지진…여진 80회 넘고 LAX·정유소 영향",
+       "summary": "28일 오전 로스앤젤레스 인근 해안에서 규모 5.0 지진이 나 남가주 전역에서 진동이 느껴졌다. 큰 인명·시설 피해는 보고되지 않았지만 LAX 터미널 유리가 깨지고 정유소에서 비계획 플레어링이 발생했다.",
+       "body": [
+        "미국 CBS뉴스에 따르면 현지 시각 28일 오전 9시 30분 맨해튼비치 해안 약 6마일 앞바다에서 규모 5.0 지진이 발생했다. 진원 깊이는 5.6마일이다. 오전 11시 41분에는 허모사비치 부근에서 규모 4.5 여진이 이어졌고, 오후 5시까지 여진이 80회 넘게 기록됐다.",
+        "남가주 전역에서 흔들림이 느껴졌고 가디언은 LA 일대에서 40회가 넘는 여진이 발생했다고 전했다. 알자지라는 지진이 났을 때 LAX에서 조종사가 착륙 중단 지시를 받았다고 보도했다. 셰브론의 엘세군도·토런스 정유소에서는 자동 안전장치가 작동해 비계획 플레어링이 있었다.",
+        "LA 소방국은 초기 지진에서 큰 부상이나 피해가 없다고 밝혔다. 캐런 배스 시장은 \"큰 피해 보고는 없고 소방국은 지진 대응 모드\"라고 말했다. 지진학자 루시 존스는 \"비교적 활발한 여진 연속\"이라면서도 진앙이 해상이어서 영향이 줄었다고 평가했다. LAX 터미널에서는 유리가 깨졌고 주민들은 액자가 떨어졌다고 전했다.",
+        "국립쓰나미경보센터는 쓰나미 위험이 없다고 밝혔다. 당국은 주민들에게 여진이 계속될 수 있다며 공식 발표를 확인하라고 당부했다."
+       ]
+      },
+      "en": {
+       "title": "M5.0 quake off Los Angeles: 80+ aftershocks, impact at LAX and refinery",
+       "summary": "A magnitude 5.0 earthquake struck off the coast near Los Angeles on the morning of the 28th, shaking all of Southern California. No major casualties or damage were reported, but glass broke in an LAX terminal and unplanned flaring occurred at a refinery.",
+       "body": [
+        "According to CBS News, a magnitude 5.0 earthquake struck about 6 miles off the coast of Manhattan Beach at 9:30 a.m. local time on the 28th, at a depth of 5.6 miles. A magnitude 4.5 aftershock followed near Hermosa Beach at 11:41 a.m., and more than 80 aftershocks had been recorded by 5 p.m.",
+        "Shaking was felt across Southern California, and The Guardian reported more than 40 aftershocks across the LA area. Al Jazeera reported that pilots at LAX were told to abort landings when the quake hit. Automatic safety systems were triggered at Chevron's El Segundo and Torrance refineries, causing unplanned flaring.",
+        "The Los Angeles Fire Department said there were no major injuries or damage from the initial quake. Mayor Karen Bass said, \"There are no reports of major damage, and the Fire Department is in earthquake response mode.\" Seismologist Lucy Jones called it a \"relatively active aftershock sequence,\" but said the offshore epicenter reduced the impact. Glass broke in an LAX terminal, and residents said picture frames fell off walls.",
+        "The National Tsunami Warning Center said there was no tsunami threat. Authorities urged residents to check official announcements, warning that aftershocks may continue."
+       ]
+      },
+      "ja": {
+       "title": "ロサンゼルス沖でM5.0の地震　余震80回超、LAXや製油所にも影響",
+       "summary": "28日午前、ロサンゼルス近郊の沖合でマグニチュード5.0の地震が発生し、南カリフォルニア全域で揺れが感じられた。人的被害や大きな施設被害は報告されていないが、LAXのターミナルでガラスが割れ、製油所では計画外のフレアリングが起きた。",
+       "body": [
+        "米CBSニュースによると、現地時間28日午前9時30分、マンハッタンビーチの沖約6マイルでマグニチュード5.0の地震が発生した。震源の深さは5.6マイル。午前11時41分にはハモサビーチ付近でM4.5の余震が続き、午後5時までに80回を超える余震が観測された。",
+        "揺れは南カリフォルニア全域で感じられ、英ガーディアン紙はLA一帯で40回を超える余震があったと伝えた。アルジャジーラは、地震の際にLAXで着陸を中止するようパイロットに指示が出たと報じた。シェブロンのエルセグンド製油所とトーランス製油所では自動安全装置が作動し、計画外のフレアリングが起きた。",
+        "ロサンゼルス市消防局は、最初の地震による大きなけがや被害はないと発表した。カレン・バス市長は「大きな被害の報告はなく、消防局は地震対応態勢にある」と述べた。地震学者のルーシー・ジョーンズ氏は「比較的活発な余震の連続」としつつ、震源が海上だったため影響は小さかったと評価した。LAXのターミナルではガラスが割れ、住民は額縁が落ちたと話している。",
+        "国立津波警報センターは、津波の危険はないとした。当局は住民に対し、余震が続く可能性があるとして、公式発表を確認するよう呼びかけた。"
+       ]
+      },
+      "zh": {
+       "title": "洛杉矶外海发生5.0级地震，余震超80次，洛杉矶机场和炼油厂受影响",
+       "summary": "28日上午，洛杉矶附近海岸发生5.0级地震，整个南加州都有震感。目前未报告重大人员伤亡或设施损失，但洛杉矶国际机场航站楼玻璃破碎，炼油厂出现计划外火炬排放。",
+       "body": [
+        "据美国哥伦比亚广播公司（CBS）新闻报道，当地时间28日上午9时30分，曼哈顿海滩外海约6英里处发生5.0级地震，震源深度5.6英里。上午11时41分，埃尔莫萨海滩附近又发生4.5级余震，截至下午5时共记录到80多次余震。",
+        "南加州各地都有震感，英国《卫报》报道称洛杉矶一带发生了40多次余震。半岛电视台报道称，地震发生时洛杉矶机场的飞行员接到中止降落的指示。雪佛龙在埃尔塞贡多和托伦斯的炼油厂自动安全装置启动，出现计划外火炬排放。",
+        "洛杉矶消防局表示，首次地震未造成重伤或重大损失。市长卡伦·巴斯说：“没有重大损失的报告，消防部门处于地震应对模式。”地震学家露西·琼斯称这是“较为活跃的余震序列”，但因震中位于海上，影响有所减小。洛杉矶机场航站楼玻璃破碎，居民说相框掉落。",
+        "国家海啸预警中心表示不存在海啸风险。当局提醒居民，余震可能持续，请留意官方通报。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "college-board-cyberattack-ai-tools-nov-28-2026",
+     "field": "incidents",
+     "scores": [
+      7,
+      7,
+      9,
+      6
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "rd",
+       "q": "College Board cyberattack"
+      },
+      {
+       "p": "x",
+       "q": "College Board cyberattack"
+      }
+     ],
+     "source": {
+      "name": "CBS News 11/28",
+      "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+     },
+     "text": {
+      "ko": {
+       "title": "칼리지보드, 대입 지원 시즌에 사이버 공격…CSS Profile·계정 생성 중단",
+       "summary": "칼리지보드가 학생 등록과 재정 지원 신청 시스템이 사이버 공격을 받았다고 밝혔다. 회사는 예비 평가에서 정교한 AI 도구가 쓰인 것으로 보고 있다.",
+       "body": [
+        "칼리지보드는 신규 계정 생성과 재정 지원 신청서인 CSS Profile 제출에 쓰이는 시스템이 사이버 공격을 받았다고 밝혔다. 공격은 대입 지원 시즌 막바지에 벌어졌다. 이 시즌은 1월 1일까지 이어진다.",
+        "칼리지보드는 매년 전 세계 700만 명이 넘는 학생을 상대한다. 회사 대변인은 영향을 받은 사용자는 소수라고 했다. CBS뉴스는 최근 공군 등 여러 미 연방기관을 겨냥한 사이버 공격이 잇따랐고, 당국이 취약점 악용에 AI의 역할이 커지고 있다고 본다고 전했다.",
+        "칼리지보드는 \"예비 평가로는 최근 전 세계 다른 주요 기관의 시스템에 접근하는 데 쓰인 정교한 AI 도구가 관련된 활동\"이라고 밝혔다. 신규 계정 생성과 CSS Profile 신청 서비스는 일시적으로 이용할 수 없다.",
+        "칼리지보드는 포렌식 조사를 진행 중이며 서비스를 안전하게 복구할 수 있을 때 이용자에게 알리겠다고 했다. 지원 마감을 앞둔 학생들의 재정 지원 신청에 지장이 생길지는 복구 시점에 달렸다."
+       ]
+      },
+      "en": {
+       "title": "College Board hit by cyberattack in college application season; CSS Profile, account creation suspended",
+       "summary": "The College Board said its student registration and financial aid application systems were hit by a cyberattack. The company believes, based on a preliminary assessment, that sophisticated AI tools were used.",
+       "body": [
+        "The College Board said systems used to create new accounts and to submit the CSS Profile, the financial aid application, were hit by a cyberattack. The attack came late in the college application season, which runs through January 1.",
+        "The College Board serves more than 7 million students worldwide each year. A company spokesperson said only a small number of users were affected. CBS News reported that a string of recent cyberattacks has targeted US federal agencies including the Air Force, and that authorities see AI playing a growing role in exploiting vulnerabilities.",
+        "The College Board said, \"Our preliminary assessment is that the activity involved sophisticated AI tools that have recently been used to access the systems of other major institutions around the world.\" New account creation and CSS Profile application services are temporarily unavailable.",
+        "The College Board is conducting a forensic investigation and said it will notify users when services can be safely restored. Whether students' financial aid applications are disrupted ahead of deadlines depends on when services come back."
+       ]
+      },
+      "ja": {
+       "title": "カレッジボード、大学出願シーズンにサイバー攻撃　CSSプロファイルとアカウント作成を停止",
+       "summary": "カレッジボードは、学生登録と奨学金申請のシステムがサイバー攻撃を受けたと発表した。同社は予備評価で、高度なAIツールが使われたとみている。",
+       "body": [
+        "カレッジボードは、新規アカウントの作成と、学費援助の申請書であるCSSプロファイルの提出に使うシステムがサイバー攻撃を受けたと発表した。攻撃は、1月1日まで続く大学出願シーズンの終盤に起きた。",
+        "カレッジボードは毎年、世界中で700万人を超える学生を相手にしている。同社の広報担当者は、影響を受けたユーザーは少数だと述べた。CBSニュースは、最近、空軍をはじめ米連邦機関を狙ったサイバー攻撃が相次ぎ、当局は脆弱性の悪用でAIの役割が高まっているとみていると伝えた。",
+        "カレッジボードは「予備評価では、最近、世界の他の主要機関のシステムへのアクセスに使われた高度なAIツールが関与した活動だ」と説明した。新規アカウントの作成とCSSプロファイルの申請サービスは一時的に利用できない。",
+        "同社はフォレンジック調査を進めており、サービスを安全に復旧できる時点で利用者に知らせるとしている。出願締め切りを控えた学生の学費援助申請に支障が出るかどうかは、復旧の時期次第だ。"
+       ]
+      },
+      "zh": {
+       "title": "大学理事会在申请季遭网络攻击，CSS Profile和账户创建服务暂停",
+       "summary": "大学理事会（College Board）表示，其学生注册和助学金申请系统遭到网络攻击。公司初步评估认为，攻击中使用了复杂的AI工具。",
+       "body": [
+        "大学理事会表示，用于创建新账户和提交助学金申请表CSS Profile的系统遭到网络攻击。攻击发生在持续到1月1日的大学申请季后期。",
+        "大学理事会每年服务全球700多万名学生。公司发言人称，受影响的用户只是少数。CBS新闻报道称，近来针对空军等多个美国联邦机构的网络攻击接连发生，当局认为AI在利用漏洞方面的作用越来越大。",
+        "大学理事会表示：“初步评估显示，此次活动涉及近期被用于入侵全球其他重要机构系统的复杂AI工具。”新账户创建和CSS Profile申请服务暂时无法使用。",
+        "大学理事会正在进行取证调查，并表示将在能够安全恢复服务时通知用户。临近申请截止日期，学生的助学金申请是否受到影响，取决于服务恢复的时间。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "macys-thanksgiving-parade-postponed-storm-nov-25-2026",
+     "field": "culture",
+     "scores": [
+      7,
+      5,
+      9,
+      6
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "ig",
+       "q": "Macy's Thanksgiving Day Parade"
+      },
+      {
+       "p": "rd",
+       "q": "Macy's parade"
+      },
+      {
+       "p": "x",
+       "q": "Macy's parade"
+      }
+     ],
+     "source": {
+      "name": "CBS News 11/28",
+      "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/"
+     },
+     "text": {
+      "ko": {
+       "title": "메이시스 추수감사절 퍼레이드, 100년 만에 첫 연기 끝에 28일 개최",
+       "summary": "추수감사절 폭풍으로 연기됐던 메이시스 퍼레이드가 28일 오전 열려 풍선이 모두 날았다. 100년 역사상 첫 연기였다.",
+       "body": [
+        "메이시스 추수감사절 퍼레이드는 폭풍으로 목요일 행사를 미루고 28일 오전 8시 30분부터 정오까지 열렸다. 100년 역사상 첫 연기였다. 풍선 운행 안전 기준은 풍속 34mph인데 목요일 예보는 60mph에 달했다.",
+        "28일에는 흐리고 건조한 날씨로 모든 대형 풍선이 떴다. 플로트 28대, 마칭밴드 9팀 등이 행진했고 헬로키티·미니언즈·해리포터·디즈니 캐릭터 풍선이 새로 등장했다. 산타클로스가 관례대로 마지막을 장식했다.",
+        "하와이와 사우스캐롤라이나 등에서 온 일부 마칭밴드는 체류 연장 비용을 마련하려 수십만 달러를 모금해야 했다고 CBS뉴스는 전했다. NPR도 연기 뒤 체류비를 모금한 마칭밴드 소식을 다뤘다. 뉴욕경찰은 경찰관 1천 명 이상을 투입하고 대드론 장비를 새로 썼다.",
+        "추수감사절 폭풍의 여파로 28일에도 수천 가구가 정전 상태라고 CBS뉴스는 보도했다. 퍼레이드는 끝났지만 폭풍 피해 복구와 기상 상황이 이번 연휴 이슈로 남아 있다."
+       ]
+      },
+      "en": {
+       "title": "Macy's Thanksgiving Day Parade held on the 28th after first postponement in its 100-year history",
+       "summary": "The Macy's parade, postponed by a Thanksgiving storm, took place on the morning of the 28th, with every balloon flying. It was the first postponement in its 100-year history.",
+       "body": [
+        "The Macy's Thanksgiving Day Parade postponed Thursday's event because of a storm and ran from 8:30 a.m. to noon on the 28th. It was the first postponement in the parade's 100-year history. The safety limit for flying balloons is 34 mph winds, while Thursday's forecast called for gusts of up to 60 mph.",
+        "On the 28th, cloudy, dry weather let all the giant balloons fly. Twenty-eight floats and nine marching bands, among others, took part, and new balloons included Hello Kitty, the Minions, Harry Potter and Disney characters. Santa Claus closed the show, as is tradition.",
+        "CBS News reported that some marching bands, from places such as Hawaii and South Carolina, had to raise hundreds of thousands of dollars to cover the cost of extending their stay. NPR also covered bands that raised funds for lodging after the postponement. The NYPD deployed more than 1,000 officers and used new counter-drone equipment.",
+        "CBS News reported that thousands of households were still without power on the 28th in the aftermath of the Thanksgiving storm. The parade is over, but storm recovery and weather conditions remain issues of the holiday weekend."
+       ]
+      },
+      "ja": {
+       "title": "メイシーズ感謝祭パレード、100年で初の延期を経て28日に開催",
+       "summary": "感謝祭の暴風雨で延期されていたメイシーズのパレードが28日午前に開かれ、風船がすべて飛んだ。100年の歴史で初めての延期だった。",
+       "body": [
+        "メイシーズ感謝祭パレードは、暴風雨のため木曜の開催を見送り、28日午前8時30分から正午まで行われた。100年の歴史で初の延期だった。風船を飛ばす安全基準は風速34mph（約15m）だが、木曜の予報は60mph（約27m）に達していた。",
+        "28日は曇りで乾燥した天気に恵まれ、巨大風船がすべて飛んだ。山車28台、マーチングバンド9組などが行進し、ハローキティ、ミニオンズ、ハリー・ポッター、ディズニーのキャラクターの風船が新たに登場した。恒例どおりサンタクロースが最後を飾った。",
+        "CBSニュースによると、ハワイやサウスカロライナなどから来たマーチングバンドの一部は、滞在延長の費用をまかなうため数十万ドルを募る必要があった。NPRも、延期後の滞在費を募ったマーチングバンドを取り上げた。ニューヨーク市警は警察官1000人以上を投入し、新たな対ドローン装備を使った。",
+        "CBSニュースは、感謝祭の暴風雨の影響で28日も数千世帯が停電したままだと報じた。パレードは終わったが、暴風雨からの復旧と天候は、今回の連休の課題として残っている。"
+       ]
+      },
+      "zh": {
+       "title": "梅西感恩节大游行百年来首次推迟，28日举行",
+       "summary": "因感恩节风暴而推迟的梅西大游行于28日上午举行，所有气球均成功升空。这是百年历史上首次推迟。",
+       "body": [
+        "梅西感恩节大游行因风暴推迟了周四的活动，改在28日上午8时30分至中午举行，这是其百年历史上首次推迟。气球升空的安全标准是风速34英里/小时，而周四的预报风速高达60英里/小时。",
+        "28日天气阴而干燥，所有大型气球都得以升空。28辆花车、9支军乐队等参加了游行，凯蒂猫、小黄人、哈利·波特和迪士尼角色的气球首次亮相。圣诞老人照例压轴。",
+        "CBS新闻报道称，来自夏威夷和南卡罗来纳等地的部分军乐队，为支付延长停留的费用不得不筹集数十万美元。美国国家公共电台（NPR）也报道了推迟后为住宿费募款的军乐队。纽约警方出动1000多名警察，并首次使用了新的反无人机设备。",
+        "CBS新闻报道称，受感恩节风暴影响，28日仍有数千户家庭停电。游行已经结束，但风暴灾后恢复和天气状况仍是这个假期的话题。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "minneapolis-somali-uber-driver-attack-death-nov-28-2026",
+     "field": "incidents",
+     "scores": [
+      6,
+      6,
+      8,
+      6
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "rd",
+       "q": "Somali Uber driver Minneapolis"
+      },
+      {
+       "p": "x",
+       "q": "Uber driver attacked Minneapolis CAIR"
+      }
+     ],
+     "source": {
+      "name": "CBS News 11/28",
+      "url": "https://www.cbsnews.com/news/uber-driver-attacked-dies-mohamed-yusuf/"
+     },
+     "text": {
+      "ko": {
+       "title": "미네소타 소말리계 우버 기사 피습 끝에 사망…CAIR \"증오범죄 의혹\"",
+       "summary": "미네소타에서 폭행당한 소말리계 미국인 우버 기사가 숨졌다. 이슬람권 시민단체 CAIR은 증오범죄 의혹이 있다고 밝혔고, 검찰은 용의자 혐의를 변경할 방침이다.",
        "body": []
       },
       "en": {
-       "title": "Trump-linked crypto WLFI plunges about 50% in a day to record low",
-       "summary": "CoinDesk and Reuters reported that WLFI, the World Liberty Financial token linked to President Trump, fell about 50% overnight to an all-time low.",
+       "title": "Somali-American Uber driver in Minnesota dies after assault; CAIR cites suspected hate crime",
+       "summary": "A Somali-American Uber driver who was assaulted in Minnesota has died. The Muslim civil rights group CAIR said a hate crime is suspected, and prosecutors plan to change the charges against the suspect.",
        "body": []
       },
       "ja": {
-       "title": "トランプ氏関連の暗号資産WLFI、1日で約50%急落し史上最安値",
-       "summary": "コインデスクとロイターは、トランプ大統領と関係の深いワールド・リバティ・ファイナンシャルのトークンWLFIが一夜で約50%下落し、過去最安値を付けたと伝えた。",
+       "title": "ミネソタでソマリア系ウーバー運転手が暴行され死亡　CAIR「ヘイトクライムの疑い」",
+       "summary": "ミネソタ州で暴行を受けたソマリア系米国人のウーバー運転手が死亡した。イスラム系市民団体CAIRはヘイトクライムの疑いがあると述べ、検察は容疑者の罪名を変更する方針だ。",
        "body": []
       },
       "zh": {
-       "title": "特朗普关联加密货币WLFI一日暴跌约50% 创历史新低",
-       "summary": "CoinDesk和路透社报道,与特朗普总统相关的World Liberty Financial代币WLFI一夜之间下跌约50%,创下历史最低价。",
+       "title": "明尼苏达州索马里裔优步司机遇袭身亡，CAIR称涉嫌仇恨犯罪",
+       "summary": "明尼苏达州一名遭殴打的索马里裔美国优步司机身亡。穆斯林民权组织CAIR表示存在仇恨犯罪嫌疑，检方计划变更对嫌疑人的指控罪名。",
        "body": []
       }
      }
@@ -273,115 +803,74 @@
    ],
    "cut": [
     {
-     "ko": "추수감사절 폭풍 후 전력 복구 (4.5)",
-     "en": "Power restoration after Thanksgiving storm (4.5)",
-     "ja": "感謝祭の暴風後の電力復旧 (4.5)",
-     "zh": "感恩节风暴后电力恢复 (4.5)"
+     "ko": "Tua Tagovailoa, 팰컨스 방출 (4.5)",
+     "en": "Tua Tagovailoa released by Falcons (4.5)",
+     "ja": "トゥア・タゴバイロア、ファルコンズを解雇 (4.5)",
+     "zh": "图阿·塔戈瓦伊罗被猎鹰队弃用 (4.5)"
+    },
+    {
+     "ko": "마사 스튜어트 추수감사절 오타 (3.0)",
+     "en": "Martha Stewart's Thanksgiving typo (3.0)",
+     "ja": "マーサ・スチュワートの感謝祭の誤字 (3.0)",
+     "zh": "玛莎·斯图尔特感恩节帖文出现错字 (3.0)"
     }
    ]
   },
   "japan": {
    "items": [
     {
-     "id": "ldp-third-child-10-million-yen-proposal-nov-28-2026",
-     "field": "politics",
+     "id": "thai-japanese-woman-murder-19-years-witnesses-nov-29-2026",
+     "field": "incidents",
      "scores": [
-      8,
-      8,
-      9,
-      6
-     ],
-     "youth": false,
-     "links": [
-      {
-       "p": "x",
-       "q": "第3子 1000万円"
-      },
-      {
-       "p": "x",
-       "q": "第3子以降 給付"
-      }
-     ],
-     "source": {
-      "name": "Yahoo!ニュース 11/28",
-      "url": "https://news.yahoo.co.jp/pickup/6604350?source=rss"
-     },
-     "text": {
-      "ko": {
-       "title": "자민당, 셋째 아이부터 1천만 엔 지급 제안…고령자 기준 70·75세 검토",
-       "summary": "자민당 인구전략본부가 셋째 이후 출산에 1천만 엔을 지급하자는 제언안을 정리해 이르면 다음 주 정부에 전달한다고 TBS 등이 전했다. 고령자 정의를 70·75세로 올리는 안도 담겼다.",
-       "body": []
-      },
-      "en": {
-       "title": "LDP proposes ¥10 million for third and later children; weighs raising 'elderly' threshold to 70 or 75",
-       "summary": "The Liberal Democratic Party's population strategy headquarters has drafted a proposal to pay ¥10 million for the birth of a third or subsequent child, to be submitted to the government as early as next week, TBS and others reported. It also includes raising the definition of elderly to 70 or 75.",
-       "body": []
-      },
-      "ja": {
-       "title": "自民、第3子以降に1000万円給付を提言 高齢者の定義は70・75歳案",
-       "summary": "自民党の人口戦略本部が、第3子以降の出産に1000万円を給付する提言案をまとめ、早ければ来週にも政府に提出するとTBSなどが伝えた。高齢者の定義を70歳・75歳に引き上げる案も盛り込まれた。",
-       "body": []
-      },
-      "zh": {
-       "title": "日本自民党提议第三个孩子起发放1000万日元 拟将老年人标准提至70岁或75岁",
-       "summary": "TBS等媒体报道,自民党人口战略本部整理出一份提案,建议对生育第三个及以后孩子的家庭发放1000万日元,最早下周提交政府。提案还包括把老年人的定义提高到70岁或75岁。",
-       "body": []
-      }
-     }
-    },
-    {
-     "id": "seki-education-minister-censure-motion-nov-26-2026",
-     "field": "politics",
-     "scores": [
-      7,
-      7,
-      9,
-      7
-     ],
-     "youth": false,
-     "links": [
-      {
-       "p": "x",
-       "q": "関文科相 辞任"
-      },
-      {
-       "p": "x",
-       "q": "関芳弘 政治資金"
-      }
-     ],
-     "source": {
-      "name": "読売新聞 (Google News) 11/28",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DRTVRbVVEa1JQSnJac1V6TjBma0dpRlpIeVBXZTBZZ2NORm84R2UwYWRSR1NsZlYxaEpZMlZKRlRGNGZ3MXd6emtnM2FEd05HdXpkREtiYUdSaWZVc2IxMjU5dFFsQQ?oc=5"
-     },
-     "text": {
-      "ko": {
-       "title": "세키 문과상 정치자금 의혹…이와테현 지사 \"사임 요구\"",
-       "summary": "세키 요시히로 문부과학상의 정치자금 의혹과 관련해 이와테현 다쓰미 지사가 사임을 요구했다. 이나다 전 방위상 강연 식사회 수입 300만 엔 계상 의혹도 새로 제기됐다.",
-       "body": []
-      },
-      "en": {
-       "title": "Education Minister Seki faces political funds allegations; Iwate governor demands resignation",
-       "summary": "Iwate Governor Tatsumi called for Education Minister Yoshihiro Seki to resign over allegations about his political funds. A new allegation also emerged that former Defense Minister Inada booked ¥3 million in lecture-dinner party income.",
-       "body": []
-      },
-      "ja": {
-       "title": "関文科相に政治資金疑惑 岩手県知事が辞任要求",
-       "summary": "関芳弘文部科学相の政治資金をめぐる疑惑で、岩手県の達増知事が辞任を求めた。稲田前防衛相の講演・食事会収入300万円の計上疑惑も新たに浮上した。",
-       "body": []
-      },
-      "zh": {
-       "title": "日本文部科学相关芳弘涉政治资金疑云 岩手县知事要求其辞职",
-       "summary": "围绕文部科学相关芳弘的政治资金疑云,岩手县知事达增要求其辞职。前防卫相稻田朋美涉嫌计入300万日元讲演餐会收入的新疑点也被曝出。",
-       "body": []
-      }
-     }
-    },
-    {
-     "id": "lisa-suzuki-tatsuhisa-divorce-nov-28-2026",
-     "field": "culture",
-     "scores": [
-      7,
       6,
+      5,
+      8,
+      5
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "タイ邦人殺害 重要参考人"
+      },
+      {
+       "p": "tt",
+       "q": "タイ 邦人殺害"
+      }
+     ],
+     "source": {
+      "name": "Yahoo!ニュース 11/29",
+      "url": "https://news.yahoo.co.jp/pickup/6604368"
+     },
+     "text": {
+      "ko": {
+       "title": "태국 일본인 여성 살해 19년 만에 중요 참고인 수 명 부상…공소시효 1년 미만",
+       "summary": "19년 전 태국에서 일본인 여성이 살해된 사건에서 태국 수사기관 취재 결과 중요 참고인 몇 명이 새로 떠올랐다고 보도됐다. 공소시효까지는 1년이 채 남지 않았다.",
+       "body": []
+      },
+      "en": {
+       "title": "19 years on, several new key witnesses emerge in murder of Japanese woman in Thailand; statute of limitations under a year away",
+       "summary": "Reports say Thai investigators have turned up several new key witnesses in the 19-year-old murder of a Japanese woman in Thailand. Less than a year remains before the statute of limitations runs out.",
+       "body": []
+      },
+      "ja": {
+       "title": "タイ邦人女性殺害から19年　重要参考人が複数浮上、時効まで1年を切る",
+       "summary": "19年前にタイで日本人女性が殺害された事件で、タイの捜査当局への取材により、新たに複数の重要参考人が浮上したと報じられた。時効まで残りは1年に満たない。",
+       "body": []
+      },
+      "zh": {
+       "title": "泰国日本女性遇害案时隔19年出现数名重要知情人，距追诉时效不足一年",
+       "summary": "据报道，19年前一名日本女性在泰国遇害的案件中，经采访泰国侦查机关发现，新出现了数名重要知情人。距追诉时效届满已不足一年。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "sangenjaya-station-underpass-assault-nov-29-2026",
+     "field": "incidents",
+     "scores": [
+      6,
+      5,
       9,
       4
      ],
@@ -389,36 +878,224 @@
      "links": [
       {
        "p": "x",
-       "q": "LiSA 離婚"
+       "q": "三軒茶屋 殴られ 意識不明"
       },
       {
        "p": "tt",
-       "q": "LiSA 離婚"
+       "q": "三軒茶屋 傷害"
       }
      ],
      "source": {
-      "name": "テレ朝NEWS (Google News) 11/28",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fOENwbndDUURBSDBrakt3ZDFOVFdrLVFJRjdiNG51ZUZNLUN5ODA1YTlvSmpzYXVjRVdvRVVlQlJzT2lrUzNZaGxKdEhJWWZIVTQxZlA3b2dJWFlfdXVLTnFGRlFrbjVqWkM1R3p2d3c?oc=5"
+      "name": "TBS NEWS DIG 11/29",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DTUhZTUUwSmY0OGZvVG9GOVZwUmNTMkhraGxOWF9jTGpZaVpUQUc1WGVnTWYzQm1sZTJXSWpCR2cySzJpUzVxem9HT0ZLeHB0dkxjZ0VrSUFwQ19STTZHNmZ6WUFXT3VsRFgwZ1c0ekExcGgxRGh1VkdBZkViQzQ?oc=5"
      },
      "text": {
       "ko": {
-       "title": "가수 LiSA·성우 스즈키 다쓰히사 이혼 발표…육아는 협력",
-       "summary": "LiSA와 스즈키 다쓰히사가 \"서로를 존중하며 대화를 거듭한 끝에 내린 결론\"이라며 이혼을 발표했다. 2020년 1월 결혼을 발표한 뒤 6년 만이다.",
+       "title": "도쿄 산겐자야역 지하통로서 50대 남성 구타당해 의식불명…20대 추정 남성 도주",
+       "summary": "TBS는 산겐자야역 지하통로에서 50대 남성이 머리 등을 맞아 의식불명 상태이며 어깨가 부딪혀 시비가 붙은 것으로 보인다고 전했다. 경시청이 도주한 20대 추정 남성을 쫓고 있다.",
        "body": []
       },
       "en": {
-       "title": "Singer LiSA and voice actor Tatsuhisa Suzuki announce divorce, will co-parent",
-       "summary": "LiSA and Tatsuhisa Suzuki announced their divorce, saying it was a conclusion reached after repeated talks with mutual respect. It comes six years after they announced their marriage in January 2020.",
+       "title": "Man in his 50s beaten unconscious in underpass at Tokyo's Sangenjaya Station; suspect believed to be in his 20s flees",
+       "summary": "TBS reports that a man in his 50s was struck in the head and other areas in the underpass at Sangenjaya Station and remains unconscious, apparently after a dispute that began when shoulders bumped. The Metropolitan Police Department is searching for a man believed to be in his 20s who fled.",
        "body": []
       },
       "ja": {
-       "title": "歌手LiSAと声優・鈴木達央が離婚を発表 育児は協力",
-       "summary": "LiSAと鈴木達央が「お互いを尊重し話し合いを重ねた結果」として離婚を発表した。2020年1月に結婚を発表してから6年となる。",
+       "title": "三軒茶屋駅の地下通路で50代男性が殴られ意識不明　20代とみられる男は逃走",
+       "summary": "TBSによると、三軒茶屋駅の地下通路で50代の男性が頭などを殴られ意識不明の状態で、肩がぶつかったことでトラブルになったとみられる。警視庁は、逃げた20代とみられる男の行方を追っている。",
        "body": []
       },
       "zh": {
-       "title": "歌手LiSA与声优铃木达央宣布离婚 将共同抚养孩子",
-       "summary": "LiSA与铃木达央宣布离婚,称这是“互相尊重、反复沟通后得出的结论”。距离两人2020年1月宣布结婚已过去6年。",
+       "title": "东京三轩茶屋站地下通道一名50多岁男子遭殴打昏迷，疑为20多岁的男子逃逸",
+       "summary": "据TBS报道，三轩茶屋站地下通道内，一名50多岁男子头部等处遭殴打，处于昏迷状态，疑因肩膀相撞引发纠纷。警视厅正在追捕逃逸的疑为20多岁的男子。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "chiba-togane-road-crash-two-women-dead-nov-29-2026",
+     "field": "incidents",
+     "scores": [
+      6,
+      4,
+      9,
+      3
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "千葉東金道路 多重事故"
+      },
+      {
+       "p": "tt",
+       "q": "東金道路 事故"
+      }
+     ],
+     "source": {
+      "name": "TBS NEWS DIG 11/29",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OS1RXVjRYdXl3YTZQTmhENDJQdi1VekFRQVlDUmdkTTF5UkdXUUE4cWZBbmJORWs5YWNNYjV5Sm1fSGNTbmM1NDBGVHhIV2cwTmNkN2Z0WQ?oc=5"
+     },
+     "text": {
+      "ko": {
+       "title": "지바 도가네도로 차량 5대 연쇄 사고…전복 차량 20대 여성 2명 사망",
+       "summary": "TBS는 지바 도가네도로에서 차량 약 5대가 얽힌 다중 사고가 나 전복된 차에 타고 있던 20대 여성 2명이 숨졌다고 전했다. 상행선 일부 구간이 한때 통제됐다.",
+       "body": []
+      },
+      "en": {
+       "title": "Five-vehicle pileup on Chiba's Togane Road: two women in their 20s in overturned car killed",
+       "summary": "TBS reports that a multi-vehicle crash involving about five cars on the Togane Road in Chiba killed two women in their 20s who were in an overturned car. Part of the inbound lanes was closed for a time.",
+       "body": []
+      },
+      "ja": {
+       "title": "千葉・東金道路で車5台の多重事故　横転した車の20代女性2人が死亡",
+       "summary": "TBSによると、千葉県の東金道路で車約5台が絡む多重事故が起き、横転した車に乗っていた20代の女性2人が死亡した。上り線の一部区間が一時通行止めとなった。",
+       "body": []
+      },
+      "zh": {
+       "title": "千叶东金道路5车连环相撞，翻覆车辆内两名20多岁女性死亡",
+       "summary": "据TBS报道，千叶县东金道路发生约5辆车卷入的多车相撞事故，翻覆车辆上的两名20多岁女性死亡。上行线部分路段一度封闭。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "chrome-158-security-update-1password-breach-nov-29-2026",
+     "field": "tech",
+     "scores": [
+      6,
+      6,
+      8,
+      4
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "Chrome 158 脆弱性"
+      },
+      {
+       "p": "x",
+       "q": "1Password 不正アクセス"
+      }
+     ],
+     "source": {
+      "name": "週末の「気になるニュース」 11/29",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fZy14VHl6UWhvV19fT3llaGpEUHpndmNVZEZJUjZ1NzNjQVRvel85dzlhUDV6QTZ0dTE0YnF1MmdtaGF5Z2t5MGk3SFFnM3FLdEdjYTRuMmtIUGp0dmVMdzlDMlVmYkdsMFRpZlJvSdIBaEFVX3lxTE9kXzlHeEYtdWc3R3BUUHh3UW5TUkNUNXZqQWJpckp4MjBJMTFuSTdwSkV6N2ItLVZLV1FCODZxSzNnOGNuS1M4c2dlenBLSmQtdHJfUlVIcm5Pb0ppOEhFNlVLdG9iNV9p?oc=5"
+     },
+     "text": {
+      "ko": {
+       "title": "구글 크롬 158 첫 보안 업데이트로 최고 심각도 취약점 수정…1Password 부정 접근 보도",
+       "summary": "주말 IT 뉴스 정리에서 Google Chrome 158의 첫 보안 업데이트가 심각도 최고 취약점을 수정했다고 전했다. 같은 정리에서 1Password가 부정 접근을 받아 데이터가 유출됐다는 소식도 다뤘다.",
+       "body": []
+      },
+      "en": {
+       "title": "Google Chrome 158's first security update fixes top-severity flaw; 1Password unauthorized access reported",
+       "summary": "A weekend IT news roundup reported that the first security update to Google Chrome 158 fixes a vulnerability of the highest severity. The same roundup also covered news that 1Password suffered unauthorized access and a data leak.",
+       "body": []
+      },
+      "ja": {
+       "title": "Google Chrome 158の初のセキュリティ更新で最高の重大度の脆弱性を修正　1Passwordに不正アクセスとの報道",
+       "summary": "週末のIT関連ニュースまとめは、Google Chrome 158の最初のセキュリティ更新で、重大度が最も高い脆弱性が修正されたと伝えた。同まとめでは、1Passwordが不正アクセスを受けてデータが流出したとの話題も取り上げた。",
+       "body": []
+      },
+      "zh": {
+       "title": "谷歌Chrome 158首个安全更新修复最高危漏洞，1Password被曝遭非法访问",
+       "summary": "周末IT新闻汇总报道称，谷歌Chrome 158的首个安全更新修复了严重程度最高的漏洞。该汇总还提到1Password遭到非法访问、数据泄露的消息。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "hanshin-fa-kojima-kazuya-nov-29-2026",
+     "field": "culture",
+     "scores": [
+      6,
+      4,
+      8,
+      5
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "阪神 小島和哉 FA"
+      },
+      {
+       "p": "tt",
+       "q": "阪神 FA 小島"
+      }
+     ],
+     "source": {
+      "name": "Yahoo!ニュース 11/29",
+      "url": "https://news.yahoo.co.jp/pickup/6604371?source=rss"
+     },
+     "text": {
+      "ko": {
+       "title": "한신, FA 고지마 가즈야 영입 유력…나카가와 게이타에 이어",
+       "summary": "Yahoo!뉴스 헤드라인은 한신이 FA 고지마 가즈야 영입도 유력하다고 전했다. 앞서 한신은 FA 나카가와 게이타와 합의한 상태다.",
+       "body": []
+      },
+      "en": {
+       "title": "Hanshin likely to sign free agent Kazuya Kojima, following Keita Nakagawa",
+       "summary": "A Yahoo! News headline says Hanshin is also likely to sign free agent Kazuya Kojima. Hanshin has already reached an agreement with free agent Keita Nakagawa.",
+       "body": []
+      },
+      "ja": {
+       "title": "阪神、FA小島和哉の獲得も有力　中川圭太に続き",
+       "summary": "Yahoo!ニュースの見出しは、阪神がFAの小島和哉投手の獲得も有力だと伝えた。阪神はすでにFAの中川圭太内野手と合意している。",
+       "body": []
+      },
+      "zh": {
+       "title": "阪神有望签下自由球员小岛和哉，继中川圭太之后",
+       "summary": "Yahoo!新闻的标题称，阪神老虎队有望签下自由球员小岛和哉。此前阪神已与自由球员中川圭太达成一致。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "inohara-yoshihiko-chiken-no-s-first-lead-nov-29-2026",
+     "field": "culture",
+     "scores": [
+      6,
+      4,
+      7,
+      4
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "井ノ原快彦 地検のS"
+      },
+      {
+       "p": "tt",
+       "q": "地検のS"
+      }
+     ],
+     "source": {
+      "name": "Yahoo!ニュース 11/28",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RRUdHamdISGJHRzJZdDRNNFdzdnlSMXFLRDRST1NkNUpGdWRMUGFFekh4R21RSmhpb0p2ckVabTZLX0UzQm1iTWVlUnJfemJXcGVveURtQjFTeDQyYW0teEFWMHRiSXBVVWRnQmNXSFFfYVNGeDhROWZWV0JaaWM?oc=5"
+     },
+     "text": {
+      "ko": {
+       "title": "이노하라 요시히코, 테레비도쿄 드라마 첫 출연·첫 주연 『지검의 S』…백발 비주얼 공개",
+       "summary": "이노하라 요시히코가 『지검의 S』로 테레비도쿄 드라마에 처음 출연하며 첫 주연을 맡는다. 백발 비주얼도 공개됐다.",
+       "body": []
+      },
+      "en": {
+       "title": "Yoshihiko Inohara makes TV Tokyo drama debut and first lead role in \"Chiken no S\"; white-haired look unveiled",
+       "summary": "Yoshihiko Inohara will appear in a TV Tokyo drama for the first time, taking his first lead role in \"Chiken no S\" (Prosecutor's Office S). His white-haired look has also been unveiled.",
+       "body": []
+      },
+      "ja": {
+       "title": "井ノ原快彦、テレビ東京ドラマ初出演・初主演『地検のS』　白髪のビジュアル公開",
+       "summary": "井ノ原快彦が『地検のS』でテレビ東京のドラマに初出演し、初主演を務める。白髪のビジュアルも公開された。",
+       "body": []
+      },
+      "zh": {
+       "title": "井之原快彦首次出演东京电视台电视剧并首度担纲主演《地检之S》，白发造型曝光",
+       "summary": "井之原快彦将在《地检之S》中首次出演东京电视台的电视剧，并首度担任主演。白发造型也已公开。",
        "body": []
       }
      }
@@ -426,58 +1103,252 @@
    ],
    "cut": [
     {
-     "ko": "NHK배 피겨 후속 보도 (4.8)",
-     "en": "NHK Trophy figure skating follow-up (4.8)",
-     "ja": "NHK杯フィギュア続報 (4.8)",
-     "zh": "NHK杯花样滑冰后续报道 (4.8)"
+     "ko": "럭비 일본 대표팀 웨일스에 완패 (4.8)",
+     "en": "Rugby Japan routed by Wales (4.8)",
+     "ja": "ラグビー日本代表、ウェールズに完敗 (4.8)",
+     "zh": "日本橄榄球队惨败于威尔士 (4.8)"
+    },
+    {
+     "ko": "맥시멈 의류 트렌드 '외출용 잠옷' (4.0)",
+     "en": "Maximalist fashion trend: \"going-out pajamas\" (4.0)",
+     "ja": "マキシマム系ファッショントレンド「外出用パジャマ」 (4.0)",
+     "zh": "极繁风穿搭趋势“外出睡衣” (4.0)"
     }
    ]
   },
   "china": {
    "items": [
     {
-     "id": "china-jian20a-zhuhai-airshow-nov-28-2026",
+     "id": "china-party-discipline-vetting-2027-congress-nov-29-2026",
      "field": "politics",
      "scores": [
+      6,
       7,
       8,
-      9,
-      6
+      7
      ],
      "youth": false,
      "links": [
       {
        "p": "wb",
-       "q": "珠海航展 歼-35A"
+       "q": "二十一大 人事 审查"
       },
       {
        "p": "wb",
-       "q": "歼-35A"
+       "q": "党纪 习近平"
       }
      ],
      "source": {
       "name": "SCMP 11/28",
-      "url": "https://www.scmp.com/news/china/military/article/3376138/zhuhai-air-show-chinas-j-35a-stealth-jet-and-delayed-ma700-turboprop-take-spotlight"
+      "url": "https://www.scmp.com/news/china/politics/article/3376004/how-xis-party-discipline-playbook-signals-strict-vetting-ahead-2027-congress"
      },
      "text": {
       "ko": {
-       "title": "주하이 에어쇼 앞두고 J-35A 스텔스기·지연된 MA700 집결",
-       "summary": "제16회 중국 국제항공우주박람회를 앞두고 J-35A 스텔스기와 오랫동안 지연된 MA700 지역 터보프롭기가 주하이 진완 공항에 도착했다. 연합조보는 J-35A가 처음 실물로 전시관에 전시된다고 전했다.",
+       "title": "SCMP \"시진핑의 당 규율 방식, 2027년 당대회 앞둔 엄격한 인사 검증 시사\"",
+       "summary": "SCMP가 시진핑 주석의 당 규율 운용 방식이 2027년 당대회를 앞둔 엄격한 인사 검증을 뜻한다고 분석했다.",
        "body": []
       },
       "en": {
-       "title": "J-35A stealth fighter and delayed MA700 gather ahead of Zhuhai Airshow",
-       "summary": "Ahead of the 16th China International Aviation and Aerospace Exhibition, the J-35A stealth fighter and the long-delayed MA700 regional turboprop arrived at Zhuhai Jinwan Airport. Lianhe Zaobao reported the J-35A will be shown in person in an exhibition hall for the first time.",
+       "title": "SCMP: How Xi's party discipline playbook signals strict vetting ahead of 2027 congress",
+       "summary": "The South China Morning Post analyzed that President Xi Jinping's approach to party discipline points to strict personnel vetting ahead of the 2027 party congress.",
        "body": []
       },
       "ja": {
-       "title": "珠海航空ショー直前、J-35Aステルス機と遅延のMA700が集結",
-       "summary": "第16回中国国際航空宇宙博覧会を前に、J-35Aステルス戦闘機と開発が長く遅れていたMA700地域ターボプロップ機が珠海金湾空港に到着した。聯合早報は、J-35Aが実機として展示ホールで初めて公開されると伝えた。",
+       "title": "SCMP「習近平氏の党規律の手法は、2027年党大会を前にした厳格な人事審査を示唆」",
+       "summary": "サウスチャイナ・モーニング・ポスト（SCMP）は、習近平国家主席の党規律の運用手法は、2027年の党大会を前にした厳格な人事審査を意味すると分析した。",
        "body": []
       },
       "zh": {
-       "title": "珠海航展在即 歼-35A隐身战机与延期的MA700齐聚",
-       "summary": "第十六届中国国际航空航天博览会开幕在即,歼-35A隐身战机和长期延误的MA700支线涡桨飞机已抵达珠海金湾机场。《联合早报》称,歼-35A将首次以实机形式在展馆内展出。",
+       "title": "南华早报：习近平的党纪做法预示2027年党代会前将严格审查人事",
+       "summary": "《南华早报》分析称，习近平主席运用党纪的方式，意味着2027年党代会前将对人事进行严格审查。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "ai-short-drama-same-face-peoples-daily-nov-29-2026",
+     "field": "culture",
+     "scores": [
+      6,
+      5,
+      8,
+      5
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "wb",
+       "q": "AI短剧 千人一面"
+      },
+      {
+       "p": "wb",
+       "q": "人民日报 AI短剧"
+      }
+     ],
+     "source": {
+      "name": "인민일보(펑황망 재전재) 11/28",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CQnBNa1dDVmhQM2hMU2xjS1lxVWN4MzNOcFg2MDNOczBBbXRraFVXVm9RX1FuRlJEQ1V6YXF6dklZZmN1SGY3dVI1NXU?oc=5"
+     },
+     "text": {
+      "ko": {
+       "title": "인민일보, AI 숏드라마 '천편일률 얼굴' 비판…\"공장식 얼굴로는 인심 못 잡는다\"",
+       "summary": "인민일보가 AI로 만든 숏드라마 속 인물이 비슷한 얼굴로 쏟아지는 문제를 비평하는 글을 냈다. 제목은 '流水线脸留不住人心'(공장식 얼굴은 사람 마음을 붙잡지 못한다)이다.",
+       "body": []
+      },
+      "en": {
+       "title": "People's Daily criticizes AI short dramas' \"same face\" problem: \"assembly-line faces can't hold hearts\"",
+       "summary": "People's Daily ran a commentary on the flood of look-alike faces among characters in AI-made short dramas. Its headline is \"流水线脸留不住人心\" (assembly-line faces can't hold people's hearts).",
+       "body": []
+      },
+      "ja": {
+       "title": "人民日報、AIショートドラマの「同じ顔」を批判「流れ作業の顔では人心をつかめない」",
+       "summary": "人民日報は、AIで作られたショートドラマの登場人物が似た顔ばかりになっている問題を批評する文章を掲載した。見出しは「流水線脸留不住人心」（流れ作業のような顔は人の心をつなぎとめられない）。",
+       "body": []
+      },
+      "zh": {
+       "title": "人民日报批评AI短剧“千人一面”：流水线脸留不住人心",
+       "summary": "人民日报刊发评论文章，批评AI制作的短剧中人物面孔雷同、泛滥成灾的问题。标题为《流水线脸留不住人心》。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "shenzhen-hi-tech-fair-1750-yi-deals-nov-29-2026",
+     "field": "tech",
+     "scores": [
+      5,
+      5,
+      7,
+      5
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "wb",
+       "q": "高交会 成交"
+      },
+      {
+       "p": "wb",
+       "q": "高交会 1750亿"
+      }
+     ],
+     "source": {
+      "name": "신화망 11/28",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82VFZkM2EzN0k5NE5lOWI4U1UyMEI5Wmdya1hHczYyclg1R1JaTFcwQkxsMU1FUUNzUnRNQWpPcUx3X0c5TVFWTVE1dmNGVWVwN2ZEdFZka1hLeUlnamktb0FfRU9kMVFnUGZLZUxNaDdqMTltS1p0cGI2MUt1dw?oc=5"
+     },
+     "text": {
+      "ko": {
+       "title": "제28회 선전 하이테크페어 의향 거래액 1750억 위안 돌파",
+       "summary": "신화망은 제28회 중국국제하이테크성과교역회(高交会)의 의향 거래 금액이 1750억 위안을 넘었다고 전했다.",
+       "body": []
+      },
+      "en": {
+       "title": "28th Shenzhen High-Tech Fair: intended deals top 175 billion yuan",
+       "summary": "Xinhuanet reported that the value of intended transactions at the 28th China Hi-Tech Fair (CHTF) exceeded 175 billion yuan.",
+       "body": []
+      },
+      "ja": {
+       "title": "第28回深圳ハイテクフェア、成約意向額が1750億元を突破",
+       "summary": "新華網は、第28回中国国際ハイテク成果交易会（高交会）の成約意向額が1750億元を超えたと伝えた。",
+       "body": []
+      },
+      "zh": {
+       "title": "第二十八届深圳高交会意向成交额突破1750亿元",
+       "summary": "新华网报道，第二十八届中国国际高新技术成果交易会（高交会）的意向成交金额超过1750亿元。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "xinjiang-oilfield-gas-17m-cubic-meters-record-nov-29-2026",
+     "field": "tech",
+     "scores": [
+      5,
+      5,
+      8,
+      5
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "wb",
+       "q": "新疆油田 天然气 历史新高"
+      },
+      {
+       "p": "wb",
+       "q": "新疆油田"
+      }
+     ],
+     "source": {
+      "name": "财联社 11/29",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9DVXU0VXppYThGRkgycnUwUl9JUWRJMHpRRVR5alhCa0NlRmlUb2xXdFI2R0o0d2dtZm13R1padmhsN3VQSjNhOQ?oc=5"
+     },
+     "text": {
+      "ko": {
+       "title": "신장유전 천연가스 일 생산량 1700만㎥ 돌파…역대 최고",
+       "summary": "재련사는 신장유전의 천연가스 하루 생산량이 1700만 입방미터를 넘어 사상 최고를 기록했다고 전했다.",
+       "body": []
+      },
+      "en": {
+       "title": "Xinjiang Oilfield natural gas output tops 17 million cubic meters a day, a record",
+       "summary": "Cailianshe reported that daily natural gas output at the Xinjiang Oilfield exceeded 17 million cubic meters, a record high.",
+       "body": []
+      },
+      "ja": {
+       "title": "新疆油田の天然ガス日産量が1700万立方メートル突破、過去最高",
+       "summary": "財聯社は、新疆油田の天然ガス日産量が1700万立方メートルを超え、過去最高を記録したと伝えた。",
+       "body": []
+      },
+      "zh": {
+       "title": "新疆油田天然气日产量突破1700万立方米，创历史新高",
+       "summary": "财联社报道，新疆油田天然气日产量突破1700万立方米，创历史新高。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "china-wind-blue-alert-7-provinces-nov-29-2026",
+     "field": "incidents",
+     "scores": [
+      5,
+      4,
+      9,
+      3
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "wb",
+       "q": "大风蓝色预警"
+      },
+      {
+       "p": "wb",
+       "q": "内蒙古 大风"
+      }
+     ],
+     "source": {
+      "name": "중국과기망 11/29",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxVTFjUXdfSHUyT0NXQldXcE5OX3dzdHVtVE15SkZhX2kwYko1dmRMekRSYklUb2JlVko1bFA5TG50Zk9vd1FYRHQ2YUE4SUlDT3VfOFJka25DZHZISlRaQmRTU3JDWWxJWGpIU0tMU1Y?oc=5"
+     },
+     "text": {
+      "ko": {
+       "title": "중국 7개 성·구에 강풍 청색경보…내몽골·허베이 순간 풍속 7~9급",
+       "summary": "중국과기망은 내몽골·허베이 등 7개 성·자치구에 강풍 청색경보가 발령됐고 돌풍이 7~9급에 이를 수 있다고 전했다.",
+       "body": []
+      },
+      "en": {
+       "title": "Blue wind alerts for 7 Chinese provincial regions; gusts of force 7–9 in Inner Mongolia, Hebei",
+       "summary": "China Science and Technology Net reported that blue wind alerts have been issued for seven provinces and autonomous regions, including Inner Mongolia and Hebei, with gusts that could reach force 7 to 9.",
+       "body": []
+      },
+      "ja": {
+       "title": "中国7省・区に強風の青色警報　内モンゴル・河北で瞬間風速7～9級",
+       "summary": "中国科技網は、内モンゴル、河北など7つの省・自治区に強風の青色警報が出され、突風が7～9級に達する可能性があると伝えた。",
+       "body": []
+      },
+      "zh": {
+       "title": "中国7省区发布大风蓝色预警，内蒙古、河北阵风7至9级",
+       "summary": "中国科技网报道，内蒙古、河北等7个省区发布大风蓝色预警，阵风可达7至9级。",
        "body": []
       }
      }
@@ -485,132 +1356,18 @@
    ],
    "cut": [
     {
-     "ko": "중국 U17 월드컵 토너먼트 후속 (4.6)",
-     "en": "China at U17 World Cup knockout stage follow-up (4.6)",
-     "ja": "中国U17ワールドカップ決勝トーナメント続報 (4.6)",
-     "zh": "中国队U17世界杯淘汰赛后续 (4.6)"
+     "ko": "중국 남자농구 3점 성공률 16% 지적 (4.5)",
+     "en": "China men's basketball criticized for 16% three-point shooting (4.5)",
+     "ja": "中国男子バスケ、3ポイント成功率16%を指摘される (4.5)",
+     "zh": "中国男篮三分命中率仅16%遭指摘 (4.5)"
     }
    ]
   },
   "world": {
    "items": [
     {
-     "id": "spain-general-election-nov-29-2026-vox-kingmaker",
+     "id": "eisenkot-coalition-talks-likud-stalling-nov-27-2026",
      "field": "politics",
-     "scores": [
-      9,
-      9,
-      10,
-      7
-     ],
-     "youth": false,
-     "links": [
-      {
-       "p": "x",
-       "q": "elecciones generales 2026"
-      },
-      {
-       "p": "x",
-       "q": "Vox elecciones"
-      }
-     ],
-     "source": {
-      "name": "Euronews 11/28",
-      "url": "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent"
-     },
-     "text": {
-      "ko": {
-       "title": "스페인 총선 29일 투표…유권자 3860만 명, 산체스 집권 연장 여부 가른다",
-       "summary": "스페인은 29일 총선을 치른다. 3860만 명 이상이 하원 350석과 상원 209석을 뽑는 선거로, 산체스 총리의 집권 연장 또는 페이호 국민당 대표의 정권 교체가 걸려 있다.",
-       "body": [
-        "스페인에서 29일 총선이 열린다. 유권자는 3860만 명 이상이며 하원 350석과 상원 209석을 뽑는다. 투표는 오전 9시에 시작해 오후 8시에 끝나고, 결과는 밤 10시 30분부터 차례로 나온다.",
-        "2018년부터 집권한 페드로 산체스(사회노동당) 총리가 자리를 지킬지, 알베르토 누녜스 페이호(국민당) 대표가 집권할지가 쟁점이다. 주거 문제, 이민, 물가 상승, 부패 의혹이 선거운동의 중심이었다. CBS는 극우 정당이 수십 년 만에 처음 권력에 접근할 수 있다고 전했다.",
-        "28일은 후보들이 선거운동을 멈추는 '성찰의 날'이었다. 당국은 국가경찰과 치안경비대 등 10만727명을 투표소에 배치하고 사이버 보안과 허위정보 대응을 강화했다. 이번 선거에는 2억4300만 유로 넘는 예산이 들어간다.",
-        "개표 결과에 따라 연정 협상이 길어질 수 있다. 극우 복스가 캐스팅보트를 쥘지가 관건이다. 디지털 신분증 앱 MiDNI로도 신원 확인이 가능하다."
-       ]
-      },
-      "en": {
-       "title": "Spain votes in general election on the 29th: 38.6 million voters to decide whether Sánchez stays in power",
-       "summary": "Spain holds a general election on the 29th. More than 38.6 million voters will choose 350 seats in the Congress of Deputies and 209 in the Senate, with Prime Minister Sánchez's hold on power or a change of government under Popular Party leader Feijóo at stake.",
-       "body": [
-        "Spain holds a general election on the 29th. More than 38.6 million people are eligible to vote, electing 350 seats in the Congress of Deputies and 209 in the Senate. Polls open at 9 a.m. and close at 8 p.m., with results coming in from 10:30 p.m.",
-        "The question is whether Prime Minister Pedro Sánchez of the Socialist Workers' Party, in office since 2018, keeps his job or Alberto Núñez Feijóo of the Popular Party takes over. Housing, immigration, rising prices and corruption allegations dominated the campaign. CBS reported that a far-right party could come close to power for the first time in decades.",
-        "The 28th was a 'day of reflection' when candidates stopped campaigning. Authorities deployed 100,727 officers, including National Police and Civil Guard, to polling stations and stepped up cybersecurity and efforts against disinformation. The election costs more than €243 million.",
-        "Coalition talks could drag on depending on the count. A key question is whether the far-right Vox becomes kingmaker. Voters can also verify their identity with the digital ID app MiDNI."
-       ]
-      },
-      "ja": {
-       "title": "スペイン総選挙29日投票 有権者3860万人、サンチェス政権の継続か交代か",
-       "summary": "スペインは29日に総選挙を行う。3860万人超の有権者が下院350議席と上院209議席を選び、サンチェス首相の政権継続か、フェイホー国民党党首への政権交代かが問われる。",
-       "body": [
-        "スペインで29日、総選挙が行われる。有権者は3860万人超で、下院350議席と上院209議席を選ぶ。投票は午前9時に始まり午後8時に終了、結果は午後10時30分から順次出る。",
-        "2018年から政権を担うペドロ・サンチェス首相(社会労働党)が続投するのか、アルベルト・ヌニェス・フェイホー党首(国民党)が政権を奪うのかが焦点だ。住宅問題、移民、物価上昇、汚職疑惑が選挙戦の中心だった。CBSは、極右政党が数十年ぶりに権力に近づく可能性があると伝えた。",
-        "28日は候補者が選挙運動を止める「熟慮の日」だった。当局は国家警察や治安警備隊など10万727人を投票所に配置し、サイバーセキュリティーと偽情報対策を強化した。今回の選挙には2億4300万ユーロ超の予算がかかる。",
-        "開票結果次第では連立交渉が長引く可能性がある。極右ボックスがキャスティングボートを握るかが鍵となる。デジタルID「MiDNI」アプリでも本人確認ができる。"
-       ]
-      },
-      "zh": {
-       "title": "西班牙29日举行大选 3860万选民决定桑切斯能否继续执政",
-       "summary": "西班牙将于29日举行大选。逾3860万选民将选出众议院350席和参议院209席,关乎桑切斯首相能否继续执政,还是由人民党党魁费霍实现政权更迭。",
-       "body": [
-        "西班牙将于29日举行大选。选民超过3860万人,将选出众议院350席和参议院209席。投票上午9点开始、晚上8点结束,结果从晚上10点30分起陆续公布。",
-        "焦点在于2018年起执政的佩德罗·桑切斯首相(工人社会党)能否留任,还是由阿尔韦托·努涅斯·费霍(人民党)上台。住房、移民、物价上涨和腐败指控是竞选的核心议题。哥伦比亚广播公司(CBS)称,极右翼政党可能数十年来首次接近权力。",
-        "28日是候选人停止竞选的“反思日”。当局在投票站部署了国家警察和国民警卫队等共10万727人,并加强了网络安全和打击虚假信息的力度。此次选举预算超过2.43亿欧元。",
-        "视计票结果而定,组阁谈判可能拖长。极右翼的呼声党(Vox)能否成为关键少数是看点。选民还可以通过数字身份应用MiDNI验证身份。"
-       ]
-      }
-     }
-    },
-    {
-     "id": "victoria-election-labor-wipeout-nov-28-2026",
-     "field": "politics",
-     "scores": [
-      7,
-      6,
-      10,
-      6
-     ],
-     "youth": false,
-     "links": [
-      {
-       "p": "x",
-       "q": "Victoria election"
-      },
-      {
-       "p": "rd",
-       "q": "Victorian election Jess Wilson"
-      }
-     ],
-     "source": {
-      "name": "The Guardian 11/28",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results"
-     },
-     "text": {
-      "ko": {
-       "title": "호주 빅토리아주 선거, 야당 연합 과반…제스 윌슨 첫 직선 여성 주총리",
-       "summary": "가디언은 빅토리아주 선거에서 야권 연합이 과반을 얻었고 노동당이 역사적 패배를 당했다고 전했다. 벤 캐럴 후보도 의석을 잃었고 녹색당과 원네이션이 약진했다.",
-       "body": []
-      },
-      "en": {
-       "title": "Victoria state election: Coalition wins majority, Jess Wilson set to be first directly elected female premier",
-       "summary": "The Guardian reported that the opposition Coalition won a majority in the Victorian state election and Labor suffered a historic defeat. Labor's Ben Carroll also lost his seat, and the Greens and One Nation made gains.",
-       "body": []
-      },
-      "ja": {
-       "title": "豪ビクトリア州選挙、野党連合が過半数 ジェス・ウィルソン氏が初の選挙で選ばれる女性州首相に",
-       "summary": "ガーディアンは、ビクトリア州選挙で野党連合が過半数を獲得し、労働党が歴史的敗北を喫したと伝えた。ベン・キャロル氏も議席を失い、緑の党とワン・ネーションが躍進した。",
-       "body": []
-      },
-      "zh": {
-       "title": "澳大利亚维多利亚州选举:在野联盟赢得过半议席 杰斯·威尔逊将成首位直选女州长",
-       "summary": "《卫报》报道,维多利亚州选举中在野联盟赢得过半议席,工党遭遇历史性惨败。本·卡罗尔也失去议席,绿党和一国党表现亮眼。",
-       "body": []
-      }
-     }
-    },
-    {
-     "id": "france-sp-outlook-negative-budget-nov-28-2026",
-     "field": "tech",
      "scores": [
       8,
       8,
@@ -621,267 +1378,133 @@
      "links": [
       {
        "p": "x",
-       "q": "France S&P outlook negative"
-      },
-      {
-       "p": "x",
-       "q": "note France S&P"
-      }
-     ],
-     "source": {
-      "name": "Euronews 11/28",
-      "url": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
-     },
-     "text": {
-      "ko": {
-       "title": "S&P, 프랑스 신용등급 전망 '부정적'으로 하향…A+는 유지",
-       "summary": "S&P 글로벌이 프랑스 국가신용등급 A+는 유지하되 전망을 안정적에서 부정적으로 낮췄다. 경제장관은 \"예산이 필요하다는 경고\"라고 말했다.",
-       "body": [
-        "신용평가사 S&P 글로벌은 28일 프랑스의 국가신용등급을 A+로 유지하면서 등급 전망을 안정적에서 부정적으로 내렸다. 추가 재정 조치가 없으면 2027년 재정적자가 국내총생산 대비 5.3%에 이를 것으로 내다봤다.",
-        "프랑스는 3분기 GDP가 0.2% 줄어 경기침체에 들어갔다. 국민의회는 정부의 2027년 예산안 첫 안을 부결했고, 예산 심의는 양원을 오가는 절차로 계속되고 있다. 전망 하향은 이 정치 교착과 맞물려 주목받았다.",
-        "롤랑 르스퀴르 경제장관은 이번 결정을 \"매우 분명한 경고\"라며 \"예산이 있어야 한다는 신호\"라고 말했다. 프랑스가 \"지켜보는 눈 아래 있다\"며 정치권에 재정 회복 방안을 믿을 수 있게 내놓으라고 촉구했다.",
-        "예산안 심의는 의회에서 계속된다. 예산이 통과되지 못하면 추가 신용 압박으로 이어질 수 있다는 점이 앞으로의 관건이다."
-       ]
-      },
-      "en": {
-       "title": "S&P cuts France's credit outlook to negative, keeps A+ rating",
-       "summary": "S&P Global kept France's sovereign rating at A+ but lowered the outlook from stable to negative. The economy minister called it a warning that France needs a budget.",
-       "body": [
-        "Credit rating agency S&P Global on the 28th kept France's sovereign rating at A+ while lowering the outlook from stable to negative. It projected that without further fiscal measures, the 2027 deficit would reach 5.3% of gross domestic product.",
-        "France entered recession as third-quarter GDP shrank 0.2%. The National Assembly rejected the government's first draft of the 2027 budget, and deliberations continue as the text moves between both chambers. The outlook cut drew attention given this political deadlock.",
-        "Economy Minister Roland Lescure called the decision a 'very clear warning' and a 'signal that we must have a budget.' He said France is 'under watch' and urged politicians to come up with a credible plan to restore public finances.",
-        "Budget deliberations continue in parliament. The key question ahead is whether failure to pass a budget would bring further pressure on France's credit."
-       ]
-      },
-      "ja": {
-       "title": "S&P、フランス格付け見通しを「ネガティブ」に引き下げ A+は維持",
-       "summary": "S&Pグローバルはフランスの国債格付けをA+に据え置いたが、見通しを「安定的」から「ネガティブ」に引き下げた。経済相は「予算が必要だという警告だ」と述べた。",
-       "body": [
-        "格付け会社S&Pグローバルは28日、フランスの国債格付けをA+に据え置いたまま、見通しを「安定的」から「ネガティブ」に下げた。追加の財政措置がなければ、2027年の財政赤字は国内総生産(GDP)比5.3%に達すると予測した。",
-        "フランスは7〜9月期のGDPが0.2%減少し、景気後退に入った。国民議会は政府の2027年予算案の第1案を否決し、予算審議は上下両院を行き来しながら続いている。見通しの引き下げは、この政治的な行き詰まりと重なって注目された。",
-        "ロラン・レスキュール経済相は今回の判断を「非常に明確な警告」「予算が必要だというシグナル」と述べた。フランスは「監視下にある」として、政界に財政再建策を信頼できる形で示すよう求めた。",
-        "予算審議は議会で続く。予算が成立しなければ、さらなる格付け圧力につながりかねない点が今後の焦点だ。"
-       ]
-      },
-      "zh": {
-       "title": "标普将法国信用评级展望下调至“负面” 维持A+评级",
-       "summary": "标普全球维持法国主权信用评级A+,但将展望从“稳定”下调至“负面”。经济部长称这是“需要预算的警告”。",
-       "body": [
-        "评级机构标普全球28日维持法国主权信用评级A+,同时将评级展望从“稳定”下调至“负面”。标普预计,若无进一步财政措施,2027年财政赤字将达国内生产总值(GDP)的5.3%。",
-        "法国第三季度GDP下降0.2%,陷入经济衰退。国民议会否决了政府2027年预算案的首个版本,预算审议仍在两院之间往返进行。展望下调与这一政治僵局叠加,备受关注。",
-        "经济部长罗兰·勒斯屈尔称此次决定是“非常明确的警告”,是“必须有预算的信号”。他表示法国“正受到关注”,敦促政界拿出可信的财政修复方案。",
-        "预算审议将在议会继续。若预算无法通过,可能带来进一步的信用压力,这是接下来的关键。"
-       ]
-      }
-     }
-    },
-    {
-     "id": "itlos-rejects-argentina-falklands-sea-lion-oil-nov-28-2026",
-     "field": "politics",
-     "scores": [
-      7,
-      7,
-      10,
-      6
-     ],
-     "youth": false,
-     "links": [
-      {
-       "p": "x",
-       "q": "Falklands oil drilling"
+       "q": "Netanyahu Eisenkot rotating premiership"
       },
       {
        "p": "rd",
-       "q": "Falkland Islands Argentina tribunal"
+       "q": "Netanyahu Eisenkot"
       }
      ],
      "source": {
-      "name": "Euronews 11/28",
-      "url": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands"
+      "name": "DW 11/28",
+      "url": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422"
      },
      "text": {
       "ko": {
-       "title": "국제해양법재판소, 아르헨티나의 포클랜드 석유 시추 중단 요구 기각",
-       "summary": "함부르크의 국제해양법재판소(ITLOS)가 28일 아르헨티나의 포클랜드 해상 유전 사업 중단 요구를 18대 3으로 기각했다. 아르헨티나는 중재 절차로 다툴 뜻을 밝혔다.",
+       "title": "네타냐후, 아이젠코트에 총리직 먼저 넘기는 순환 총리 제안…29일 회동",
+       "summary": "네타냐후 이스라엘 총리가 라이벌 아이젠코트가 먼저 총리를 맡는 통합정부를 제안했고 두 사람이 29일 오전 만나 연정 협상을 하기로 했다.",
        "body": [
-        "국제해양법재판소는 28일 포클랜드제도 북쪽 해상 석유 개발을 막아 달라는 아르헨티나의 요청을 18대 3으로 기각했다. 대상은 21억 달러 규모 '시라이언' 사업으로, 영국 록호퍼 익스플로레이션과 이스라엘 나비타스 페트롤륨이 개발하며 섬에서 약 220km 북쪽에 있다.",
-        "재판부는 아르헨티나의 주장이 영유권 판단 없이는 다룰 수 없고 영유권은 유엔해양법협약 범위 밖이라고 밝혔다. 영국과 아르헨티나의 수십 년 된 영유권 분쟁이 다시 불붙었다.",
-        "밀레이 정부 측은 \"이 결정이 마지막 말은 아니다\"라며 별도 중재재판에서 다투겠다고 밝혔다. 영국 정부는 결정을 환영하며 주권과 주민 자결권을 재확인하고 아르헨티나에 경제적 압박을 멈추라고 요구했다. 2013년 주민투표에서는 99% 넘게 영국령 유지를 택했다.",
-        "시추는 2027년 3월 시작해 2028년 생산에 들어갈 계획이다. 아르헨티나는 관련 기업에 대한 경제적 압박을 이어가겠다는 입장이다."
+        "이스라엘 임시 총리 베냐민 네타냐후는 28일 늦게 SNS에서 \"가디 아이젠코트가 먼저 총리를 맡고 나는 임기 초 부총리를 맡겠다\"며 통합정부를 제안했다. 순환 총리직 합의 형태다.",
+        "아이젠코트 야샤르당 대표는 \"리쿠드가 진정한 통합 의지가 있다면 앞으로 24시간 동안 얼마나 진지한지 지켜보겠다\"며 네타냐후 측을 그날 밤 헤르츨리야의 호텔로 초청했다. 최장수 총리인 네타냐후가 주요 정적에게 총리직을 먼저 내주겠다고 한 점이 화제가 됐다.",
+        "리쿠드는 성명에서 두 사람이 통화해 29일 오전 10시 헤르츨리야의 호텔에서 만나기로 했다고 밝혔다. DW는 이 회동이 연정 구성 논의를 위한 것이라고 전했다.",
+        "회동 결과에 따라 연정 협상의 향방이 갈릴 것으로 보인다. 순환 총리 순서와 부총리 권한 등 세부 조건이 합의될지가 관건이다."
        ]
       },
       "en": {
-       "title": "Maritime law tribunal rejects Argentina's bid to halt Falklands oil drilling",
-       "summary": "The International Tribunal for the Law of the Sea (ITLOS) in Hamburg on the 28th rejected, by 18 votes to 3, Argentina's request to halt an offshore oil project off the Falkland Islands. Argentina said it will contest the matter through arbitration.",
+       "title": "Netanyahu offers rotating premiership with Eisenkot going first; the two to meet on the 29th",
+       "summary": "Israeli Prime Minister Benjamin Netanyahu proposed a unity government in which his rival Gadi Eisenkot serves as prime minister first, and the two agreed to meet on the morning of the 29th for coalition talks.",
        "body": [
-        "The International Tribunal for the Law of the Sea on the 28th rejected, 18 to 3, Argentina's request to block oil development north of the Falkland Islands. The target is the $2.1 billion Sea Lion project, developed by Britain's Rockhopper Exploration and Israel's Navitas Petroleum, about 220 km north of the islands.",
-        "The tribunal said Argentina's claims could not be addressed without ruling on sovereignty, which falls outside the UN Convention on the Law of the Sea. The decades-old sovereignty dispute between Britain and Argentina has flared up again.",
-        "The Milei government said 'this decision is not the last word' and that it will fight on in separate arbitration proceedings. The British government welcomed the ruling, reaffirmed sovereignty and the islanders' right to self-determination, and urged Argentina to stop economic pressure. In a 2013 referendum, more than 99% voted to remain a British territory.",
-        "Drilling is set to begin in March 2027, with production starting in 2028. Argentina says it will keep up economic pressure on the companies involved."
+        "Israel's caretaker prime minister, Benjamin Netanyahu, proposed a unity government on social media late on the 28th, saying, \"Gadi Eisenkot will serve as prime minister first, and I will serve as deputy prime minister at the start of the term.\" It takes the form of a rotating premiership deal.",
+        "Eisenkot, leader of the Yashar party, said, \"If Likud truly wants unity, we'll see how serious they are over the next 24 hours,\" and invited Netanyahu's side to a hotel in Herzliya that night. That Netanyahu, the longest-serving prime minister, offered to hand the premiership first to his main political rival became a talking point.",
+        "In a statement, Likud said the two had spoken by phone and would meet at 10 a.m. on the 29th at a hotel in Herzliya. DW reported that the meeting is for coalition-building talks.",
+        "The outcome of the meeting is expected to shape the direction of the coalition talks. Whether details such as the order of rotation and the powers of the deputy prime minister can be agreed will be key."
        ]
       },
       "ja": {
-       "title": "国際海洋法裁判所、アルゼンチンのフォークランド石油掘削中止要求を棄却",
-       "summary": "ハンブルクの国際海洋法裁判所(ITLOS)は28日、フォークランド沖の油田事業の中止を求めたアルゼンチンの請求を18対3で棄却した。アルゼンチンは仲裁手続きで争う意向を示した。",
+       "title": "ネタニヤフ氏、アイゼンコット氏に先に首相職を譲る輪番首相を提案　29日に会談",
+       "summary": "イスラエルのネタニヤフ首相が、ライバルのアイゼンコット氏が先に首相を務める統一政府を提案し、2人は29日午前に会って連立協議を行うことになった。",
        "body": [
-        "国際海洋法裁判所は28日、フォークランド諸島北方沖の石油開発を止めてほしいとするアルゼンチンの要請を18対3で退けた。対象は総額21億ドル規模の「シーライオン」事業で、英ロックホッパー・エクスプロレーションとイスラエルのナビタス・ペトロリアムが開発し、島の北約220キロにある。",
-        "裁判所は、アルゼンチンの主張は領有権の判断なしには扱えず、領有権は国連海洋法条約の範囲外だと述べた。英国とアルゼンチンの数十年来の領有権争いが再燃した。",
-        "ミレイ政権側は「この決定が最後の言葉ではない」として、別の仲裁裁判で争う方針を示した。英政府は決定を歓迎し、主権と住民の自決権を改めて確認するとともに、アルゼンチンに経済的圧力をやめるよう求めた。2013年の住民投票では99%超が英領残留を選んだ。",
-        "掘削は2027年3月に始まり、2028年に生産に入る計画だ。アルゼンチンは関係企業への経済的圧力を続ける構えだ。"
+        "イスラエルのベンヤミン・ネタニヤフ暫定首相は28日深夜、SNSで「ガディ・アイゼンコット氏が先に首相を務め、私は任期の初めに副首相を務める」と述べ、統一政府を提案した。輪番首相制の合意という形だ。",
+        "ヤシャル党のアイゼンコット党首は「リクードが本当に統一する意志があるなら、今後24時間でどれだけ真剣か見せてもらう」と述べ、ネタニヤフ氏側をその夜、ヘルツリーヤのホテルに招いた。最長の在任期間を持つネタニヤフ氏が、主要な政敵に先に首相の座を譲ると申し出たことが話題になった。",
+        "リクードは声明で、2人が電話で話し、29日午前10時にヘルツリーヤのホテルで会うことになったと発表した。ドイチェ・ヴェレ（DW）は、この会談は連立構成の協議のためだと伝えた。",
+        "会談の結果次第で、連立協議の行方が分かれるとみられる。輪番の順番や副首相の権限といった細部の条件で合意できるかが焦点だ。"
        ]
       },
       "zh": {
-       "title": "国际海洋法法庭驳回阿根廷叫停福克兰群岛石油钻探的请求",
-       "summary": "位于汉堡的国际海洋法法庭(ITLOS)28日以18比3驳回阿根廷要求中止福克兰群岛海域油田项目的请求。阿根廷表示将通过仲裁程序继续抗争。",
+       "title": "内塔尼亚胡向艾森科特提出由对方先任总理的轮任方案，双方29日会面",
+       "summary": "以色列总理内塔尼亚胡向对手艾森科特提出由对方先担任总理的联合政府方案，两人约定29日上午会面，就组建联合政府展开协商。",
        "body": [
-        "国际海洋法法庭28日以18票对3票驳回阿根廷要求阻止福克兰群岛以北海域石油开发的请求。涉事项目为投资21亿美元的“海狮”(Sea Lion)项目,由英国洛克霍珀勘探公司和以色列纳维塔斯石油公司开发,位于群岛以北约220公里处。",
-        "法庭表示,阿根廷的主张在不裁定主权归属的情况下无法审理,而主权问题不属于《联合国海洋法公约》的范围。英国与阿根廷持续数十年的主权争端再度升温。",
-        "米莱政府方面表示“这一决定不是最后结论”,将通过另行的仲裁程序继续争取。英国政府对裁决表示欢迎,重申对主权和岛民自决权的立场,并要求阿根廷停止施加经济压力。2013年公投中,超过99%的岛民选择继续作为英国海外领地。",
-        "钻探计划于2027年3月开始,2028年投产。阿根廷表示将继续对相关企业施加经济压力。"
+        "以色列看守总理本雅明·内塔尼亚胡28日深夜在社交媒体上提出组建联合政府，称“加迪·艾森科特先担任总理，我在任期初担任副总理”。这是一种轮流担任总理的协议形式。",
+        "亚沙尔党领导人艾森科特表示：“如果利库德集团真有团结的意愿，我们将在未来24小时内看看他们有多认真”，并邀请内塔尼亚胡一方当晚到赫尔兹利亚的一家酒店。在任时间最长的总理内塔尼亚胡表示愿意先把总理职位让给主要政敌，这一点成为话题。",
+        "利库德集团在声明中说，两人已通电话，约定29日上午10时在赫尔兹利亚的一家酒店会面。德国之声（DW）报道称，此次会面是为了商议组建联合政府。",
+        "会面结果将左右联合政府谈判的走向。轮任顺序、副总理权限等细节条件能否谈拢是关键。"
        ]
       }
      }
     },
     {
-     "id": "albania-tirana-anti-government-protest-clashes-nov-28-2026",
-     "field": "politics",
-     "scores": [
-      7,
-      6,
-      10,
-      7
-     ],
-     "youth": false,
-     "links": [
-      {
-       "p": "x",
-       "q": "Albania protest Tirana"
-      },
-      {
-       "p": "rd",
-       "q": "Albania protest Rama"
-      }
-     ],
-     "source": {
-      "name": "Euronews 11/28",
-      "url": "https://www.euronews.com/2026/11/28/albania-protesters-call-for-pm-resignation-amid-clashs"
-     },
-     "text": {
-      "ko": {
-       "title": "알바니아 티라나 반정부 시위 충돌…에디 라마 총리 퇴진 요구",
-       "summary": "독립 114주년인 28일 티라나 스칸데르베그 광장에서 수천 명이 라마 총리 퇴진을 요구했다. 경찰이 최루탄과 물대포를 쏘면서 8명이 다쳤다.",
-       "body": [
-        "알바니아 수도 티라나의 스칸데르베그 광장에서 28일 전국에서 모인 수천 명이 에디 라마 총리 퇴진을 요구했다. 경찰은 최루탄과 물대포를 썼고, 경찰관 1명과 기자 2명을 포함해 8명이 다쳤다.",
-        "시위대는 돌을 던지고 막대로 거리 카메라와 정부 건물 유리창을 부쉈다. 이날은 독립 114주년으로 보통 기념행사가 열리는 날이어서 정치 시위와 겹친 점이 눈에 띄었다.",
-        "시위는 5월 말 제러드 쿠슈너가 세운 투자사와 연결된 고급 관광 사업에 반대하는 '플라밍고 운동'으로 시작됐다. 9월에는 학생들이 가세했고, 정부는 10월 말 시위 폭력에 최대 50만 렉(약 5573유로) 벌금을 도입했다. 한 학생은 \"이제 충분하다. 삶이 너무 힘들어졌다\"고 말했다.",
-        "라마 총리가 사퇴 요구에 응할지, 시위가 계속 이어질지가 관건이다. 현재까지 총리 사퇴 소식은 확인되지 않았다."
-       ]
-      },
-      "en": {
-       "title": "Clashes at anti-government protest in Tirana, Albania; demonstrators demand PM Edi Rama resign",
-       "summary": "On the 28th, the 114th anniversary of independence, thousands in Tirana's Skanderbeg Square demanded Prime Minister Rama's resignation. Police fired tear gas and water cannon, and eight people were injured.",
-       "body": [
-        "On the 28th, thousands of people from across the country gathered in Skanderbeg Square in the Albanian capital Tirana to demand the resignation of Prime Minister Edi Rama. Police used tear gas and water cannon, and eight people were injured, including one police officer and two journalists.",
-        "Protesters threw stones and used sticks to smash street cameras and windows of government buildings. The day marked the 114th anniversary of independence, when commemorations are usually held, so the overlap with a political protest stood out.",
-        "The protests began in late May as the 'Flamingo movement' against a luxury tourism project linked to an investment firm founded by Jared Kushner. Students joined in September, and in late October the government introduced fines of up to 500,000 lek (about €5,573) for protest violence. One student said, 'Enough is enough. Life has become too hard.'",
-        "The key questions are whether Rama will heed calls to step down and whether the protests will continue. No report of the prime minister resigning has been confirmed so far."
-       ]
-      },
-      "ja": {
-       "title": "アルバニア・ティラナで反政府デモが衝突 エディ・ラマ首相の退陣要求",
-       "summary": "独立114周年の28日、ティラナのスカンデルベグ広場で数千人がラマ首相の退陣を求めた。警察が催涙ガスと放水砲を使用し、8人が負傷した。",
-       "body": [
-        "アルバニアの首都ティラナのスカンデルベグ広場で28日、全国から集まった数千人がエディ・ラマ首相の退陣を求めた。警察は催涙ガスと放水砲を使い、警察官1人と記者2人を含む8人が負傷した。",
-        "デモ隊は石を投げ、棒で街頭カメラや政府庁舎の窓ガラスを壊した。この日は独立114周年で通常は記念行事が行われる日であり、政治デモと重なった点が目を引いた。",
-        "デモは5月下旬、ジャレド・クシュナー氏が設立した投資会社と結び付いた高級観光開発に反対する「フラミンゴ運動」として始まった。9月には学生が加わり、政府は10月末にデモでの暴力に最大50万レク(約5573ユーロ)の罰金を導入した。ある学生は「もう十分だ。生活があまりにも苦しくなった」と語った。",
-        "ラマ首相が辞任要求に応じるか、デモが続くかが焦点だ。現時点で首相辞任の報道は確認されていない。"
-       ]
-      },
-      "zh": {
-       "title": "阿尔巴尼亚地拉那反政府示威发生冲突 要求总理埃迪·拉马下台",
-       "summary": "在独立114周年的28日,数千人在地拉那斯坎德培广场要求总理拉马辞职。警方使用催泪瓦斯和水炮,造成8人受伤。",
-       "body": [
-        "28日,来自全国各地的数千人聚集在阿尔巴尼亚首都地拉那的斯坎德培广场,要求总理埃迪·拉马辞职。警方使用催泪瓦斯和水炮,包括1名警察和2名记者在内共8人受伤。",
-        "示威者投掷石块,并用棍棒砸坏街头摄像头和政府大楼的玻璃窗。当天是独立114周年,通常举行纪念活动,与政治示威重叠格外引人注目。",
-        "这场示威始于5月下旬的“火烈鸟运动”,抗议一项与贾里德·库什纳创办的投资公司有关的高端旅游开发项目。9月学生加入,10月底政府对示威暴力行为出台最高50万列克(约5573欧元)的罚款。一名学生说:“受够了,生活变得太艰难。”",
-        "关键在于拉马是否回应辞职要求,以及示威是否持续。目前尚无总理辞职的确认消息。"
-       ]
-      }
-     }
-    },
-    {
-     "id": "msf-gaza-clinic-guards-killed-israeli-strike-nov-28-2026",
+     "id": "el-nino-floods-peru-ecuador-nov-28-2026",
      "field": "incidents",
      "scores": [
+      7,
+      7,
       8,
-      8,
-      10,
-      6
+      8
      ],
      "youth": false,
      "links": [
       {
        "p": "x",
-       "q": "MSF Gaza clinic strike"
+       "q": "El Niño Peru Ecuador floods"
       },
       {
        "p": "rd",
-       "q": "MSF Gaza guards killed"
+       "q": "El Nino floods Peru"
       }
      ],
      "source": {
-      "name": "CBS News 11/28",
-      "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/"
+      "name": "Al Jazeera 11/28",
+      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations"
      },
      "text": {
       "ko": {
-       "title": "가자 국경없는의사회 진료소 경비 2명, 이스라엘 공습에 사망",
-       "summary": "국경없는의사회는 가자 진료소에서 경비원 2명이 이스라엘 공습으로 숨졌다고 밝혔다. 이스라엘군은 이들이 무장 조직원이라고 주장했다.",
+       "title": "엘니뇨 폭우로 페루·에콰도르 홍수…피우라 24시간 143mm 기록",
+       "summary": "강한 엘니뇨로 페루 북부와 에콰도르 해안에 폭우가 쏟아져 구조와 대피가 이어지고 있다. 에콰도르에서는 8월 말 이후 최소 34명이 숨졌다.",
        "body": [
-        "국경없는의사회(MSF)는 28일 가자지구의 자체 운영 진료소에서 경비원 2명이 이스라엘 공습에 숨졌다고 밝혔다. 숨진 사람은 아메드 수피안 무함마드 알리 아부 하시라와 모아즈 유세프 알리츠바흐다.",
-        "MSF는 \"동료 두 명이 살해된 데 참담하고 분노한다\"고 밝혔고, 시설에는 식별 표시가 있으며 위치는 이스라엘군에 공유돼 있다고 강조했다. 이로써 가자에서 숨진 MSF 직원은 MSF 집계로 17명이 됐다.",
-        "이스라엘군은 두 사람이 \"경비원이면서 테러리스트였다\"며 정밀 무기와 공중 감시로 민간 피해를 줄였고 의료 시설은 피해를 입지 않았다고 주장했다. 한 유족은 두 사람이 비무장에 MSF 제복 차림이었다고 말했다. 한 MSF 직원은 이들이 시설을 점검하던 중 미사일이 떨어졌다고 전했다.",
-        "양측 주장이 엇갈려 독립적인 검증이 필요하다. MSF의 추가 입장과 이스라엘군의 후속 설명이 이어질 전망이다."
+        "알자지라에 따르면 페루 북부 피우라에서는 24시간 동안 143mm의 비가 내려 기록을 세웠고 주택에서 400명이 구조됐다. 페루에서 약 2천 가구가, 에콰도르에서 4만 7천 명이 피해를 입었다. 에콰도르에서는 8월 말 이후 최소 34명이 숨졌고 금요일에도 산사태로 2명이 사망했다.",
+        "에콰도르에서는 50곳이 넘는 도로 구간이 파손됐고 페루 툼베스에서는 범미 고속도로가 침수됐다. 영국 구글 트렌드에서도 '슈퍼 엘니뇨'가 급상승 검색어에 올랐다. 과학자들은 이번 엘니뇨를 관측 사상 가장 강한 수준일 수 있다고 분류한다.",
+        "에콰도르 5개 주는 일요일 선거를 앞두고 투표소를 옮겼다. 리마의 10월 물가 상승률은 5%를 넘어 3년 만에 가장 높았고, 페루 중앙은행은 연간 성장률이 약 1%포인트 줄 것으로 본다.",
+        "피우라와 툼베스에는 월요일까지 적색 경보가 연장됐다. 엘니뇨는 내년 2월까지 \"예외적\" 강도를 유지할 것으로 예상된다."
        ]
       },
       "en": {
-       "title": "Two guards at Doctors Without Borders clinic in Gaza killed in Israeli strike",
-       "summary": "Doctors Without Borders (MSF) said two guards at its Gaza clinic were killed in an Israeli strike. The Israeli military claimed they were armed militants.",
+       "title": "El Niño rains flood Peru and Ecuador; Piura records 143 mm in 24 hours",
+       "summary": "A strong El Niño has brought heavy rain to northern Peru and Ecuador's coast, with rescues and evacuations continuing. In Ecuador, at least 34 people have died since late August.",
        "body": [
-        "Doctors Without Borders (MSF) said on the 28th that two guards were killed in an Israeli strike at a clinic it runs in the Gaza Strip. The dead were named as Ahmed Sufian Mohammed Ali Abu Hasheira and Moaz Yousef Ali Tsbah.",
-        "MSF said it was 'devastated and outraged' by the killing of two colleagues, stressing that the facility was clearly marked and its location had been shared with the Israeli military. By MSF's count, 17 of its staff have now been killed in Gaza.",
-        "The Israeli military said the two were 'guards and terrorists,' claiming it used precision weapons and aerial surveillance to limit civilian harm and that the medical facility was not damaged. A relative said the two were unarmed and wearing MSF uniforms. An MSF staff member said a missile struck while they were checking the facility.",
-        "The two sides' accounts differ, so independent verification is needed. Further statements from MSF and follow-up explanations from the Israeli military are expected."
+        "According to Al Jazeera, Piura in northern Peru received a record 143 mm of rain in 24 hours, and 400 people were rescued from homes. About 2,000 households in Peru and 47,000 people in Ecuador have been affected. In Ecuador, at least 34 people have died since late August, and landslides killed two more on Friday.",
+        "More than 50 road sections were damaged in Ecuador, and the Pan-American Highway was flooded in Tumbes, Peru. \"Super El Niño\" also rose among trending searches on Google Trends in the UK. Scientists classify this El Niño as possibly the strongest ever observed.",
+        "Five Ecuadorian provinces moved polling stations ahead of Sunday's election. October inflation in Lima topped 5%, the highest in three years, and Peru's central bank expects annual growth to be about 1 percentage point lower.",
+        "Red alerts for Piura and Tumbes have been extended through Monday. El Niño is expected to remain at \"exceptional\" strength through February next year."
        ]
       },
       "ja": {
-       "title": "ガザの国境なき医師団診療所で警備員2人、イスラエル軍の空爆で死亡",
-       "summary": "国境なき医師団(MSF)は、ガザの診療所で警備員2人がイスラエル軍の空爆で死亡したと明らかにした。イスラエル軍は2人が武装組織の構成員だったと主張している。",
+       "title": "エルニーニョの豪雨でペルー・エクアドルが洪水　ピウラで24時間に143mmを記録",
+       "summary": "強いエルニーニョでペルー北部とエクアドル沿岸に豪雨が降り、救助と避難が続いている。エクアドルでは8月末以降、少なくとも34人が死亡した。",
        "body": [
-        "国境なき医師団(MSF)は28日、ガザ地区で自らが運営する診療所で警備員2人がイスラエル軍の空爆で死亡したと発表した。死亡したのはアハメド・スフィアン・ムハンマド・アリ・アブ・ハシーラさんとモアズ・ユセフ・アリ・ツバーさん。",
-        "MSFは「同僚2人が殺害され、打ちのめされ、怒りを覚える」とし、施設には識別表示があり、位置はイスラエル軍に伝えてあると強調した。これでガザで死亡したMSFスタッフは、MSFの集計で17人となった。",
-        "イスラエル軍は2人が「警備員であり、テロリストでもあった」と述べ、精密兵器と空中監視で民間人の被害を抑え、医療施設に被害はなかったと主張した。遺族の一人は、2人は武器を持たずMSFの制服姿だったと話した。MSFの職員は、施設を点検していたところにミサイルが落ちたと語った。",
-        "双方の主張は食い違っており、独立した検証が必要だ。MSFの追加声明やイスラエル軍の続報が出る見通しだ。"
+        "アルジャジーラによると、ペルー北部のピウラでは24時間に143mmの雨が降って記録を更新し、住宅から400人が救助された。ペルーでは約2000世帯、エクアドルでは4万7000人が被災した。エクアドルでは8月末以降、少なくとも34人が死亡し、金曜にも土砂崩れで2人が亡くなった。",
+        "エクアドルでは50カ所を超える道路区間が損壊し、ペルーのトゥンベスではパンアメリカン・ハイウェーが冠水した。英国のグーグルトレンドでも「スーパー・エルニーニョ」が急上昇ワードに入った。科学者らは、今回のエルニーニョを観測史上最強クラスの可能性があると分類している。",
+        "エクアドルの5つの州は、日曜の選挙を前に投票所を移した。リマの10月の物価上昇率は5%を超えて3年ぶりの高さとなり、ペルー中央銀行は年間成長率が約1ポイント下がるとみている。",
+        "ピウラとトゥンベスには月曜まで赤色警報が延長された。エルニーニョは来年2月まで「例外的」な強さを保つと予想されている。"
        ]
       },
       "zh": {
-       "title": "加沙无国界医生组织诊所2名保安在以军空袭中身亡",
-       "summary": "无国界医生组织称,其位于加沙的诊所有2名保安在以色列空袭中身亡。以军称两人是武装人员。",
+       "title": "厄尔尼诺暴雨致秘鲁、厄瓜多尔洪灾，皮乌拉24小时降雨143毫米",
+       "summary": "强厄尔尼诺导致秘鲁北部和厄瓜多尔沿海暴雨倾盆，救援和疏散仍在进行。厄瓜多尔自8月底以来至少已有34人死亡。",
        "body": [
-        "无国界医生组织(MSF)28日表示,其在加沙地带运营的诊所有2名保安在以色列空袭中身亡。遇难者为艾哈迈德·苏菲安·穆罕默德·阿里·阿布·哈希拉和穆阿兹·优素福·阿里·茨巴赫。",
-        "MSF称对两名同事被杀“深感悲痛和愤怒”,并强调该设施有明确标识,其位置已告知以军。据MSF统计,至此已有17名MSF工作人员在加沙遇难。",
-        "以军称两人“既是保安,也是恐怖分子”,声称使用精确武器和空中监视减少平民伤害,医疗设施未受损。一名遇难者亲属说,两人手无寸铁,身穿MSF制服。一名MSF工作人员称,导弹落下时两人正在检查设施。",
-        "双方说法不一,需要独立核实。预计MSF将发表进一步声明,以军也将作出后续说明。"
+        "据半岛电视台报道，秘鲁北部皮乌拉24小时降雨143毫米，创下纪录，400人从房屋中被救出。秘鲁约2000户家庭、厄瓜多尔4.7万人受灾。厄瓜多尔自8月底以来至少34人死亡，周五又有2人死于山体滑坡。",
+        "厄瓜多尔有50多处路段受损，秘鲁通贝斯的泛美公路被淹。在英国谷歌趋势中，“超级厄尔尼诺”也跻身搜索热词。科学家将本次厄尔尼诺归为可能是有观测记录以来最强的级别。",
+        "厄瓜多尔5个省因周日的选举而转移了投票站。利马10月通胀率超过5%，为三年来最高，秘鲁央行预计全年增长率将下降约1个百分点。",
+        "皮乌拉和通贝斯的红色预警延长至周一。预计厄尔尼诺将在明年2月前保持“异常”强度。"
        ]
       }
      }
     },
     {
-     "id": "cop31-climate-talks-collapse-fossil-fuels-nov-28-2026",
-     "field": "politics",
+     "id": "myanmar-airstrikes-wedding-market-nov-28-2026",
+     "field": "incidents",
      "scores": [
       7,
-      8,
+      7,
       9,
       6
      ],
@@ -889,47 +1512,67 @@
      "links": [
       {
        "p": "x",
-       "q": "COP31 fossil fuels"
+       "q": "Myanmar airstrike wedding"
       },
       {
        "p": "rd",
-       "q": "COP31 climate talks"
+       "q": "Myanmar airstrike wedding"
       }
      ],
      "source": {
-      "name": "NPR 11/28",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart"
+      "name": "Al Jazeera 11/28",
+      "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
      },
      "text": {
       "ko": {
-       "title": "COP31 기후 협상 결렬…화석연료 문구 합의 못 해",
-       "summary": "NPR는 유엔 기후 협상이 지구온난화를 일으키는 화석연료를 문서에 넣을지를 두고 무너졌다고 전했다. 여러 나라와 EU는 이 문구가 없는 최종안을 받아들이지 않았다.",
-       "body": []
+       "title": "미얀마 군 공습 잇따라…결혼식장 21명·라카인 시장 9명 사망",
+       "summary": "알자지라는 28일 미얀마 북동부 결혼식장 공습으로 21명, 서부 라카인주 시장 폭격으로 9명이 숨졌다고 전했다. 25일 마궤 지역 학교·수도원 공격 사망자는 29명이라는 주장도 나왔다.",
+       "body": [
+        "알자지라는 28일(토) 미얀마 북동부 모바이 지역 결혼식장 공습으로 어린이 5명을 포함해 21명이 숨지고 40명 넘게 다쳤다고 전했다. 같은 날 서부 라카인주 므라욱우 시장 폭격으로 9명이 숨졌다. 25일에는 마궤 지역 학교와 수도원이 공격받아 29명이 숨졌다고 망명 정부인 국민통합정부(NUG)가 주장했다.",
+        "민간인 대상 공습이 잇따른 데다 국제사법재판소(ICJ)가 11월 19일 미얀마가 2017년 로힝야 무슬림에 대한 집단학살을 저질렀다고 판결한 직후라 주목받는다. 민 아웅 흘라잉 최고사령관은 판결의 \"부적절한\" 부분을 거부했다.",
+        "사상자 수는 현지 구호단체 느웨 우 영 치 재단, AFP, 현지 장례 단체 대표 흘라 마웅 우 등의 전언에 근거한다. 알자지라가 미얀마 군에 논평을 요청했으나 응답은 오지 않았다.",
+        "군 당국의 입장과 사망자 집계가 추가로 확인될지 지켜봐야 한다. 분쟁 감시단체 ACLED는 2021년 쿠데타 이후 모든 측을 합쳐 10만 명 넘게 숨졌다고 집계한다."
+       ]
       },
       "en": {
-       "title": "COP31 climate talks collapse as countries fail to agree on fossil fuel language",
-       "summary": "NPR reported that UN climate talks fell apart over whether to name the fossil fuels that drive global warming in the text. Several countries and the EU would not accept a final draft without that wording.",
-       "body": []
+       "title": "Myanmar military airstrikes: 21 killed at wedding venue, 9 at Rakhine market",
+       "summary": "Al Jazeera reported that an airstrike on a wedding venue in northeastern Myanmar killed 21 people and bombing of a market in western Rakhine State killed 9 on the 28th. It was also claimed that an attack on a school and monastery in the Magway region on the 25th killed 29.",
+       "body": [
+        "Al Jazeera reported that on Saturday the 28th, an airstrike on a wedding venue in the Mogoke area of northeastern Myanmar killed 21 people, including five children, and injured more than 40. The same day, bombing of a market in Mrauk-U, in western Rakhine State, killed nine. The exiled National Unity Government (NUG) claimed that an attack on a school and monastery in the Magway region on the 25th killed 29.",
+        "The attacks drew attention because of the string of airstrikes on civilians and because the International Court of Justice ruled on November 19 that Myanmar committed genocide against Rohingya Muslims in 2017. Senior General Min Aung Hlaing rejected the \"inappropriate\" parts of the ruling.",
+        "The casualty figures are based on accounts from the local relief group Nwe Oo Yin Chi Foundation, AFP and Hla Maung Oo, a representative of a local funeral association, among others. Al Jazeera asked the Myanmar military for comment but received no response.",
+        "It remains to be seen whether the military's position and the death tolls will be further confirmed. The conflict monitor ACLED counts more than 100,000 deaths on all sides since the 2021 coup."
+       ]
       },
       "ja": {
-       "title": "COP31気候交渉が決裂 化石燃料の文言で合意できず",
-       "summary": "NPRは、国連の気候交渉が、地球温暖化の原因となる化石燃料を文書に盛り込むかどうかをめぐって崩壊したと伝えた。複数の国とEUは、この文言のない最終案を受け入れなかった。",
-       "body": []
+       "title": "ミャンマー軍の空爆相次ぐ　結婚式場で21人、ラカイン州の市場で9人が死亡",
+       "summary": "アルジャジーラは、28日にミャンマー北東部の結婚式場への空爆で21人、西部ラカイン州の市場への爆撃で9人が死亡したと伝えた。25日にマグウェ地域の学校と僧院が攻撃され29人が死亡したとの主張も出ている。",
+       "body": [
+        "アルジャジーラは、28日（土）にミャンマー北東部モゴック地域の結婚式場への空爆で、子ども5人を含む21人が死亡し、40人以上が負傷したと伝えた。同じ日、西部ラカイン州ミャウーの市場への爆撃で9人が死亡した。25日にはマグウェ地域の学校と僧院が攻撃され29人が死亡したと、亡命政府の国民統一政府（NUG）が主張した。",
+        "民間人を狙った空爆が相次いでいるうえ、国際司法裁判所（ICJ）が11月19日に、ミャンマーが2017年にロヒンギャのイスラム教徒に対するジェノサイドを行ったと判断した直後で、注目されている。ミン・アウン・フライン最高司令官は、判決の「不適切な」部分を拒否した。",
+        "死傷者数は、現地の救援団体ヌエ・ウー・イン・チー財団、AFP、現地の葬儀団体代表フラ・マウン・ウー氏らの話に基づく。アルジャジーラはミャンマー軍にコメントを求めたが、回答はなかった。",
+        "軍当局の立場や死者数の集計がさらに確認されるか、見守る必要がある。紛争監視団体ACLEDは、2021年のクーデター以降、すべての側を合わせて10万人以上が死亡したと集計している。"
+       ]
       },
       "zh": {
-       "title": "COP31气候谈判破裂 各方未能就化石燃料表述达成一致",
-       "summary": "NPR报道,联合国气候谈判因是否在文件中写入导致全球变暖的化石燃料而破裂。多个国家和欧盟不接受没有该表述的最终草案。",
-       "body": []
+       "title": "缅甸军方空袭接连发生，婚礼现场21人、若开邦集市9人死亡",
+       "summary": "半岛电视台报道称，28日缅甸东北部婚礼现场遭空袭致21人死亡，西部若开邦集市遭轰炸致9人死亡。另有说法称，25日马圭地区学校和寺院遭袭，造成29人死亡。",
+       "body": [
+        "半岛电视台报道称，28日（周六），缅甸东北部抹谷地区一处婚礼现场遭空袭，包括5名儿童在内的21人死亡，40多人受伤。同日，西部若开邦妙乌集市遭轰炸，9人死亡。流亡政府民族团结政府（NUG）称，25日马圭地区学校和寺院遭袭，29人死亡。",
+        "针对平民的空袭接连发生，加之国际法院（ICJ）11月19日刚刚裁定缅甸2017年对罗兴亚穆斯林实施了种族灭绝，此事格外受到关注。最高统帅敏昂莱拒绝接受裁决中“不当”的部分。",
+        "伤亡数字来自当地救援组织Nwe Oo Yin Chi基金会、法新社以及当地殡葬团体代表拉貌乌等人的说法。半岛电视台向缅甸军方征求评论，但未获回应。",
+        "军方立场和死亡人数是否会得到进一步证实，还有待观察。冲突监测机构ACLED统计，2021年政变以来各方死亡人数合计超过10万。"
+       ]
       }
      }
     }
    ],
    "cut": [
     {
-     "ko": "프리미어리그 브렌트퍼드 4-0 맨유 (4.7)",
-     "en": "Premier League: Brentford 4-0 Manchester United (4.7)",
-     "ja": "プレミアリーグ ブレントフォード4-0マンチェスター・U (4.7)",
-     "zh": "英超:布伦特福德4-0曼联 (4.7)"
+     "ko": "폴란드 축구 경기에 전동 스쿠터 난입 (3.2)",
+     "en": "Electric scooter rider storms onto pitch at Polish football match (3.2)",
+     "ja": "ポーランドのサッカーの試合に電動スクーターが乱入 (3.2)",
+     "zh": "波兰足球比赛中电动滑板车闯入场内 (3.2)"
     }
    ]
   }
@@ -940,59 +1583,59 @@
    {
     "repo": "elementalsouls/Claude-BugHunter",
     "language": "Python",
-    "stars": 26980,
-    "today": 1372,
+    "stars": 27373,
+    "today": 1367,
     "desc": {
-     "ko": "버그 헌팅과 외부 레드팀 작업을 위한 Claude Code 스킬 묶음. 스킬 85개, 슬래시 명령 16개, 24개 핵심 취약점 유형에 걸친 공개 보고서 패턴 681개와 인프라 공격 매트릭스를 담았습니다.",
-     "en": "A bundle of Claude Code skills for bug hunting and external red-team work: 85 skills, 16 slash commands, 681 public report patterns across 24 core vulnerability classes, and an infrastructure attack matrix.",
-     "ja": "バグハンティングと外部レッドチーム作業向けのClaude Codeスキル集。スキル85個、スラッシュコマンド16個、主要24種の脆弱性タイプにわたる公開レポートのパターン681件とインフラ攻撃マトリクスを収録。",
-     "zh": "面向漏洞赏金和外部红队工作的Claude Code技能合集,包含85个技能、16个斜杠命令、覆盖24类核心漏洞的681个公开报告模式,以及基础设施攻击矩阵。"
+     "ko": "버그 사냥과 외부 레드팀 작업을 위한 Claude Code 스킬 묶음. 스킬 85개와 슬래시 명령 16개, 24개 핵심 취약점 유형에서 추린 공개 보고서 패턴 681개, 기업 ID·인프라 공격 매트릭스를 담았다.",
+     "en": "A bundle of Claude Code skills for bug hunting and external red-team work. It includes 85 skills, 16 slash commands, 681 public report patterns drawn from 24 core vulnerability types, and corporate identity and infrastructure attack matrices.",
+     "ja": "バグ探しと外部レッドチーム作業のためのClaude Codeスキル集。スキル85個とスラッシュコマンド16個、24の主要な脆弱性タイプから抜き出した公開レポートのパターン681件、企業ID・インフラの攻撃マトリクスを収録している。",
+     "zh": "面向漏洞挖掘和外部红队工作的Claude Code技能合集，包含85项技能、16条斜杠命令、从24类核心漏洞中提炼的681个公开报告模式，以及企业身份与基础设施攻击矩阵。"
     }
    },
    {
     "repo": "obra/superpowers",
     "language": "Shell",
-    "stars": 328905,
-    "today": 809,
+    "stars": 329180,
+    "today": 819,
     "desc": {
-     "ko": "에이전트용 스킬 프레임워크이자 실제로 통하는 소프트웨어 개발 방법론.",
-     "en": "An agentic skills framework and a software development methodology that works in practice.",
-     "ja": "エージェント向けのスキルフレームワークであり、実際に使えるソフトウェア開発手法。",
-     "zh": "面向智能体的技能框架,也是一套行之有效的软件开发方法论。"
+     "ko": "에이전트용 스킬 프레임워크이자 소프트웨어 개발 방법론. 잘 동작한다.",
+     "en": "An agentic skills framework and software development methodology. It works.",
+     "ja": "エージェント向けのスキルフレームワークでありソフトウェア開発手法。よく動く。",
+     "zh": "面向智能体的技能框架，同时也是一套软件开发方法论。好用。"
     }
    },
    {
     "repo": "HKUDS/CLI-Anything",
     "language": "Python",
-    "stars": 67369,
+    "stars": 67582,
     "today": 561,
     "desc": {
-     "ko": "\"CLI-Anything: 모든 소프트웨어를 에이전트 친화적으로\" — CLI-Hub 제공.",
-     "en": "\"CLI-Anything: Making all software agent-native,\" powered by CLI-Hub.",
-     "ja": "「CLI-Anything:あらゆるソフトウェアをエージェントに優しく」— CLI-Hub提供。",
-     "zh": "“CLI-Anything:让所有软件对智能体友好”,由CLI-Hub提供。"
+     "ko": "CLI-Anything: 모든 소프트웨어를 에이전트 친화적으로 만든다. CLI-Hub: https://clianything.cc/",
+     "en": "CLI-Anything: Making ALL software agent-native. CLI-Hub: https://clianything.cc/",
+     "ja": "CLI-Anything：あらゆるソフトウェアをエージェントに優しくする。CLI-Hub: https://clianything.cc/",
+     "zh": "CLI-Anything：让所有软件都适配智能体。CLI-Hub: https://clianything.cc/"
     }
    },
    {
     "repo": "jingyaogong/minimind",
     "language": "Python",
-    "stars": 72505,
-    "today": 391,
+    "stars": 72583,
+    "today": 395,
     "desc": {
-     "ko": "두 시간 만에 처음부터 6400만 파라미터 대규모 언어모델을 직접 학습시키는 프로젝트.",
-     "en": "A project to train a 64-million-parameter large language model from scratch in just two hours.",
-     "ja": "わずか2時間で6400万パラメータの大規模言語モデルをゼロから学習させるプロジェクト。",
-     "zh": "仅用两小时从零训练6400万参数大语言模型的项目。"
+     "ko": "두 시간 만에 처음부터 64M 규모 대형 언어 모델을 직접 학습해 보는 프로젝트.",
+     "en": "A project to train a 64M-parameter large language model from scratch yourself in just two hours.",
+     "ja": "わずか2時間で、64M規模の大規模言語モデルをゼロから自分で学習させてみるプロジェクト。",
+     "zh": "只需两小时，从零开始亲手训练一个64M规模大语言模型的项目。"
     }
    },
    {
     "repo": "cursor/plugins",
     "language": "TypeScript",
-    "stars": 20139,
-    "today": 214,
+    "stars": 20206,
+    "today": 215,
     "desc": {
      "ko": "Cursor 플러그인 규격과 공식 플러그인 모음.",
-     "en": "The Cursor plugin specification and a collection of official plugins.",
+     "en": "Cursor plugin specification and a collection of official plugins.",
      "ja": "Cursorプラグインの規格と公式プラグイン集。",
      "zh": "Cursor插件规范及官方插件合集。"
     }
@@ -1000,61 +1643,61 @@
    {
     "repo": "firecrawl/firecrawl",
     "language": "TypeScript",
-    "stars": 212122,
+    "stars": 212348,
     "today": 717,
     "desc": {
-     "ko": "에이전트를 더 똑똑하게 만드는 지식 인프라. API 하나로 검색, 스크랩, 550개 이상 데이터 제공처 접근.",
-     "en": "Knowledge infrastructure that makes agents smarter. One API to search, scrape and access 550+ data providers.",
-     "ja": "エージェントをより賢くする知識インフラ。1つのAPIで検索、スクレイピング、550以上のデータ提供元へのアクセスが可能。",
-     "zh": "让智能体更聪明的知识基础设施。一个API即可搜索、抓取并接入550多个数据源。"
+     "ko": "에이전트를 더 똑똑하게 만드는 지식 인프라. 하나의 API로 검색, 스크래핑, 550개 이상의 데이터 제공처 접근을 지원한다.",
+     "en": "Knowledge infrastructure that makes agents smarter. One API for search, scraping and access to 550+ data sources.",
+     "ja": "エージェントをより賢くする知識インフラ。1つのAPIで検索、スクレイピング、550以上のデータ提供元へのアクセスに対応する。",
+     "zh": "让智能体更聪明的知识基础设施。一个API即可支持搜索、抓取，并接入550多个数据源。"
     }
    },
    {
     "repo": "nginx/nginx",
     "language": "C",
-    "stars": 33732,
-    "today": 131,
+    "stars": 33770,
+    "today": 135,
     "desc": {
      "ko": "NGINX 오픈소스 공식 저장소.",
-     "en": "The official repository of the open-source NGINX.",
-     "ja": "オープンソースNGINXの公式リポジトリ。",
-     "zh": "开源NGINX的官方仓库。"
+     "en": "The official repository of NGINX open source.",
+     "ja": "NGINXオープンソースの公式リポジトリ。",
+     "zh": "NGINX开源项目官方仓库。"
     }
    },
    {
     "repo": "openvinotoolkit/openvino",
     "language": "C++",
-    "stars": 13009,
-    "today": 111,
+    "stars": 13044,
+    "today": 113,
     "desc": {
-     "ko": "AI 추론을 최적화하고 배포하는 오픈소스 툴킷 OpenVINO.",
-     "en": "OpenVINO, an open-source toolkit for optimizing and deploying AI inference.",
-     "ja": "AI推論を最適化・デプロイするオープンソースツールキットOpenVINO。",
-     "zh": "用于优化和部署AI推理的开源工具包OpenVINO。"
+     "ko": "OpenVINO™: AI 추론을 최적화하고 배포하기 위한 오픈소스 툴킷.",
+     "en": "OpenVINO™: an open-source toolkit for optimizing and deploying AI inference.",
+     "ja": "OpenVINO™：AI推論を最適化・展開するためのオープンソースツールキット。",
+     "zh": "OpenVINO™：用于优化和部署AI推理的开源工具包。"
     }
    },
    {
     "repo": "cathrynlavery/diagram-design",
     "language": "HTML",
-    "stars": 74815,
-    "today": 499,
+    "stars": 74954,
+    "today": 495,
     "desc": {
-     "ko": "Claude Code, Codex, GitHub Copilot, Cursor 등을 위한 편집 디자인 다이어그램 52종. HTML+SVG 단일 파일.",
-     "en": "52 editorial-style diagram designs for Claude Code, Codex, GitHub Copilot, Cursor and more. Single-file HTML+SVG.",
-     "ja": "Claude Code、Codex、GitHub Copilot、Cursorなど向けの編集デザイン風ダイアグラム52種。HTML+SVGの単一ファイル。",
-     "zh": "适用于Claude Code、Codex、GitHub Copilot、Cursor等的52种编辑风格图表设计,HTML+SVG单文件。"
+     "ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi용 편집 디자인 다이어그램. 52가지 유형, 자체 완결형 HTML+SVG, 그림자 없음, 엉성한 Mermaid 없음.",
+     "en": "Editorial-style diagrams for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder and Pi. 52 types, self-contained HTML+SVG, no shadows, no sloppy Mermaid.",
+     "ja": "Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi向けの編集デザイン風ダイアグラム。52種類、自己完結型のHTML+SVG、影なし、雑なMermaidなし。",
+     "zh": "适用于Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder和Pi的编辑风格图表。52种类型，自包含HTML+SVG，无阴影，没有粗糙的Mermaid。"
     }
    },
    {
     "repo": "mvanhorn/last30days-skill",
     "language": "Python",
-    "stars": 76712,
-    "today": 519,
+    "stars": 76883,
+    "today": 513,
     "desc": {
-     "ko": "Reddit, X, YouTube, HN, Polymarket, 웹 전반을 조사해 근거 있는 요약을 만들어 주는 AI 에이전트 스킬.",
-     "en": "An AI agent skill that researches Reddit, X, YouTube, HN, Polymarket and the wider web to produce grounded summaries.",
-     "ja": "Reddit、X、YouTube、HN、Polymarket、ウェブ全体を調べ、根拠のある要約を作るAIエージェントスキル。",
-     "zh": "调研Reddit、X、YouTube、HN、Polymarket及全网,生成有据可查摘要的AI智能体技能。"
+     "ko": "Reddit, X, YouTube, HN, Polymarket, 웹 전반에서 어떤 주제든 조사한 뒤 근거 있는 요약으로 합쳐 주는 AI 에이전트 스킬.",
+     "en": "An AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket and the web, then merges the findings into a grounded summary.",
+     "ja": "Reddit、X、YouTube、HN、Polymarket、ウェブ全体であらゆるトピックを調べ、根拠のある要約にまとめるAIエージェントスキル。",
+     "zh": "一个AI智能体技能，可跨Reddit、X、YouTube、HN、Polymarket和全网调研任意主题，并汇总成有据可依的摘要。"
     }
    }
   ]
