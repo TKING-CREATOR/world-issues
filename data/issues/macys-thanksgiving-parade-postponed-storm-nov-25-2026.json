@@ -3,75 +3,80 @@
  "dates": [
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29"
  ],
  "item": {
   "id": "macys-thanksgiving-parade-postponed-storm-nov-25-2026",
-  "field": "incidents",
+  "field": "culture",
   "scores": [
+   7,
+   5,
    9,
-   9,
-   10,
    6
   ],
   "youth": false,
   "links": [
    {
-    "p": "x",
-    "q": "Thanksgiving storm power outage"
+    "p": "ig",
+    "q": "Macy's Thanksgiving Day Parade"
    },
    {
-    "p": "ig",
-    "q": "Macy's parade postponed"
+    "p": "rd",
+    "q": "Macy's parade"
+   },
+   {
+    "p": "x",
+    "q": "Macy's parade"
    }
   ],
   "source": {
-   "name": "CBS News 11/27",
-   "url": "https://www.cbsnews.com/news/thanksgiving-day-storm-northeast-midwest-flooding-power-outages/"
+   "name": "CBS News 11/28",
+   "url": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/"
   },
   "text": {
    "ko": {
-    "title": "추수감사절 폭풍에 정전 80만 가구…메이시스 퍼레이드 연기",
-    "summary": "추수감사절 폭풍으로 동부와 중서부에서 정전이 최고 80만 가구를 넘었고 항공편이 대규모로 지연·취소됐다. 메이시스 퍼레이드는 강풍 때문에 연기됐다.",
+    "title": "메이시스 추수감사절 퍼레이드, 100년 만에 첫 연기 끝에 28일 개최",
+    "summary": "추수감사절 폭풍으로 연기됐던 메이시스 퍼레이드가 28일 오전 열려 풍선이 모두 날았다. 100년 역사상 첫 연기였다.",
     "body": [
-     "CBS에 따르면 추수감사절 폭풍으로 목요일 밤 정전이 80만 가구를 넘었고, 금요일 오후에도 50만 가구 넘게 전기가 끊겼다. 펜실베이니아가 12만 2천 가구로 가장 많았다. 항공편은 목요일 2,500편 넘게 지연되고 460편 넘게 결항됐고, 금요일 낮에도 1,673편이 지연되고 119편이 취소됐다.",
-     "큰 풍선을 띄우기 위험한 강풍 때문에 메이시스 추수감사절 퍼레이드가 연기됐다. 뉴욕 라과디아공항에서 시속 56마일 돌풍이 기록됐고, 뉴저지 아발론은 최악 수준의 침수를 겪었다. 노스캐롤라이나에는 약 230mm의 비가, 세인트루이스에는 눈 7.3인치가 왔다.",
-     "텍사스의 한 고교 마칭밴드는 500명이 뉴욕에 이틀 더 머물 비용 35만 달러를 모금했다. 다른 행사 참가 밴드들도 늘어난 비용을 마련하느라 애쓰고 있다고 BBC가 전했다.",
-     "일요일 밤부터 월요일 아침까지 북동부에 추가 폭풍이 예보됐다. 연기된 퍼레이드는 토요일에 열린다."
+     "메이시스 추수감사절 퍼레이드는 폭풍으로 목요일 행사를 미루고 28일 오전 8시 30분부터 정오까지 열렸다. 100년 역사상 첫 연기였다. 풍선 운행 안전 기준은 풍속 34mph인데 목요일 예보는 60mph에 달했다.",
+     "28일에는 흐리고 건조한 날씨로 모든 대형 풍선이 떴다. 플로트 28대, 마칭밴드 9팀 등이 행진했고 헬로키티·미니언즈·해리포터·디즈니 캐릭터 풍선이 새로 등장했다. 산타클로스가 관례대로 마지막을 장식했다.",
+     "하와이와 사우스캐롤라이나 등에서 온 일부 마칭밴드는 체류 연장 비용을 마련하려 수십만 달러를 모금해야 했다고 CBS뉴스는 전했다. NPR도 연기 뒤 체류비를 모금한 마칭밴드 소식을 다뤘다. 뉴욕경찰은 경찰관 1천 명 이상을 투입하고 대드론 장비를 새로 썼다.",
+     "추수감사절 폭풍의 여파로 28일에도 수천 가구가 정전 상태라고 CBS뉴스는 보도했다. 퍼레이드는 끝났지만 폭풍 피해 복구와 기상 상황이 이번 연휴 이슈로 남아 있다."
     ]
    },
    "en": {
-    "title": "Thanksgiving storm cuts power to 800,000 homes; Macy's parade postponed",
-    "summary": "A Thanksgiving storm pushed power outages above 800,000 homes at the peak across the East and Midwest and caused large-scale flight delays and cancellations. Macy's parade was postponed because of high winds.",
+    "title": "Macy's Thanksgiving Day Parade held on the 28th after first postponement in its 100-year history",
+    "summary": "The Macy's parade, postponed by a Thanksgiving storm, took place on the morning of the 28th, with every balloon flying. It was the first postponement in its 100-year history.",
     "body": [
-     "According to CBS, outages from the Thanksgiving storm topped 800,000 homes on Thursday night, and more than 500,000 were still without power on Friday afternoon. Pennsylvania had the most at 122,000 homes. More than 2,500 flights were delayed and over 460 canceled on Thursday, and on Friday afternoon 1,673 were delayed and 119 canceled.",
-     "Macy's Thanksgiving parade was postponed because winds were too strong to safely fly the giant balloons. A 56 mph gust was recorded at New York's LaGuardia Airport, and Avalon, New Jersey, suffered some of its worst flooding. North Carolina got about 230 mm of rain and St. Louis 7.3 inches of snow.",
-     "A Texas high school marching band raised 350,000 dollars to keep 500 members in New York for two more days. BBC reported that other bands taking part are also scrambling to cover higher costs.",
-     "Another storm is forecast for the Northeast from Sunday night to Monday morning. The postponed parade will be held on Saturday."
+     "The Macy's Thanksgiving Day Parade postponed Thursday's event because of a storm and ran from 8:30 a.m. to noon on the 28th. It was the first postponement in the parade's 100-year history. The safety limit for flying balloons is 34 mph winds, while Thursday's forecast called for gusts of up to 60 mph.",
+     "On the 28th, cloudy, dry weather let all the giant balloons fly. Twenty-eight floats and nine marching bands, among others, took part, and new balloons included Hello Kitty, the Minions, Harry Potter and Disney characters. Santa Claus closed the show, as is tradition.",
+     "CBS News reported that some marching bands, from places such as Hawaii and South Carolina, had to raise hundreds of thousands of dollars to cover the cost of extending their stay. NPR also covered bands that raised funds for lodging after the postponement. The NYPD deployed more than 1,000 officers and used new counter-drone equipment.",
+     "CBS News reported that thousands of households were still without power on the 28th in the aftermath of the Thanksgiving storm. The parade is over, but storm recovery and weather conditions remain issues of the holiday weekend."
     ]
    },
    "ja": {
-    "title": "感謝祭の暴風雨で80万戸が停電…メイシーズのパレードは延期",
-    "summary": "感謝祭の暴風雨で、東部と中西部では停電が最大80万戸を超え、航空便に大規模な遅延・欠航が出た。メイシーズのパレードは強風のため延期された。",
+    "title": "メイシーズ感謝祭パレード、100年で初の延期を経て28日に開催",
+    "summary": "感謝祭の暴風雨で延期されていたメイシーズのパレードが28日午前に開かれ、風船がすべて飛んだ。100年の歴史で初めての延期だった。",
     "body": [
-     "CBSによると、感謝祭の暴風雨で木曜夜の停電は80万戸を超え、金曜午後にも50万戸以上で電気が止まった。ペンシルベニア州が12万2000戸で最も多かった。航空便は木曜に2500便以上が遅れ、460便以上が欠航し、金曜昼にも1673便が遅れ、119便が欠航した。",
-     "大きなバルーンを飛ばすには危険な強風のため、メイシーズの感謝祭パレードは延期された。ニューヨークのラガーディア空港では時速56マイルの突風が記録され、ニュージャージー州アバロンは最悪レベルの浸水に見舞われた。ノースカロライナ州では約230ミリの雨が、セントルイスでは7.3インチの雪が降った。",
-     "テキサス州のある高校のマーチングバンドは、500人がニューヨークにあと2日滞在する費用35万ドルを募った。ほかの参加バンドも増えた費用の工面に苦労していると、BBCが伝えた。",
-     "日曜夜から月曜朝にかけて、北東部で再び暴風雨が予報されている。延期されたパレードは土曜日に開かれる。"
+     "メイシーズ感謝祭パレードは、暴風雨のため木曜の開催を見送り、28日午前8時30分から正午まで行われた。100年の歴史で初の延期だった。風船を飛ばす安全基準は風速34mph（約15m）だが、木曜の予報は60mph（約27m）に達していた。",
+     "28日は曇りで乾燥した天気に恵まれ、巨大風船がすべて飛んだ。山車28台、マーチングバンド9組などが行進し、ハローキティ、ミニオンズ、ハリー・ポッター、ディズニーのキャラクターの風船が新たに登場した。恒例どおりサンタクロースが最後を飾った。",
+     "CBSニュースによると、ハワイやサウスカロライナなどから来たマーチングバンドの一部は、滞在延長の費用をまかなうため数十万ドルを募る必要があった。NPRも、延期後の滞在費を募ったマーチングバンドを取り上げた。ニューヨーク市警は警察官1000人以上を投入し、新たな対ドローン装備を使った。",
+     "CBSニュースは、感謝祭の暴風雨の影響で28日も数千世帯が停電したままだと報じた。パレードは終わったが、暴風雨からの復旧と天候は、今回の連休の課題として残っている。"
     ]
    },
    "zh": {
-    "title": "感恩节风暴致80万户停电…梅西感恩节游行推迟",
-    "summary": "感恩节风暴导致东部和中西部停电户数最高超过80万户，航班大规模延误和取消。梅西游行因大风推迟。",
+    "title": "梅西感恩节大游行百年来首次推迟，28日举行",
+    "summary": "因感恩节风暴而推迟的梅西大游行于28日上午举行，所有气球均成功升空。这是百年历史上首次推迟。",
     "body": [
-     "据CBS报道，受感恩节风暴影响，周四夜间停电超过80万户，周五下午仍有50多万户断电。宾夕法尼亚州最多，为12.2万户。周四有2500多个航班延误、460多个航班取消，周五白天又有1673个航班延误、119个航班取消。",
-     "由于大风使放飞巨型气球变得危险，梅西感恩节游行被推迟。纽约拉瓜迪亚机场记录到时速56英里的阵风，新泽西州阿瓦隆遭遇最严重程度的洪水。北卡罗来纳州降雨约230毫米，圣路易斯降雪7.3英寸。",
-     "得克萨斯州一所高中的行进乐队为500人在纽约多留两天的费用筹集了35万美元。BBC报道称，其他参加活动的乐队也在为增加的费用想办法。",
-     "预报显示，周日夜间至周一早晨东北部还将有一场风暴。推迟的游行将在周六举行。"
+     "梅西感恩节大游行因风暴推迟了周四的活动，改在28日上午8时30分至中午举行，这是其百年历史上首次推迟。气球升空的安全标准是风速34英里/小时，而周四的预报风速高达60英里/小时。",
+     "28日天气阴而干燥，所有大型气球都得以升空。28辆花车、9支军乐队等参加了游行，凯蒂猫、小黄人、哈利·波特和迪士尼角色的气球首次亮相。圣诞老人照例压轴。",
+     "CBS新闻报道称，来自夏威夷和南卡罗来纳等地的部分军乐队，为支付延长停留的费用不得不筹集数十万美元。美国国家公共电台（NPR）也报道了推迟后为住宿费募款的军乐队。纽约警方出动1000多名警察，并首次使用了新的反无人机设备。",
+     "CBS新闻报道称，受感恩节风暴影响，28日仍有数千户家庭停电。游行已经结束，但风暴灾后恢复和天气状况仍是这个假期的话题。"
     ]
    }
   }
  },
  "country": "usa",
- "last_updated": "2026-11-28T03:38:00+09:00"
+ "last_updated": "2026-11-29T10:45:00+09:00"
 }

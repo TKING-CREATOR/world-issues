@@ -1,0 +1,75 @@
+{
+ "first_seen": "2026-11-29T10:45:00+09:00",
+ "dates": [
+  "2026-11-29"
+ ],
+ "item": {
+  "id": "college-board-cyberattack-ai-tools-nov-28-2026",
+  "field": "incidents",
+  "scores": [
+   7,
+   7,
+   9,
+   6
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "rd",
+    "q": "College Board cyberattack"
+   },
+   {
+    "p": "x",
+    "q": "College Board cyberattack"
+   }
+  ],
+  "source": {
+   "name": "CBS News 11/28",
+   "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+  },
+  "text": {
+   "ko": {
+    "title": "칼리지보드, 대입 지원 시즌에 사이버 공격…CSS Profile·계정 생성 중단",
+    "summary": "칼리지보드가 학생 등록과 재정 지원 신청 시스템이 사이버 공격을 받았다고 밝혔다. 회사는 예비 평가에서 정교한 AI 도구가 쓰인 것으로 보고 있다.",
+    "body": [
+     "칼리지보드는 신규 계정 생성과 재정 지원 신청서인 CSS Profile 제출에 쓰이는 시스템이 사이버 공격을 받았다고 밝혔다. 공격은 대입 지원 시즌 막바지에 벌어졌다. 이 시즌은 1월 1일까지 이어진다.",
+     "칼리지보드는 매년 전 세계 700만 명이 넘는 학생을 상대한다. 회사 대변인은 영향을 받은 사용자는 소수라고 했다. CBS뉴스는 최근 공군 등 여러 미 연방기관을 겨냥한 사이버 공격이 잇따랐고, 당국이 취약점 악용에 AI의 역할이 커지고 있다고 본다고 전했다.",
+     "칼리지보드는 \"예비 평가로는 최근 전 세계 다른 주요 기관의 시스템에 접근하는 데 쓰인 정교한 AI 도구가 관련된 활동\"이라고 밝혔다. 신규 계정 생성과 CSS Profile 신청 서비스는 일시적으로 이용할 수 없다.",
+     "칼리지보드는 포렌식 조사를 진행 중이며 서비스를 안전하게 복구할 수 있을 때 이용자에게 알리겠다고 했다. 지원 마감을 앞둔 학생들의 재정 지원 신청에 지장이 생길지는 복구 시점에 달렸다."
+    ]
+   },
+   "en": {
+    "title": "College Board hit by cyberattack in college application season; CSS Profile, account creation suspended",
+    "summary": "The College Board said its student registration and financial aid application systems were hit by a cyberattack. The company believes, based on a preliminary assessment, that sophisticated AI tools were used.",
+    "body": [
+     "The College Board said systems used to create new accounts and to submit the CSS Profile, the financial aid application, were hit by a cyberattack. The attack came late in the college application season, which runs through January 1.",
+     "The College Board serves more than 7 million students worldwide each year. A company spokesperson said only a small number of users were affected. CBS News reported that a string of recent cyberattacks has targeted US federal agencies including the Air Force, and that authorities see AI playing a growing role in exploiting vulnerabilities.",
+     "The College Board said, \"Our preliminary assessment is that the activity involved sophisticated AI tools that have recently been used to access the systems of other major institutions around the world.\" New account creation and CSS Profile application services are temporarily unavailable.",
+     "The College Board is conducting a forensic investigation and said it will notify users when services can be safely restored. Whether students' financial aid applications are disrupted ahead of deadlines depends on when services come back."
+    ]
+   },
+   "ja": {
+    "title": "カレッジボード、大学出願シーズンにサイバー攻撃　CSSプロファイルとアカウント作成を停止",
+    "summary": "カレッジボードは、学生登録と奨学金申請のシステムがサイバー攻撃を受けたと発表した。同社は予備評価で、高度なAIツールが使われたとみている。",
+    "body": [
+     "カレッジボードは、新規アカウントの作成と、学費援助の申請書であるCSSプロファイルの提出に使うシステムがサイバー攻撃を受けたと発表した。攻撃は、1月1日まで続く大学出願シーズンの終盤に起きた。",
+     "カレッジボードは毎年、世界中で700万人を超える学生を相手にしている。同社の広報担当者は、影響を受けたユーザーは少数だと述べた。CBSニュースは、最近、空軍をはじめ米連邦機関を狙ったサイバー攻撃が相次ぎ、当局は脆弱性の悪用でAIの役割が高まっているとみていると伝えた。",
+     "カレッジボードは「予備評価では、最近、世界の他の主要機関のシステムへのアクセスに使われた高度なAIツールが関与した活動だ」と説明した。新規アカウントの作成とCSSプロファイルの申請サービスは一時的に利用できない。",
+     "同社はフォレンジック調査を進めており、サービスを安全に復旧できる時点で利用者に知らせるとしている。出願締め切りを控えた学生の学費援助申請に支障が出るかどうかは、復旧の時期次第だ。"
+    ]
+   },
+   "zh": {
+    "title": "大学理事会在申请季遭网络攻击，CSS Profile和账户创建服务暂停",
+    "summary": "大学理事会（College Board）表示，其学生注册和助学金申请系统遭到网络攻击。公司初步评估认为，攻击中使用了复杂的AI工具。",
+    "body": [
+     "大学理事会表示，用于创建新账户和提交助学金申请表CSS Profile的系统遭到网络攻击。攻击发生在持续到1月1日的大学申请季后期。",
+     "大学理事会每年服务全球700多万名学生。公司发言人称，受影响的用户只是少数。CBS新闻报道称，近来针对空军等多个美国联邦机构的网络攻击接连发生，当局认为AI在利用漏洞方面的作用越来越大。",
+     "大学理事会表示：“初步评估显示，此次活动涉及近期被用于入侵全球其他重要机构系统的复杂AI工具。”新账户创建和CSS Profile申请服务暂时无法使用。",
+     "大学理事会正在进行取证调查，并表示将在能够安全恢复服务时通知用户。临近申请截止日期，学生的助学金申请是否受到影响，取决于服务恢复的时间。"
+    ]
+   }
+  }
+ },
+ "country": "usa",
+ "last_updated": "2026-11-29T10:45:00+09:00"
+}

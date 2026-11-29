@@ -1,0 +1,79 @@
+{
+ "first_seen": "2026-11-29T10:45:00+09:00",
+ "dates": [
+  "2026-11-29"
+ ],
+ "item": {
+  "id": "los-angeles-m5-earthquake-manhattan-beach-nov-28-2026",
+  "field": "incidents",
+  "scores": [
+   8,
+   6,
+   9,
+   5
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "ig",
+    "q": "Los Angeles earthquake"
+   },
+   {
+    "p": "rd",
+    "q": "LA earthquake"
+   },
+   {
+    "p": "x",
+    "q": "LA earthquake"
+   }
+  ],
+  "source": {
+   "name": "CBS News 11/28",
+   "url": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/"
+  },
+  "text": {
+   "ko": {
+    "title": "LA 앞바다 규모 5.0 지진…여진 80회 넘고 LAX·정유소 영향",
+    "summary": "28일 오전 로스앤젤레스 인근 해안에서 규모 5.0 지진이 나 남가주 전역에서 진동이 느껴졌다. 큰 인명·시설 피해는 보고되지 않았지만 LAX 터미널 유리가 깨지고 정유소에서 비계획 플레어링이 발생했다.",
+    "body": [
+     "미국 CBS뉴스에 따르면 현지 시각 28일 오전 9시 30분 맨해튼비치 해안 약 6마일 앞바다에서 규모 5.0 지진이 발생했다. 진원 깊이는 5.6마일이다. 오전 11시 41분에는 허모사비치 부근에서 규모 4.5 여진이 이어졌고, 오후 5시까지 여진이 80회 넘게 기록됐다.",
+     "남가주 전역에서 흔들림이 느껴졌고 가디언은 LA 일대에서 40회가 넘는 여진이 발생했다고 전했다. 알자지라는 지진이 났을 때 LAX에서 조종사가 착륙 중단 지시를 받았다고 보도했다. 셰브론의 엘세군도·토런스 정유소에서는 자동 안전장치가 작동해 비계획 플레어링이 있었다.",
+     "LA 소방국은 초기 지진에서 큰 부상이나 피해가 없다고 밝혔다. 캐런 배스 시장은 \"큰 피해 보고는 없고 소방국은 지진 대응 모드\"라고 말했다. 지진학자 루시 존스는 \"비교적 활발한 여진 연속\"이라면서도 진앙이 해상이어서 영향이 줄었다고 평가했다. LAX 터미널에서는 유리가 깨졌고 주민들은 액자가 떨어졌다고 전했다.",
+     "국립쓰나미경보센터는 쓰나미 위험이 없다고 밝혔다. 당국은 주민들에게 여진이 계속될 수 있다며 공식 발표를 확인하라고 당부했다."
+    ]
+   },
+   "en": {
+    "title": "M5.0 quake off Los Angeles: 80+ aftershocks, impact at LAX and refinery",
+    "summary": "A magnitude 5.0 earthquake struck off the coast near Los Angeles on the morning of the 28th, shaking all of Southern California. No major casualties or damage were reported, but glass broke in an LAX terminal and unplanned flaring occurred at a refinery.",
+    "body": [
+     "According to CBS News, a magnitude 5.0 earthquake struck about 6 miles off the coast of Manhattan Beach at 9:30 a.m. local time on the 28th, at a depth of 5.6 miles. A magnitude 4.5 aftershock followed near Hermosa Beach at 11:41 a.m., and more than 80 aftershocks had been recorded by 5 p.m.",
+     "Shaking was felt across Southern California, and The Guardian reported more than 40 aftershocks across the LA area. Al Jazeera reported that pilots at LAX were told to abort landings when the quake hit. Automatic safety systems were triggered at Chevron's El Segundo and Torrance refineries, causing unplanned flaring.",
+     "The Los Angeles Fire Department said there were no major injuries or damage from the initial quake. Mayor Karen Bass said, \"There are no reports of major damage, and the Fire Department is in earthquake response mode.\" Seismologist Lucy Jones called it a \"relatively active aftershock sequence,\" but said the offshore epicenter reduced the impact. Glass broke in an LAX terminal, and residents said picture frames fell off walls.",
+     "The National Tsunami Warning Center said there was no tsunami threat. Authorities urged residents to check official announcements, warning that aftershocks may continue."
+    ]
+   },
+   "ja": {
+    "title": "ロサンゼルス沖でM5.0の地震　余震80回超、LAXや製油所にも影響",
+    "summary": "28日午前、ロサンゼルス近郊の沖合でマグニチュード5.0の地震が発生し、南カリフォルニア全域で揺れが感じられた。人的被害や大きな施設被害は報告されていないが、LAXのターミナルでガラスが割れ、製油所では計画外のフレアリングが起きた。",
+    "body": [
+     "米CBSニュースによると、現地時間28日午前9時30分、マンハッタンビーチの沖約6マイルでマグニチュード5.0の地震が発生した。震源の深さは5.6マイル。午前11時41分にはハモサビーチ付近でM4.5の余震が続き、午後5時までに80回を超える余震が観測された。",
+     "揺れは南カリフォルニア全域で感じられ、英ガーディアン紙はLA一帯で40回を超える余震があったと伝えた。アルジャジーラは、地震の際にLAXで着陸を中止するようパイロットに指示が出たと報じた。シェブロンのエルセグンド製油所とトーランス製油所では自動安全装置が作動し、計画外のフレアリングが起きた。",
+     "ロサンゼルス市消防局は、最初の地震による大きなけがや被害はないと発表した。カレン・バス市長は「大きな被害の報告はなく、消防局は地震対応態勢にある」と述べた。地震学者のルーシー・ジョーンズ氏は「比較的活発な余震の連続」としつつ、震源が海上だったため影響は小さかったと評価した。LAXのターミナルではガラスが割れ、住民は額縁が落ちたと話している。",
+     "国立津波警報センターは、津波の危険はないとした。当局は住民に対し、余震が続く可能性があるとして、公式発表を確認するよう呼びかけた。"
+    ]
+   },
+   "zh": {
+    "title": "洛杉矶外海发生5.0级地震，余震超80次，洛杉矶机场和炼油厂受影响",
+    "summary": "28日上午，洛杉矶附近海岸发生5.0级地震，整个南加州都有震感。目前未报告重大人员伤亡或设施损失，但洛杉矶国际机场航站楼玻璃破碎，炼油厂出现计划外火炬排放。",
+    "body": [
+     "据美国哥伦比亚广播公司（CBS）新闻报道，当地时间28日上午9时30分，曼哈顿海滩外海约6英里处发生5.0级地震，震源深度5.6英里。上午11时41分，埃尔莫萨海滩附近又发生4.5级余震，截至下午5时共记录到80多次余震。",
+     "南加州各地都有震感，英国《卫报》报道称洛杉矶一带发生了40多次余震。半岛电视台报道称，地震发生时洛杉矶机场的飞行员接到中止降落的指示。雪佛龙在埃尔塞贡多和托伦斯的炼油厂自动安全装置启动，出现计划外火炬排放。",
+     "洛杉矶消防局表示，首次地震未造成重伤或重大损失。市长卡伦·巴斯说：“没有重大损失的报告，消防部门处于地震应对模式。”地震学家露西·琼斯称这是“较为活跃的余震序列”，但因震中位于海上，影响有所减小。洛杉矶机场航站楼玻璃破碎，居民说相框掉落。",
+     "国家海啸预警中心表示不存在海啸风险。当局提醒居民，余震可能持续，请留意官方通报。"
+    ]
+   }
+  }
+ },
+ "country": "usa",
+ "last_updated": "2026-11-29T10:45:00+09:00"
+}
