@@ -1,16 +1,17 @@
 {
  "first_seen": "2026-11-29T10:45:00+09:00",
  "dates": [
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ],
  "item": {
   "id": "daechi-apartment-fire-couple-dead-nov-29-2026",
   "field": "incidents",
   "scores": [
    7,
-   5,
-   10,
-   3
+   6,
+   8,
+   5
   ],
   "youth": false,
   "links": [
@@ -20,36 +21,36 @@
    },
    {
     "p": "th",
-    "q": "대치동 화재"
+    "q": "대치동 쌍용아파트 화재"
    }
   ],
   "source": {
-   "name": "조선일보 11/29",
-   "url": "https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/"
+   "name": "매일경제 11/29",
+   "url": "https://www.mk.co.kr/news/society/12221232"
   },
   "text": {
    "ko": {
-    "title": "대치동 아파트 1층 화재…70대 부부 사망, 아들 2명 부상",
-    "summary": "29일 오전 6시 32분경 서울 강남구 대치동 아파트 1층에서 불이 나 70대 부부가 숨지고 아들 2명이 다쳤다. 불길은 20여 분 만에 잡혔고 1시간여 만에 완전히 진화됐으며 원인은 조사 중이다.",
+    "title": "대치동 쌍용아파트 화재로 70대 부부 사망…스프링클러 의무 대상 아니었다",
+    "summary": "서울 강남구 대치동 쌍용아파트에서 화재가 나 70대 노부부가 심정지 상태로 이송된 끝에 숨졌다. 해당 노후 아파트는 스프링클러 설치 의무 대상이 아니었다는 지적이 나온다.",
     "body": []
    },
    "en": {
-    "title": "Fire on first floor of Daechi-dong apartment kills couple in their 70s, injures two sons",
-    "summary": "A fire broke out on the first floor of an apartment in Daechi-dong, Gangnam District, Seoul, at about 6:32 a.m. on the 29th, killing a couple in their 70s and injuring their two sons. The flames were brought under control in about 20 minutes and fully extinguished in a little over an hour; the cause is under investigation.",
+    "title": "Elderly couple in their 70s die in fire at Daechi-dong's Ssangyong Apartment; building was not required to have sprinklers",
+    "summary": "A fire broke out at Ssangyong Apartment in Daechi-dong, Gangnam District, Seoul, and a couple in their 70s died after being taken away in cardiac arrest. Critics point out the aging complex was not subject to mandatory sprinkler installation.",
     "body": []
    },
    "ja": {
-    "title": "大峙洞のマンション1階で火災　70代夫婦が死亡、息子2人が負傷",
-    "summary": "29日午前6時32分ごろ、ソウル市江南区大峙洞のマンション1階で火災があり、70代の夫婦が死亡、息子2人が負傷した。火は約20分で制御され、1時間余りで完全に消し止められた。原因は調査中。",
+    "title": "テチ洞の双龍アパート火災で70代夫婦死亡…スプリンクラー設置義務の対象外",
+    "summary": "ソウル江南区テチ洞の双龍アパートで火災が起き、心肺停止状態で搬送された70代の夫婦が亡くなった。この老朽アパートはスプリンクラー設置義務の対象ではなかったとの指摘が出ている。",
     "body": []
    },
    "zh": {
-    "title": "大峙洞公寓一楼起火，70多岁夫妇死亡、两个儿子受伤",
-    "summary": "29日上午6时32分左右，首尔江南区大峙洞一栋公寓一楼起火，70多岁的夫妇死亡，两个儿子受伤。火势约20分钟后得到控制，一个多小时后被完全扑灭，起火原因正在调查。",
+    "title": "大峙洞双龙公寓火灾致70多岁夫妇死亡……该楼不在强制安装喷淋设施范围内",
+    "summary": "首尔江南区大峙洞双龙公寓发生火灾,两名70多岁的老年夫妇在心脏骤停状态下被送医后不治身亡。有人指出,这座老旧公寓不属于强制安装喷淋设施的对象。",
     "body": []
    }
   }
  },
  "country": "korea",
- "last_updated": "2026-11-29T10:45:00+09:00"
+ "last_updated": "2026-11-30T02:23:00+09:00"
 }

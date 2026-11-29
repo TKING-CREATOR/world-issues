@@ -1,36 +1,37 @@
 {
  "first_seen": "2026-11-28T03:38:00+09:00",
  "dates": [
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-30"
  ],
  "item": {
   "id": "uk-dwp-cyber-incident-online-services-nov-27-2026",
   "field": "incidents",
   "scores": [
    8,
-   8,
-   10,
-   6
+   7,
+   9,
+   7
   ],
   "youth": false,
   "links": [
    {
     "p": "x",
-    "q": "DWP cyber incident"
+    "q": "DWP cyber attack"
    },
    {
     "p": "rd",
-    "q": "DWP cyber incident"
+    "q": "DWP cyber attack"
    }
   ],
   "source": {
-   "name": "Euronews 11/27",
-   "url": "https://www.euronews.com/2026/11/27/live-and-ongoing-cyber-incident-takes-down-uk-department-for-work-and-pensions-online-serv"
+   "name": "Guardian 11/29",
+   "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
   },
   "text": {
    "ko": {
-    "title": "영국 노동연금부 사이버 사고…연금·복지 온라인 서비스 중단",
-    "summary": "영국 노동연금부가 목요일 저녁 사이버 사고를 감지해 금요일 온라인 서비스를 내렸다. 총리실은 사고가 \"현재 진행 중\"이라고 밝혔다.",
+    "title": "영국 DWP 해킹 여파…장관 \"다른 부처 사이버 공격 위험\", 수백만 명 접속 불가",
+    "summary": "가디언은 루시 파월 장관이 다른 부처에 대한 추가 사이버 공격 위험을 경고했다고 전했다. 러시아 배후 여부는 추측하지 않았고 수백만 명이 서비스에 접속하지 못하고 있다.",
     "body": [
      "영국 노동연금부(DWP)는 목요일 저녁 사이버 사고를 감지했고 정부는 금요일 예방 조치로 서비스를 오프라인으로 돌렸다. 영향을 받은 서비스는 연금 수급자용 온라인 서비스, 유니버설 크레딧 신청, 개인독립수당(PIP) 신청이다.",
      "연금과 급여 지급은 정상적으로 이뤄지고 온라인 서비스만 막혔다.",
@@ -39,8 +40,8 @@
     ]
    },
    "en": {
-    "title": "UK Department for Work and Pensions cyber incident takes pension and benefits online services offline",
-    "summary": "The UK Department for Work and Pensions detected a cyber incident on Thursday evening and took online services down on Friday. Downing Street said the incident is \"live and ongoing.\"",
+    "title": "After UK DWP hack, minister warns other departments at risk of cyberattack; millions unable to access services",
+    "summary": "The Guardian reported that Secretary of State Liz Powell warned of the risk of further cyberattacks on other departments. She did not speculate on whether Russia was behind it, and millions of people cannot access services.",
     "body": [
      "The UK Department for Work and Pensions (DWP) detected a cyber incident on Thursday evening, and on Friday the government took services offline as a precaution. Affected services are the online service for pensioners, Universal Credit applications and Personal Independence Payment (PIP) applications.",
      "Pension and benefit payments are going out as normal; only the online services are blocked.",
@@ -49,8 +50,8 @@
     ]
    },
    "ja": {
-    "title": "英労働年金省でサイバーインシデント…年金・給付のオンラインサービスが停止",
-    "summary": "英労働年金省は木曜夜にサイバーインシデントを検知し、金曜にオンラインサービスを停止した。首相官邸は、インシデントは「現在進行中」だと明らかにした。",
+    "title": "英DWPのハッキングの余波…閣僚「他省庁にもサイバー攻撃の恐れ」、数百万人が接続不能",
+    "summary": "ガーディアンは、ルーシー・パウエル大臣が他の省庁へのさらなるサイバー攻撃の危険を警告したと伝えた。ロシアの関与については推測せず、数百万人がサービスに接続できない状態が続いている。",
     "body": [
      "英労働年金省(DWP)は木曜夜にサイバーインシデントを検知し、政府は金曜に予防措置としてサービスをオフラインにした。影響を受けたサービスは、年金受給者向けのオンラインサービス、ユニバーサル・クレジットの申請、個人自立手当(PIP)の申請だ。",
      "年金と給付金の支払いは通常どおり行われ、オンラインサービスだけが止まっている。",
@@ -59,8 +60,8 @@
     ]
    },
    "zh": {
-    "title": "英国劳工与养老金部发生网络安全事件…养老金和福利在线服务中断",
-    "summary": "英国劳工与养老金部周四晚间发现网络安全事件，周五下线了在线服务。首相府表示，事件“仍在进行中”。",
+    "title": "英国就业与养老金部(DWP)遭黑客攻击余波:大臣称“其他部门也面临网络攻击风险”,数百万人无法接入",
+    "summary": "《卫报》报道称,大臣露西·鲍威尔(Lucy Powell)警告其他部门面临进一步遭受网络攻击的风险。她没有猜测是否有俄罗斯在幕后,目前数百万人无法使用相关服务。",
     "body": [
      "英国劳工与养老金部（DWP）周四晚间发现网络安全事件，政府周五出于预防把服务下线。受影响的服务有养老金领取者在线服务、统一福利金申请和个人独立金（PIP）申请。",
      "养老金和福利金正常发放，仅在线服务被阻断。",
@@ -71,5 +72,5 @@
   }
  },
  "country": "world",
- "last_updated": "2026-11-28T03:38:00+09:00"
+ "last_updated": "2026-11-30T02:23:00+09:00"
 }

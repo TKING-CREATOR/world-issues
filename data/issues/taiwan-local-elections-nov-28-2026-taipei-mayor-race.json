@@ -2,7 +2,8 @@
  "first_seen": "2026-11-28T11:59:00+09:00",
  "dates": [
   "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ],
  "item": {
   "id": "taiwan-local-elections-nov-28-2026-taipei-mayor-race",
@@ -10,67 +11,67 @@
   "scores": [
    8,
    8,
-   10,
+   9,
    7
   ],
   "youth": false,
   "links": [
    {
-    "p": "naver",
-    "q": "대만 지방선거"
+    "p": "wb",
+    "q": "台湾 地方选举 国民党"
    },
    {
-    "p": "x",
-    "q": "대만 지방선거"
+    "p": "wb",
+    "q": "蒋万安 连任"
    }
   ],
   "source": {
-   "name": "Al Jazeera 11/28",
-   "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+   "name": "SCMP 11/28",
+   "url": "https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-but-loses-taichung"
   },
   "text": {
    "ko": {
-    "title": "대만 지방선거 국민당 11곳·민진당 10곳…타이베이는 장완안 재선",
-    "summary": "28일 대만 통합지방선거에서 제1야당 국민당이 타이베이를 지켰고 연합뉴스는 국민당 11곳, 민진당 10곳 승리로 집계했다. 결과는 2028년 총통 선거의 전초전으로 읽힌다.",
+    "title": "대만 지방선거 국민당 타이베이·신베이 수성, 타이중 등 내줘…민진당 가오슝 수성",
+    "summary": "SCMP는 장완안 국민당 후보가 타이베이 시장 재선에 성공하고 신베이도 지켰지만 타이중, 신주, 이란현 등을 내줬다고 전했다. 산케이는 여당이 전체 득표율에서 역전했다고 보도했다.",
     "body": [
-     "대만에서 28일 통합지방선거가 치러졌다. 약 1만1천 개 자리를 뽑았으며, 국민당 소속 장완안 현 시장이 타이베이 시장에 재선했다. 알자지라는 두 자릿수 격차였고 민진당 후보가 패배를 인정했다고 전했다. 연합뉴스는 국민당이 11곳, 민진당이 10곳을 차지했다고 집계했다.",
-     "타이베이는 민진당이 총력전을 편 격전지였고, 선거 막바지 민진당 후보에 대한 지지가 예상보다 높았다는 보도도 나왔다. 중국이 대만에 대한 영유권을 주장하는 만큼 국제 언론이 결과를 주시했다. 쟁점은 교통·보육·환경 등 생활 문제 중심이었다.",
-     "SCMP는 국민당이 타이베이와 신베이를 지켰지만 타이중에서는 졌다고 전했다. 알자지라는 민진당이 타이중·타이난·가오슝을 가져갈 것으로 내다봤다. 결과가 엇갈려 양당 모두 승리를 주장할 여지가 있다.",
-     "이번 결과는 2028년 총통 선거 구도에 영향을 줄 전망이다. 알자지라는 라이칭더 총통이 재선에 나설 것으로 보이고, 루슈옌 타이중 시장이 국민당 총통 후보로 거론된다고 전했다. 최종 개표 결과와 각 당의 평가가 이어질 것이다."
+     "11월 28일 열린 대만 통일 지방선거에서 국민당의 장완안이 타이베이 시장 재선에 성공했다고 SCMP가 전했습니다. 민진당의 예상 밖 강한 도전을 따돌렸다는 설명입니다.",
+     "SCMP는 국민당이 신베이를 21년째 지켰지만 타이중, 신주(25년 만), 이란현, 장화를 잃었다고 보도했습니다. 가오슝은 국민당 도전자가 못 미쳐 민진당이 지켰습니다.",
+     "산케이신문은 여당(민진당)이 전체 득표율에서 역전해 '상승세'를 탔다고 전했습니다. SCMP 분석 기사는 국민당이 선거 결과로 성찰의 시간을 맞았다고 짚었습니다.",
+     "산케이는 야당이 총통선거 후보를 고르는 과정이 혼란스러워졌다고 전했습니다. SCMP는 이번 지방선거 결과가 양안 정책을 바꾸지는 않을 것이라는 분석도 실었습니다."
     ]
    },
    "en": {
-    "title": "Taiwan local elections: KMT wins 11, DPP 10; Chiang Wan-an re-elected Taipei mayor",
-    "summary": "In Taiwan's local elections on the 28th, the main opposition Kuomintang held Taipei, and Yonhap tallied 11 wins for the KMT and 10 for the DPP. The results are seen as a preview of the 2028 presidential race.",
+    "title": "Taiwan local elections: KMT holds Taipei and New Taipei but loses Taichung and others; DPP holds Kaohsiung",
+    "summary": "The SCMP reported that KMT candidate Chiang Wan-an won re-election as Taipei mayor and the party held New Taipei, but lost Taichung, Hsinchu and Yilan County, among others. The Sankei reported the ruling party came out ahead in the overall vote share.",
     "body": [
-     "Taiwan held its unified local elections on the 28th, filling about 11,000 posts. Incumbent Kuomintang mayor Chiang Wan-an was re-elected in Taipei. Al Jazeera reported a double-digit margin and said the Democratic Progressive Party candidate conceded. Yonhap tallied 11 wins for the KMT and 10 for the DPP.",
-     "Taipei was a battleground where the DPP campaigned hard, and some reports said support for its candidate was higher than expected late in the race. With China claiming sovereignty over Taiwan, the international press watched the outcome closely. The campaign focused on everyday issues such as transport, child care and the environment.",
-     "The South China Morning Post reported that the KMT held Taipei and New Taipei but lost Taichung. Al Jazeera expected the DPP to take Taichung, Tainan and Kaohsiung. With mixed results, both parties can claim victory.",
-     "The outcome is expected to shape the 2028 presidential race. Al Jazeera said President Lai Ching-te is likely to seek re-election, and Taichung Mayor Lu Shiow-yen is mentioned as a possible KMT presidential candidate. Final counts and party assessments are expected to follow."
+     "The SCMP reported that the KMT's Chiang Wan-an won re-election as Taipei mayor in Taiwan's unified local elections held Nov. 28. It said he fended off an unexpectedly strong challenge from the Democratic Progressive Party.",
+     "The SCMP reported that the KMT held New Taipei for a 21st year but lost Taichung, Hsinchu (for the first time in 25 years), Yilan County and Changhua. Kaohsiung stayed with the DPP as the KMT challenger fell short.",
+     "The Sankei Shimbun said the ruling DPP overtook in the overall vote share and gained momentum. An SCMP analysis said the results leave the KMT facing a time for reflection.",
+     "The Sankei said the opposition's process for choosing a presidential candidate has become chaotic. The SCMP also ran an analysis saying the local election results will not change cross-strait policy."
     ]
    },
    "ja": {
-    "title": "台湾統一地方選、国民党11・民進党10 台北は蔣万安氏が再選",
-    "summary": "28日投開票の台湾統一地方選で、最大野党の国民党が台北市を守った。聯合ニュースは国民党11、民進党10の勝利と集計。2028年総統選の前哨戦と受け止められている。",
+    "title": "台湾統一地方選、国民党は台北・新北を維持し台中などを失う…民進党は高雄を維持",
+    "summary": "SCMPは、国民党の蔣万安候補が台北市長選で再選を果たし新北も守ったが、台中、新竹、宜蘭県などを失ったと伝えた。産経は与党が全体の得票率で逆転したと報じた。",
     "body": [
-     "台湾で28日、統一地方選が行われた。約1万1000の議席・首長ポストが争われ、国民党所属の蔣万安市長が台北市長に再選された。アルジャジーラは2桁の大差だったと伝え、民進党候補は敗北を認めた。聯合ニュースは国民党が11、民進党が10を獲得したと集計した。",
-     "台北は民進党が総力戦を展開した激戦区で、終盤には同党候補への支持が予想以上に高かったとの報道もあった。中国が台湾の領有権を主張していることから、国際メディアも結果に注目した。争点は交通、保育、環境など生活に身近な問題が中心だった。",
-     "サウス・チャイナ・モーニング・ポストは、国民党が台北と新北を守ったものの台中では敗れたと報じた。アルジャジーラは民進党が台中、台南、高雄を取ると予測していた。結果がまちまちのため、両党とも勝利を主張できる余地がある。",
-     "今回の結果は2028年総統選の構図に影響を与えるとみられる。アルジャジーラは、頼清徳総統が再選を目指す見通しで、盧秀燕台中市長が国民党の総統候補に取り沙汰されていると伝えた。今後、最終開票結果と各党の総括が出そろう見込みだ。"
+     "SCMPは、11月28日に行われた台湾の統一地方選で、国民党の蔣万安氏が台北市長に再選されたと伝えました。民進党の予想外に強い挑戦を退けたとの説明です。",
+     "SCMPは、国民党が新北を21年連続で守った一方、台中、新竹(25年ぶり)、宜蘭県、彰化を失ったと報じました。高雄は国民党の挑戦者が及ばず、民進党が守りました。",
+     "産経新聞は、与党・民進党が全体の得票率で逆転し「上げ潮」に乗ったと伝えました。SCMPの分析記事は、国民党が選挙結果により内省の時を迎えたと指摘しました。",
+     "産経は、野党の総統選候補選びが混乱したと伝えました。SCMPは、今回の地方選の結果が両岸政策を変えることはないとの分析も掲載しました。"
     ]
    },
    "zh": {
-    "title": "台湾“九合一”选举:国民党赢11席、民进党10席 蒋万安连任台北市长",
-    "summary": "28日台湾“九合一”地方选举中,最大在野党国民党守住台北。韩联社统计国民党11席、民进党10席。结果被视为2028年“总统”选举的前哨战。",
+    "title": "台湾地方选举:国民党守住台北、新北,失去台中等地……民进党守住高雄",
+    "summary": "南华早报报道称,国民党候选人蒋万安连任台北市长并守住新北,但丢掉了台中、新竹、宜兰县等地。产经新闻报道称,执政党在整体得票率上实现反超。",
     "body": [
-     "台湾28日举行“九合一”地方选举,约1.1万个职位待选,国民党籍现任市长蒋万安成功连任台北市长。半岛电视台称双方差距达两位数,民进党候选人已认败。韩联社统计国民党赢得11席,民进党10席。",
-     "台北是民进党全力争夺的激战区,也有报道称选战后期民进党候选人的支持度高于预期。由于中国主张对台湾拥有主权,国际媒体高度关注选举结果。选战议题主要围绕交通、托育、环保等民生问题。",
-     "《南华早报》报道,国民党守住台北和新北,但在台中失利。半岛电视台预计民进党将拿下台中、台南和高雄。结果互有胜负,两党都有理由宣称获胜。",
-     "此次结果预计将影响2028年“总统”选举的格局。半岛电视台称,赖清德预计将寻求连任,台中市长卢秀燕被视为国民党可能的“总统”人选。最终计票结果和各党的检讨随后将陆续公布。"
+     "南华早报报道称,在11月28日举行的台湾九合一地方选举中,国民党的蒋万安成功连任台北市长。报道称他击退了民进党出乎意料的强力挑战。",
+     "南华早报报道称,国民党连续第21年守住新北,但丢掉了台中、新竹(25年来首次)、宜兰县和彰化。高雄则因国民党挑战者实力不足,由民进党守住。",
+     "产经新闻称,执政的民进党在整体得票率上实现反超,势头上扬。南华早报的分析文章指出,国民党面临因选举结果而反思的时刻。",
+     "产经称,在野党挑选总统候选人的过程陷入混乱。南华早报还刊发分析称,此次地方选举结果不会改变两岸政策。"
     ]
    }
   }
  },
- "country": "korea",
- "last_updated": "2026-11-29T02:18:00+09:00"
+ "country": "china",
+ "last_updated": "2026-11-30T02:23:00+09:00"
 }

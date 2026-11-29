@@ -1,16 +1,17 @@
 {
  "first_seen": "2026-11-28T03:38:00+09:00",
  "dates": [
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-30"
  ],
  "item": {
   "id": "nvidia-chip-china-data-center-alice-huang-nov-27-2026",
   "field": "tech",
   "scores": [
    8,
+   9,
    8,
-   8,
-   6
+   7
   ],
   "youth": false,
   "links": [
@@ -20,36 +21,56 @@
    },
    {
     "p": "x",
-    "q": "엔비디아 중국 칩"
+    "q": "Nvidia Blackwell China Alice Huang"
    }
   ],
   "source": {
-   "name": "조선일보 11/28",
-   "url": "https://www.chosun.com/international/international_general/2026/11/28/GSLEA6UVNBER5FLAVRC3A5V5RM/"
+   "name": "매일경제 11/29",
+   "url": "https://www.mk.co.kr/news/world/12221217"
   },
   "text": {
    "ko": {
-    "title": "젠슨 황 불륜 상대 연계 중국 시설서 엔비디아 최첨단 칩 발견",
-    "summary": "블룸버그는 엔비디아 블랙웰 칩이 앨리스 황과 연관된 중국 시설에서 발견됐다고 보도했다. 국내 매체들이 이를 전했다.",
-    "body": []
+    "title": "앨리스 황 연계 중국 데이터센터서 엔비디아 블랙웰 확인…미 의회 청문회 주목",
+    "summary": "젠슨 황 CEO의 지인과 연계된 중국 데이터센터에서 수출 제한 대상인 엔비디아 블랙웰 칩이 발견됐다는 보도가 이어졌다. 이번 주 의회 청문회가 분수령으로 꼽힌다.",
+    "body": [
+     "매일경제는 앨리스 황과 연계된 중국 데이터센터에서 엔비디아 블랙웰 장비가 발견됐다고 29일 보도했습니다. 일본 테크노에지와 TV아사히도 블랙웰 탑재 AI 랙이 중국 데이터센터에 설치됐다고 전했습니다.",
+     "블랙웰은 정부 허가 없이 중국으로 수출할 수 없는 장비로, 매일경제는 이 장비를 담보로 금융 대출까지 이뤄졌다고 전했습니다. 젠슨 황 CEO의 복귀를 둘러싼 논란과 맞물려 관심이 커졌습니다.",
+     "매일경제는 젠슨 황의 복귀에 차가운 여론이 있고 미국인의 53%가 트럼프 대통령의 개입에 반대한다고 전했습니다. 일본 TBS는 하셋 백악관 경제위원장이 중국 유출이 확인되면 수출 규제를 강화하겠다고 밝혔다고 보도했습니다.",
+     "매일경제는 이번 주 열리는 의회 청문회가 분수령이 될 것이라고 전했습니다. 수출 규제 강화 여부와 엔비디아의 대응이 앞으로 볼 점입니다."
+    ]
    },
    "en": {
-    "title": "Nvidia's most advanced chips found at Chinese facility linked to Jensen Huang's alleged affair partner",
-    "summary": "Bloomberg reported that Nvidia Blackwell chips were found at a Chinese facility linked to Alice Huang. South Korean media relayed the report.",
-    "body": []
+    "title": "Nvidia Blackwell found at Chinese data center linked to Alice Huang; U.S. congressional hearing in focus",
+    "summary": "Reports continued that export-restricted Nvidia Blackwell chips were found at a Chinese data center linked to an acquaintance of CEO Jensen Huang. A congressional hearing this week is seen as a turning point.",
+    "body": [
+     "Maeil Business Newspaper reported on the 29th that Nvidia Blackwell equipment was found at a Chinese data center linked to Alice Huang. Japan's Techno Edge and TV Asahi also reported that AI racks loaded with Blackwell had been installed at a data center in China.",
+     "Blackwell equipment cannot be exported to China without government approval, and Maeil Business said financial loans were even made with the equipment as collateral. Interest has grown alongside the controversy over Jensen Huang's return.",
+     "Maeil Business said public opinion on Jensen Huang's return is cold, with 53% of Americans opposing President Trump's involvement. Japan's TBS reported that White House economic adviser Hassett said export controls would be tightened if leakage to China is confirmed.",
+     "Maeil Business said this week's congressional hearing will be a turning point. Whether export controls are tightened and how Nvidia responds are the things to watch."
+    ]
    },
    "ja": {
-    "title": "ジェンスン・ファン氏の不倫相手に関連する中国施設でエヌビディア最先端チップ見つかる",
-    "summary": "ブルームバーグは、エヌビディアのブラックウェル・チップが、アリス・ファン氏に関連する中国の施設で見つかったと報じた。韓国メディアがこれを伝えた。",
-    "body": []
+    "title": "アリス・ファン関連の中国データセンターでエヌビディア「ブラックウェル」確認…米議会公聴会に注目",
+    "summary": "ジェンスン・フアンCEOの知人とつながる中国のデータセンターで、輸出規制対象のエヌビディア製ブラックウェルが見つかったとの報道が続いた。今週の議会公聴会が分水嶺とされる。",
+    "body": [
+     "毎日経済新聞は29日、アリス・ファン(Alice Huang)に関連する中国のデータセンターでエヌビディアのブラックウェル機器が見つかったと報じました。日本のテクノエッジとテレビ朝日も、ブラックウェル搭載のAIラックが中国のデータセンターに設置されたと伝えました。",
+     "ブラックウェルは政府の許可なしに中国へ輸出できない機器で、毎日経済は、この機器を担保にした融資まで行われたと伝えました。ジェンスン・フアン氏の復帰をめぐる論争と重なり、関心が高まっています。",
+     "毎日経済は、フアン氏の復帰に冷ややかな世論があり、米国人の53%がトランプ大統領の関与に反対していると伝えました。日本のTBSは、ハセット国家経済会議委員長が、中国への流出が確認されれば輸出規制を強化すると述べたと報じました。",
+     "毎日経済は、今週開かれる議会公聴会が分水嶺になると伝えました。輸出規制が強化されるか、エヌビディアがどう対応するかが今後の注目点です。"
+    ]
    },
    "zh": {
-    "title": "在与黄仁勋婚外情对象有关联的中国设施中发现英伟达最先进芯片",
-    "summary": "彭博社报道称，在与爱丽丝·黄（Alice Huang）有关联的中国设施中发现了英伟达Blackwell芯片。韩国媒体转述了这一报道。",
-    "body": []
+    "title": "与艾丽斯·黄(Alice Huang)有关的中国数据中心被发现英伟达Blackwell……美国国会听证会受关注",
+    "summary": "有报道持续称,在与黄仁勋CEO熟人有关联的中国数据中心里发现了受出口限制的英伟达Blackwell芯片。本周的国会听证会被视为转折点。",
+    "body": [
+     "《每日经济》29日报道称,在与艾丽斯·黄(Alice Huang)有关联的中国数据中心发现了英伟达Blackwell设备。日本的Techno Edge和朝日电视台也报道称,搭载Blackwell的AI机架已安装在中国的数据中心。",
+     "Blackwell是未经政府许可不得出口到中国的设备,《每日经济》称,甚至有人以这些设备为抵押获得了金融贷款。在围绕黄仁勋回归的争议之下,关注度进一步上升。",
+     "《每日经济》称,对黄仁勋回归的舆论反应冷淡,53%的美国人反对特朗普总统介入。日本TBS报道称,白宫国家经济委员会主任哈塞特表示,如确认流入中国,将加强出口管制。",
+     "《每日经济》称,本周举行的国会听证会将成为转折点。出口管制是否收紧以及英伟达如何应对,是接下来的看点。"
+    ]
    }
   }
  },
  "country": "korea",
- "last_updated": "2026-11-28T11:59:00+09:00"
+ "last_updated": "2026-11-30T02:23:00+09:00"
 }

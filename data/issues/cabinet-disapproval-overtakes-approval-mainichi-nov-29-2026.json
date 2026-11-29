@@ -1,0 +1,55 @@
+{
+ "first_seen": "2026-11-30T02:23:00+09:00",
+ "dates": [
+  "2026-11-30"
+ ],
+ "item": {
+  "id": "cabinet-disapproval-overtakes-approval-mainichi-nov-29-2026",
+  "field": "politics",
+  "scores": [
+   7,
+   7,
+   8,
+   6
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "内閣不支持率 逆転 毎日"
+   },
+   {
+    "p": "tt",
+    "q": "内閣支持率"
+   }
+  ],
+  "source": {
+   "name": "Yahoo!ニュース 11/29",
+   "url": "https://news.yahoo.co.jp/pickup/6604454?source=rss"
+  },
+  "text": {
+   "ko": {
+    "title": "마이니치 여론조사, 내각 불지지율이 지지율 앞질러",
+    "summary": "마이니치신문 여론조사에서 내각 불지지율이 지지율을 역전했다고 야후 뉴스가 전했다.",
+    "body": []
+   },
+   "en": {
+    "title": "Mainichi poll: cabinet disapproval overtakes approval",
+    "summary": "In a Mainichi Shimbun poll, the cabinet's disapproval rate overtook its approval rate, Yahoo News reported.",
+    "body": []
+   },
+   "ja": {
+    "title": "毎日新聞世論調査、内閣不支持率が支持率を逆転",
+    "summary": "毎日新聞の世論調査で、内閣の不支持率が支持率を逆転したとYahoo!ニュースが伝えた。",
+    "body": []
+   },
+   "zh": {
+    "title": "每日新闻民调:内阁不支持率反超支持率",
+    "summary": "雅虎新闻报道称,在每日新闻的民意调查中,内阁不支持率反超了支持率。",
+    "body": []
+   }
+  }
+ },
+ "country": "japan",
+ "last_updated": "2026-11-30T02:23:00+09:00"
+}

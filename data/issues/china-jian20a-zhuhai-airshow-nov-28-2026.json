@@ -2,26 +2,27 @@
  "first_seen": "2026-11-28T11:59:00+09:00",
  "dates": [
   "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ],
  "item": {
   "id": "china-jian20a-zhuhai-airshow-nov-28-2026",
-  "field": "politics",
+  "field": "tech",
   "scores": [
    7,
+   7,
    8,
-   9,
-   6
+   5
   ],
   "youth": false,
   "links": [
    {
     "p": "wb",
-    "q": "珠海航展 歼-35A"
+    "q": "珠海航展 运-20B"
    },
    {
     "p": "wb",
-    "q": "歼-35A"
+    "q": "歼-35A 珠海"
    }
   ],
   "source": {
@@ -30,27 +31,27 @@
   },
   "text": {
    "ko": {
-    "title": "주하이 에어쇼 앞두고 J-35A 스텔스기·지연된 MA700 집결",
-    "summary": "제16회 중국 국제항공우주박람회를 앞두고 J-35A 스텔스기와 오랫동안 지연된 MA700 지역 터보프롭기가 주하이 진완 공항에 도착했다. 연합조보는 J-35A가 처음 실물로 전시관에 전시된다고 전했다.",
+    "title": "주하이 에어쇼 앞두고 윈-20B 첫 공개 비행·J-35A 정적 전시 예고",
+    "summary": "중국 매체들은 윈-20B가 중국 에어쇼에 처음 참가해 공개 비행을 하고 J-35A가 처음 실기 정적 전시된다고 전했다.",
     "body": []
    },
    "en": {
-    "title": "J-35A stealth fighter and delayed MA700 gather ahead of Zhuhai Airshow",
-    "summary": "Ahead of the 16th China International Aviation and Aerospace Exhibition, the J-35A stealth fighter and the long-delayed MA700 regional turboprop arrived at Zhuhai Jinwan Airport. Lianhe Zaobao reported the J-35A will be shown in person in an exhibition hall for the first time.",
+    "title": "Ahead of Zhuhai Airshow: Y-20B to make first public flight, J-35A to go on static display",
+    "summary": "Chinese media reported that the Y-20B will take part in a Chinese air show for the first time with a public flight, and the J-35A will be shown on static display as a real aircraft for the first time.",
     "body": []
    },
    "ja": {
-    "title": "珠海航空ショー直前、J-35Aステルス機と遅延のMA700が集結",
-    "summary": "第16回中国国際航空宇宙博覧会を前に、J-35Aステルス戦闘機と開発が長く遅れていたMA700地域ターボプロップ機が珠海金湾空港に到着した。聯合早報は、J-35Aが実機として展示ホールで初めて公開されると伝えた。",
+    "title": "珠海航空ショー前に運-20Bが初の公開飛行、殲-35Aが静態展示の予告",
+    "summary": "中国メディアは、運-20Bが中国の航空ショーに初めて参加して公開飛行を行い、殲-35Aが初めて実機の静態展示になると伝えた。",
     "body": []
    },
    "zh": {
-    "title": "珠海航展在即 歼-35A隐身战机与延期的MA700齐聚",
-    "summary": "第十六届中国国际航空航天博览会开幕在即,歼-35A隐身战机和长期延误的MA700支线涡桨飞机已抵达珠海金湾机场。《联合早报》称,歼-35A将首次以实机形式在展馆内展出。",
+    "title": "珠海航展前瞻:运-20B首次公开飞行、歼-35A静态展示",
+    "summary": "中国媒体报道称,运-20B将首次参加中国航展并进行公开飞行,歼-35A将首次以实机进行静态展示。",
     "body": []
    }
   }
  },
  "country": "china",
- "last_updated": "2026-11-29T02:18:00+09:00"
+ "last_updated": "2026-11-30T02:23:00+09:00"
 }

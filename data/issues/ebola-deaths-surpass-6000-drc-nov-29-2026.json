@@ -1,0 +1,75 @@
+{
+ "first_seen": "2026-11-30T02:23:00+09:00",
+ "dates": [
+  "2026-11-30"
+ ],
+ "item": {
+  "id": "ebola-deaths-surpass-6000-drc-nov-29-2026",
+  "field": "incidents",
+  "scores": [
+   8,
+   9,
+   9,
+   9
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "Ebola DR Congo 6000 deaths"
+   },
+   {
+    "p": "rd",
+    "q": "Ebola outbreak Bundibugyo"
+   }
+  ],
+  "source": {
+   "name": "Al Jazeera 11/29",
+   "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+  },
+  "text": {
+   "ko": {
+    "title": "콩고민주공화국 에볼라 사망 6천 명 넘어서…역대 최악 유행, 확진 1만2254명",
+    "summary": "콩고민주공화국의 에볼라 유행 사망자가 6025명을 넘었고 확진은 1만2254명으로 집계됐다. 승인된 백신과 치료제가 없는 번디부교 변종이라 시험 접종이 진행 중이다.",
+    "body": [
+     "콩고민주공화국의 에볼라 유행에서 11월 29일 기준 사망자가 6025명, 확진자는 8개 주에서 1만2254명으로 집계됐습니다. 5월 15일 선포된 이번 유행은 이 나라 17번째 에볼라 유행이자 기록상 가장 치명적인 것입니다.",
+     "알자지라에 따르면 2014~2016년 서아프리카 유행(사망 1만1천 명 이상)에 이어 역대 두 번째로 많은 사망자입니다. 감염은 우간다, 케냐, 나이지리아에서도 보고됐고, 아프리카 질병통제예방센터의 장 카세야 사무총장은 대륙 역사상 가장 지리적으로 넓게 퍼졌다고 말했습니다.",
+     "무장 분쟁이 이투리와 북키부 등 동부 지역의 방역을 방해하고 있습니다. 사망자의 약 60%가 치료센터 밖에서 숨졌고, 환자들이 너무 늦게 병원을 찾거나 시설을 피하는 것이 문제로 꼽힙니다.",
+     "번디부교 변종에는 승인된 백신이나 치료제가 없습니다. 우간다는 지난 금요일 모더나의 실험용 mRNA 백신 시험을 시작했고, 옥스퍼드·세럼인스티튜트 후보 백신은 월요일 콩고에서 시험에 들어가며 가비가 150만 회분 구매를 약속했습니다."
+    ]
+   },
+   "en": {
+    "title": "Ebola deaths in DR Congo pass 6,000, worst outbreak on record, with 12,254 confirmed cases",
+    "summary": "Deaths in the Democratic Republic of the Congo's Ebola outbreak have passed 6,025, with 12,254 confirmed cases. It is the Bundibugyo strain, for which there is no approved vaccine or treatment, and trial vaccinations are under way.",
+    "body": [
+     "As of Nov. 29, the Ebola outbreak in the Democratic Republic of the Congo has caused 6,025 deaths and 12,254 confirmed cases across eight provinces. Declared on May 15, it is the country's 17th Ebola outbreak and the deadliest on record.",
+     "According to Al Jazeera, it is the second-deadliest ever, after the 2014–2016 West Africa outbreak (more than 11,000 deaths). Infections have also been reported in Uganda, Kenya and Nigeria, and Africa CDC Director-General Jean Kaseya said it is the most geographically widespread in the continent's history.",
+     "Armed conflict is hampering the response in eastern areas such as Ituri and North Kivu. About 60% of deaths occurred outside treatment centers, with patients seeking care too late or avoiding facilities cited as a problem.",
+     "There is no approved vaccine or treatment for the Bundibugyo strain. Uganda began trials of Moderna's experimental mRNA vaccine last Friday, and the Oxford–Serum Institute candidate vaccine enters trials in Congo on Monday, with Gavi pledging to buy 1.5 million doses."
+    ]
+   },
+   "ja": {
+    "title": "コンゴ民主共和国のエボラ死者6000人超…過去最悪の流行、確認症例1万2254人",
+    "summary": "コンゴ民主共和国のエボラ流行の死者が6025人を超え、確認症例は1万2254人となった。承認されたワクチンも治療薬もないブンディブギョ株のため、試験接種が進められている。",
+    "body": [
+     "コンゴ民主共和国のエボラ流行では、11月29日時点で死者6025人、確認症例は8州で1万2254人に上っています。5月15日に宣言された今回の流行は、同国で17回目のエボラ流行で、記録上最も致死的なものです。",
+     "アルジャジーラによると、2014~2016年の西アフリカでの流行(死者1万1000人以上)に次ぎ、史上2番目に死者が多い流行です。感染はウガンダ、ケニア、ナイジェリアでも報告され、アフリカ疾病予防管理センターのジャン・カセヤ事務局長は、大陸の歴史で最も地理的に広がったと述べました。",
+     "武力紛争がイトゥリや北キブなど東部地域の防疫を妨げています。死者の約60%は治療センターの外で亡くなり、患者の受診が遅すぎることや施設を避けることが問題とされています。",
+     "ブンディブギョ株には承認されたワクチンも治療薬もありません。ウガンダは先週金曜日にモデルナの実験用mRNAワクチンの試験を始め、オックスフォード・セラム研究所の候補ワクチンは月曜日にコンゴで試験に入り、Gaviが150万回分の購入を約束しました。"
+    ]
+   },
+   "zh": {
+    "title": "刚果(金)埃博拉死亡人数超6000……史上最严重疫情,确诊12254例",
+    "summary": "刚果民主共和国埃博拉疫情死亡人数已超过6025人,确诊病例达12254例。由于是没有获批疫苗和治疗药物的本迪布焦型,正在进行疫苗试验接种。",
+    "body": [
+     "截至11月29日,刚果民主共和国埃博拉疫情已造成6025人死亡,8个省累计确诊12254例。这场5月15日宣布的疫情是该国第17次埃博拉疫情,也是有记录以来致死率最高的一次。",
+     "据半岛电视台报道,死亡人数仅次于2014至2016年西非疫情(死亡逾1.1万人),居历史第二。乌干达、肯尼亚和尼日利亚也报告了感染病例,非洲疾控中心总干事让·卡塞亚表示,这是非洲大陆历史上波及地域最广的一次。",
+     "武装冲突正妨碍伊图里和北基伍等东部地区的防控。约60%的死者在治疗中心之外死亡,患者就医太晚或回避医疗机构被认为是问题所在。",
+     "本迪布焦型没有获批的疫苗或治疗药物。乌干达上周五开始试验莫德纳的实验性mRNA疫苗,牛津—印度血清研究所的候选疫苗周一在刚果开始试验,全球疫苗免疫联盟(Gavi)承诺购买150万剂。"
+    ]
+   }
+  }
+ },
+ "country": "world",
+ "last_updated": "2026-11-30T02:23:00+09:00"
+}

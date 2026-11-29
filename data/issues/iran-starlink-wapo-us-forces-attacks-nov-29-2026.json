@@ -1,0 +1,75 @@
+{
+ "first_seen": "2026-11-30T02:23:00+09:00",
+ "dates": [
+  "2026-11-30"
+ ],
+ "item": {
+  "id": "iran-starlink-wapo-us-forces-attacks-nov-29-2026",
+  "field": "tech",
+  "scores": [
+   8,
+   8,
+   8,
+   7
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "Iran Starlink attack US forces"
+   },
+   {
+    "p": "rd",
+    "q": "Iran Starlink Washington Post"
+   }
+  ],
+  "source": {
+   "name": "Al Jazeera 11/29",
+   "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces"
+  },
+  "text": {
+   "ko": {
+    "title": "워싱턴포스트 \"이란, 개전 초 미군 공격에 스타링크 활용\"…스페이스X는 무응답",
+    "summary": "워싱턴포스트가 이란군이 전쟁 초기 미군을 겨냥한 공격에 스타링크를 사용했다고 보도했다. 펜타곤은 해당 보고서를 알지 못한다고 밝혔다.",
+    "body": [
+     "워싱턴포스트는 이란이 2026년 2월 시작된 전쟁 초기 단계에서 미군을 겨냥한 공격에 스타링크 위성 인터넷을 사용했다고 보도했습니다. 3월 1일 쿠웨이트 슈아이바항을 공격한 일방향 드론이 미군 6명을 숨지게 했는데, 이 공격에도 스타링크가 쓰였을 가능성이 거론됩니다.",
+     "이 보도는 회사 내부 사정을 아는 4명과 헤그세스 국방장관에게 올라간 중부사령부의 기밀 보고서를 근거로 합니다. 미국·이스라엘의 공습으로 이란의 기존 통신망이 손상되면서 스타링크가 대안이 됐다고 알려졌고, 1월 인터넷 차단 때 미국 정부가 단말기 수천 대를 들여보낸 사실도 함께 언급됩니다.",
+     "펜타곤 대변인 킹슬리 윌슨은 국방부가 해당 보고서를 알지 못한다고 밝혔습니다. 스페이스X와 이란은 공개적으로 입장을 내지 않았고, 머스크가 이란의 무단 사용에 격분했다는 보도가 있었습니다.",
+     "알자지라는 사건 이후 스페이스X가 재판매업체에 구매자 신원 확인을 의무화하는 등 제한을 강화했다고 전했습니다. 앞으로 미국 정부와 스페이스X가 보도 내용을 공식 확인하는지가 볼 점입니다."
+    ]
+   },
+   "en": {
+    "title": "Washington Post: Iran used Starlink in attacks on U.S. forces early in the war; SpaceX does not respond",
+    "summary": "The Washington Post reported that Iranian forces used Starlink in attacks on U.S. troops early in the war. The Pentagon said it was not aware of the report.",
+    "body": [
+     "The Washington Post reported that Iran used Starlink satellite internet in attacks on U.S. forces in the early stage of the war that began in February 2026. A one-way drone that struck the port of Shuaiba in Kuwait on March 1 killed six U.S. service members, and Starlink may have been used in that attack too.",
+     "The report is based on four people familiar with the company and a classified Central Command report sent to Defense Secretary Hegseth. Starlink reportedly became an alternative after U.S.-Israeli strikes damaged Iran's existing communications networks, and the report also notes that the U.S. government brought in thousands of terminals during the January internet shutdown.",
+     "Pentagon spokesman Kingsley Wilson said the department was not aware of the report. SpaceX and Iran made no public statement, and there were reports that Musk was furious about Iran's unauthorized use.",
+     "Al Jazeera said SpaceX has since tightened restrictions, including requiring resellers to verify buyers' identities. Whether the U.S. government and SpaceX officially confirm the report is the thing to watch."
+    ]
+   },
+   "ja": {
+    "title": "ワシントン・ポスト「イラン、開戦初期の米軍攻撃にスターリンクを活用」…スペースXは無回答",
+    "summary": "ワシントン・ポストは、イラン軍が戦争初期に米軍を狙った攻撃でスターリンクを使用したと報じた。国防総省は当該報告書を把握していないと述べた。",
+    "body": [
+     "ワシントン・ポストは、イランが2026年2月に始まった戦争の初期段階で、米軍を狙った攻撃にスターリンクの衛星インターネットを使用したと報じました。3月1日にクウェートのシュアイバ港を攻撃した片道ドローンは米兵6人の命を奪いましたが、この攻撃にもスターリンクが使われた可能性があるとされています。",
+     "この報道は、同社の内情を知る4人と、ヘグセス国防長官に上げられた中央軍の機密報告書に基づいています。米・イスラエルの空爆でイランの既存通信網が損傷したためスターリンクが代替手段になったとされ、1月のインターネット遮断の際に米政府が端末数千台を持ち込んだ事実にも触れています。",
+     "国防総省のキングスリー・ウィルソン報道官は、同省は当該報告書を把握していないと述べました。スペースXとイランは公式な立場を示しておらず、マスク氏がイランの無断使用に激怒したとの報道がありました。",
+     "アルジャジーラは、事件後にスペースXが再販業者に購入者の身元確認を義務づけるなど制限を強化したと伝えました。今後は、米政府とスペースXが報道内容を公式に確認するかが注目点です。"
+    ]
+   },
+   "zh": {
+    "title": "《华盛顿邮报》:伊朗在战争初期对美军的袭击中利用星链……SpaceX未作回应",
+    "summary": "《华盛顿邮报》报道称,伊朗军队在战争初期针对美军的袭击中使用了星链。五角大楼表示不知道该报告。",
+    "body": [
+     "《华盛顿邮报》报道称,在2026年2月开始的战争初期,伊朗在针对美军的袭击中使用了星链卫星互联网。3月1日袭击科威特舒艾巴港的单向无人机造成6名美军死亡,这次袭击也可能用到了星链。",
+     "该报道依据的是4名了解公司内情的人士,以及呈送给国防部长赫格塞斯的中央司令部机密报告。据称,在美以空袭损毁伊朗原有通信网络后,星链成为替代手段,报道还提到1月断网期间美国政府曾运入数千台终端。",
+     "五角大楼发言人金斯利·威尔逊表示,国防部不知道该报告。SpaceX和伊朗均未公开表态,另有报道称马斯克对伊朗擅自使用感到愤怒。",
+     "半岛电视台称,事件之后SpaceX加强了限制,包括要求经销商核实买家身份。接下来要看美国政府和SpaceX是否正式证实报道内容。"
+    ]
+   }
+  }
+ },
+ "country": "usa",
+ "last_updated": "2026-11-30T02:23:00+09:00"
+}

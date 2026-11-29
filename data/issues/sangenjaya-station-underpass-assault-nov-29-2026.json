@@ -1,55 +1,56 @@
 {
  "first_seen": "2026-11-29T10:45:00+09:00",
  "dates": [
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ],
  "item": {
   "id": "sangenjaya-station-underpass-assault-nov-29-2026",
   "field": "incidents",
   "scores": [
+   8,
    6,
-   5,
    9,
-   4
+   6
   ],
   "youth": false,
   "links": [
    {
     "p": "x",
-    "q": "三軒茶屋 殴られ 意識不明"
+    "q": "三軒茶屋駅 暴行"
    },
    {
     "p": "tt",
-    "q": "三軒茶屋 傷害"
+    "q": "三軒茶屋 事件"
    }
   ],
   "source": {
-   "name": "TBS NEWS DIG 11/29",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DTUhZTUUwSmY0OGZvVG9GOVZwUmNTMkhraGxOWF9jTGpZaVpUQUc1WGVnTWYzQm1sZTJXSWpCR2cySzJpUzVxem9HT0ZLeHB0dkxjZ0VrSUFwQ19STTZHNmZ6WUFXT3VsRFgwZ1c0ekExcGgxRGh1VkdBZkViQzQ?oc=5"
+   "name": "産経ニュース 11/29",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XcmxrSjNRNzI5RnBwLVBiS092cHRJX0tmaU56dk9YcWhkLV9"
   },
   "text": {
    "ko": {
-    "title": "도쿄 산겐자야역 지하통로서 50대 남성 구타당해 의식불명…20대 추정 남성 도주",
-    "summary": "TBS는 산겐자야역 지하통로에서 50대 남성이 머리 등을 맞아 의식불명 상태이며 어깨가 부딪혀 시비가 붙은 것으로 보인다고 전했다. 경시청이 도주한 20대 추정 남성을 쫓고 있다.",
+    "title": "도쿄 산겐자야역 남성 사망, 도주 남성 자수·체포…어깨 부딪힘 다툼 추정",
+    "summary": "도쿄 산겐자야역에서 구타당한 남성이 숨진 사건과 관련해 도주했던 남성이 경찰서에 출두해 체포됐다. 사망 소식을 뉴스로 알고 왔다는 취지로 진술했다고 산케이가 전했다.",
     "body": []
    },
    "en": {
-    "title": "Man in his 50s beaten unconscious in underpass at Tokyo's Sangenjaya Station; suspect believed to be in his 20s flees",
-    "summary": "TBS reports that a man in his 50s was struck in the head and other areas in the underpass at Sangenjaya Station and remains unconscious, apparently after a dispute that began when shoulders bumped. The Metropolitan Police Department is searching for a man believed to be in his 20s who fled.",
+    "title": "Man dies after assault at Tokyo's Sangenjaya Station; suspect who fled turns himself in and is arrested, reportedly over a shoulder bump",
+    "summary": "A man who fled after a man was beaten to death at Tokyo's Sangenjaya Station went to a police station and was arrested. Sankei reported he said he came after learning of the death from the news.",
     "body": []
    },
    "ja": {
-    "title": "三軒茶屋駅の地下通路で50代男性が殴られ意識不明　20代とみられる男は逃走",
-    "summary": "TBSによると、三軒茶屋駅の地下通路で50代の男性が頭などを殴られ意識不明の状態で、肩がぶつかったことでトラブルになったとみられる。警視庁は、逃げた20代とみられる男の行方を追っている。",
+    "title": "東京・三軒茶屋駅で男性死亡、逃走の男が出頭・逮捕…肩がぶつかったトラブルか",
+    "summary": "東京・三軒茶屋駅で殴られた男性が死亡した事件で、逃走していた男が警察署に出頭して逮捕された。死亡をニュースで知って来たという趣旨の供述をしていると産経が伝えた。",
     "body": []
    },
    "zh": {
-    "title": "东京三轩茶屋站地下通道一名50多岁男子遭殴打昏迷，疑为20多岁的男子逃逸",
-    "summary": "据TBS报道，三轩茶屋站地下通道内，一名50多岁男子头部等处遭殴打，处于昏迷状态，疑因肩膀相撞引发纠纷。警视厅正在追捕逃逸的疑为20多岁的男子。",
+    "title": "东京三轩茶屋站男子死亡,逃逸男子自首被捕……疑因肩膀碰撞引发纠纷",
+    "summary": "东京三轩茶屋站一名男子遭殴打致死,逃逸的男子前往警察署自首并被逮捕。《产经新闻》报道称,他供述是看到死亡的新闻后才来的。",
     "body": []
    }
   }
  },
  "country": "japan",
- "last_updated": "2026-11-29T10:45:00+09:00"
+ "last_updated": "2026-11-30T02:23:00+09:00"
 }
