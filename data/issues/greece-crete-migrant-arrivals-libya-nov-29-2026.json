@@ -1,14 +1,15 @@
 {
  "first_seen": "2026-11-30T11:18:00+09:00",
  "dates": [
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "item": {
   "id": "greece-crete-migrant-arrivals-libya-nov-29-2026",
   "field": "incidents",
   "scores": [
-   7,
-   7,
+   8,
+   8,
    9,
    7
   ],
@@ -16,60 +17,56 @@
   "links": [
    {
     "p": "x",
-    "q": "Crete migrants Libya coast guard"
-   },
-   {
-    "p": "rd",
-    "q": "Crete migrant arrivals Greece"
+    "q": "Crete migrants Greece asylum"
    }
   ],
   "source": {
-   "name": "Euronews 11/28",
-   "url": "https://www.euronews.com/2026/11/28/two-migrants-die-as-more-than-1100-reach-greek-islands-in-two-days"
+   "name": "Euronews 11/30",
+   "url": "https://www.euronews.com/2026/11/30/crete-faces-surge-of-migrant-arrivals-as-greece-considers-suspending-asylum-applications"
   },
   "text": {
    "ko": {
-    "title": "그리스 크레타로 이틀간 이주민 1100명 이상 도착…2명 사망, 일요일까지 약 2천 명",
-    "summary": "리비아 동부에서 출발한 이주민이 크레타와 가브도스에 몰렸고 구조 중 2명이 숨졌다. BBC는 금요일 이후 약 2천 명이 도착했다고 그리스 당국을 인용해 전했다.",
+    "title": "크레타 이주민 급증…그리스, 망명 신청 처리 중단 검토",
+    "summary": "크레타에 나흘간 2500~3000명이 도착했고 그리스 정부는 망명 신청 처리 중단을 검토하고 있습니다. 이주부 장관은 리비아발 3만 명을 예상했습니다.",
     "body": [
-     "유로뉴스에 따르면 11월 28일(금) 아침부터 토요일 오후 사이 크레타와 가브도스에 이주민 1100명 이상이 도착했고 구조 중 2명이 숨졌습니다. 이들은 리비아 동부에서 출발했습니다. BBC는 그리스 당국을 인용해 금요일 이후 약 2천 명이 크레타에 도착했다고 전했고, 알자지라는 1천 명 이상이 구조됐다고 전했습니다.",
-     "토요일에는 가브도스의 바위 해안에서 41명이 구조됐는데 2명이 의식을 잃은 채 발견됐고 4명이 크레타에서 치료를 받았습니다. 별도 작전으로 여성 16명과 미성년자 5명을 포함한 102명이 헤라클리온 항에 내렸습니다.",
-     "유로뉴스는 11월 초까지 크레타에 도착한 이주민이 2만3천 명이 넘는다고 전했습니다. 국제이주기구(IOM)는 증가하는 횡단이 수색·구조 역량의 한계를 드러냈다고 경고했고, 겨울철 이 경로는 더 위험해진다고 했습니다.",
-     "구조에는 그리스 해안경비대, EU 국경기구 프론텍스, 민간 선박이 참여했습니다. 겨울에도 도착이 이어지는지, 그리스와 EU가 새 대응책을 내놓는지가 앞으로 볼 점입니다."
+     "유로뉴스에 따르면 크레타에는 나흘간 2500~3000명의 이주민이 도착했습니다. 타노스 플레브리스 이주부 장관은 \"리비아에서 3만 명, 에게해에서 9000명이 올 것\"이라고 말했습니다. 이번 급증은 주로 전쟁을 피해 리비아로 넘어온 수단인으로 구성됩니다.",
+     "그리스 정부는 도착 규모를 감당할 수 없으면 망명 신청 처리를 중단하는 방안을 검토 중입니다. 플레브리스 장관은 이주가 '악용'되고 국가가 막을 능력이 있는데도 유입을 막지 못할 경우 망명 심사를 거부할 수 있다는 최근 유럽 법원 판결을 근거로 들었습니다.",
+     "장관은 날씨 악화와 리비아 당국과의 협력 개선으로 도착이 줄어들 것으로 내다봤습니다. 다만 리비아에서의 드론 공격으로 해안 단속이 약해져 일부 출발 지점이 비어 있다고 전해졌습니다.",
+     "그리스 정부가 실제로 망명 처리 중단을 결정할지와 EU의 반응이 핵심입니다. 이번 기사에서는 구체적인 결정 일정이 확인되지 않았습니다."
     ]
    },
    "en": {
-    "title": "More Than 1,100 Migrants Reach Crete in Two Days, 2 Dead; Nearly 2,000 Through Sunday",
-    "summary": "Migrants departing from eastern Libya flocked to Crete and Gavdos, and two died during rescues. Citing Greek authorities, BBC reported that about 2,000 have arrived since Friday.",
+    "title": "Migrant Surge in Crete: Greece Considers Suspending Asylum Applications",
+    "summary": "Between 2,500 and 3,000 people arrived in Crete in four days, and the Greek government is considering suspending the processing of asylum applications. The migration minister expects 30,000 from Libya.",
     "body": [
-     "According to Euronews, more than 1,100 migrants arrived in Crete and Gavdos between Friday, November 28 morning and Saturday afternoon, and two died during rescues. They departed from eastern Libya. Citing Greek authorities, BBC reported that about 2,000 have arrived in Crete since Friday, and Al Jazeera reported that more than 1,000 were rescued.",
-     "On Saturday, 41 people were rescued from the rocky coast of Gavdos, two of them found unconscious, and four were treated in Crete. In a separate operation, 102 people, including 16 women and five minors, landed at Heraklion port.",
-     "Euronews reported that more than 23,000 migrants had arrived in Crete by early November. The International Organization for Migration (IOM) warned that increasing crossings have exposed the limits of search and rescue capacity and that the route becomes more dangerous in winter.",
-     "The Greek coast guard, the EU border agency Frontex and private vessels took part in the rescues. What to watch is whether arrivals continue through winter and whether Greece and the EU announce new measures."
+     "According to Euronews, between 2,500 and 3,000 migrants arrived in Crete over four days. Migration Minister Thanos Plevris said, “30,000 will come from Libya and 9,000 from the Aegean.” The surge consists mainly of Sudanese who crossed into Libya to flee war.",
+     "The Greek government is considering suspending the processing of asylum applications if it cannot cope with the scale of arrivals. Plevris cited a recent European court ruling that a state may refuse to examine asylum claims if migration is being “abused” and the state fails to stop inflows despite having the capacity to do so.",
+     "The minister predicted arrivals would fall thanks to worsening weather and better cooperation with Libyan authorities. However, drone strikes in Libya have reportedly weakened coastal enforcement, leaving some departure points unguarded.",
+     "The key questions are whether Greece actually decides to suspend asylum processing and how the EU reacts. A specific decision timetable was not confirmed in this article."
     ]
    },
    "ja": {
-    "title": "ギリシャ・クレタ島に2日間で移民1100人超が到着 2人死亡、日曜までに約2000人",
-    "summary": "リビア東部から出発した移民がクレタ島とガブドス島に押し寄せ、救助中に2人が死亡した。BBCは、金曜日以降に約2000人が到着したと、ギリシャ当局を引用して伝えた。",
+    "title": "クレタ島に移民が急増、ギリシャは難民申請の受理停止を検討",
+    "summary": "クレタ島には4日間で2500〜3000人が到着し、ギリシャ政府は難民申請の処理停止を検討しています。移民相はリビアから3万人が来ると予想しました。",
     "body": [
-     "ユーロニュースによると、11月28日(金)朝から土曜午後にかけて、クレタ島とガブドス島に移民1100人以上が到着し、救助中に2人が死亡した。彼らはリビア東部から出発した。BBCは、ギリシャ当局を引用して、金曜日以降に約2000人がクレタ島に到着したと伝え、アルジャジーラは1000人以上が救助されたと伝えた。",
-     "土曜日には、ガブドス島の岩場の海岸で41人が救助されたが、2人が意識を失った状態で発見され、4人がクレタ島で治療を受けた。別の作戦で、女性16人と未成年者5人を含む102人がヘラクリオン港に降り立った。",
-     "ユーロニュースは、11月初めまでにクレタ島に到着した移民は2万3千人を超えると伝えた。国際移住機関(IOM)は、増加する海上横断が捜索・救助能力の限界を露呈させたと警告し、冬場はこのルートがさらに危険になると述べた。",
-     "救助には、ギリシャ沿岸警備隊、EU国境機関のフロンテックス、民間船舶が参加した。冬にも到着が続くのか、ギリシャとEUが新たな対応策を打ち出すのかが今後の注目点だ。"
+     "ユーロニュースによると、クレタ島には4日間で2500〜3000人の移民が到着しました。タノス・プレブリス移民相は「リビアから3万人、エーゲ海から9000人が来る」と述べました。今回の急増は、主に戦争を逃れてリビアに渡ったスーダン人で構成されています。",
+     "ギリシャ政府は、到着規模に対応できなければ難民申請の処理を停止する案を検討しています。プレブリス相は、移民が「悪用」され、国が阻止する能力があるのに流入を防げない場合には庇護審査を拒否できるとした最近の欧州の裁判所の判決を根拠に挙げました。",
+     "同相は、天候の悪化とリビア当局との協力改善で到着は減るとの見通しを示しました。ただ、リビアでのドローン攻撃で沿岸の取り締まりが弱まり、一部の出発地点が空白になっていると伝えられています。",
+     "ギリシャ政府が実際に難民申請の処理停止を決めるか、そしてEUの反応が焦点です。この記事では、具体的な決定の日程は確認されていません。"
     ]
    },
    "zh": {
-    "title": "两天内逾1100名移民抵达希腊克里特岛，2人死亡，截至周日约2000人",
-    "summary": "从利比亚东部出发的移民涌向克里特岛和高多斯岛，救援中有2人死亡。BBC援引希腊当局称，自周五以来约有2000人抵达。",
+    "title": "克里特岛移民激增 希腊考虑暂停处理庇护申请",
+    "summary": "四天内有2500至3000人抵达克里特岛,希腊政府正考虑暂停处理庇护申请。移民部长预计将有3万人从利比亚前来。",
     "body": [
-     "据欧洲新闻台报道，11月28日（周五）早晨至周六下午，有1100多名移民抵达克里特岛和高多斯岛，救援中2人死亡。他们从利比亚东部出发。BBC援引希腊当局称，自周五以来约有2000人抵达克里特岛，半岛电视台称有1000多人获救。",
-     "周六在高多斯岛的岩石海岸救起41人，其中2人被发现时已失去意识，4人在克里特岛接受治疗。另一次行动中，包括16名女性和5名未成年人在内的102人在伊拉克利翁港上岸。",
-     "欧洲新闻台称，截至11月初抵达克里特岛的移民已超过2.3万人。国际移民组织（IOM）警告，越来越多的偷渡暴露出搜救能力的极限，冬季这条航线会更加危险。",
-     "参与救援的有希腊海岸警卫队、欧盟边境机构前线局（Frontex）和民用船只。冬季是否仍有人持续抵达，希腊和欧盟是否出台新对策，是接下来的看点。"
+     "据欧洲新闻网报道,四天内有2500至3000名移民抵达克里特岛。移民部长塔诺斯·普莱夫里斯(Thanos Plevris)说:“将有3万人来自利比亚,9000人来自爱琴海。”此次激增主要由为躲避战争而进入利比亚的苏丹人构成。",
+     "希腊政府正考虑,若无法应对抵达规模,就暂停处理庇护申请。普莱夫里斯援引欧洲法院近期裁决称,若移民被“滥用”、而国家有能力阻止却未能阻止流入,则可拒绝审查庇护申请。",
+     "部长预计,随着天气恶化和与利比亚当局合作改善,抵达人数将会减少。但据称利比亚的无人机袭击削弱了海岸管控,部分出发点已无人把守。",
+     "希腊是否真正决定暂停处理庇护申请,以及欧盟的反应是关键。本文中未确认具体的决定时间表。"
     ]
    }
   }
  },
  "country": "world",
- "last_updated": "2026-11-30T11:18:00+09:00"
+ "last_updated": "2026-12-01T06:53:00+09:00"
 }

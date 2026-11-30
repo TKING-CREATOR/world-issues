@@ -1,16 +1,17 @@
 {
  "first_seen": "2026-11-30T11:18:00+09:00",
  "dates": [
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "item": {
   "id": "sejong-middle-school-stabbing-nov-30-2026",
   "field": "incidents",
   "scores": [
-   9,
    7,
-   10,
-   5
+   6,
+   8,
+   6
   ],
   "youth": false,
   "links": [
@@ -20,36 +21,36 @@
    },
    {
     "p": "th",
-    "q": "세종 중학교 흉기"
+    "q": "스토킹 범죄"
    }
   ],
   "source": {
-   "name": "연합뉴스 11/30",
-   "url": "https://www.yna.co.kr/view/AKR20261130076600063"
+   "name": "매일경제 12/1",
+   "url": "https://www.mk.co.kr/news/society/12222218"
   },
   "text": {
    "ko": {
-    "title": "세종 소담동 중학교서 교직원 흉기 피습…경찰 \"3명 중상\"",
-    "summary": "30일 오전 10시 5분께 세종시 소담동 한 중학교에서 외부인이 교직원에게 흉기를 휘둘렀습니다. 경찰은 교직원 3명이 중상을 입었고 교사 1명은 심정지 상태라고 밝혔습니다.",
+    "title": "세종 중학교 흉기난동, 파면된 교육행정직 30대 범행",
+    "summary": "매일경제에 따르면 평일 대낮 세종의 한 중학교에서 교직원 2명이 중상을 입었고, 범인은 파면된 30대 행정직 남성입니다. 이 남성은 교직원에 대한 스토킹 범죄 전력이 있으며, 교장은 CCTV로 확인되지 않아 담을 넘어 침입했을 가능성을 언급했습니다.",
     "body": []
    },
    "en": {
-    "title": "Staff Stabbed at Middle School in Sejong's Sodam-dong; Police Say 3 Seriously Injured",
-    "summary": "At around 10:05 a.m. on the 30th, an outsider wielded a knife at staff at a middle school in Sodam-dong, Sejong. Police said three staff members were seriously injured and one teacher was in cardiac arrest.",
+    "title": "Knife Attack at Sejong Middle School Was Carried Out by Dismissed Education Administrator in His 30s",
+    "summary": "According to Maeil Business Newspaper, two school staff members were seriously injured in broad daylight on a weekday at a middle school in Sejong, and the attacker is a dismissed administrative employee in his 30s. He has a prior record of stalking school staff, and the principal said that since CCTV did not show him entering, he may have climbed over a wall.",
     "body": []
    },
    "ja": {
-    "title": "世宗市の中学校で教職員が刃物で襲われ3人重傷 警察発表",
-    "summary": "30日午前10時5分ごろ、世宗市小潭洞の中学校で、部外者が教職員に刃物を振るった。警察は、教職員3人が重傷を負い、教師1人が心肺停止の状態だと発表した。",
+    "title": "世宗の中学校で刃物事件、犯行は懲戒免職された30代の教育行政職員",
+    "summary": "毎日経済新聞によると、平日の昼間に世宗市内の中学校で教職員2人が重傷を負い、犯人は懲戒免職となった30代の行政職の男です。男には教職員へのストーカー犯罪の前歴があり、校長はCCTVで確認できなかったため、塀を越えて侵入した可能性に言及しました。",
     "body": []
    },
    "zh": {
-    "title": "世宗市所谈洞一所中学教职员遭持刀袭击，警方称3人重伤",
-    "summary": "30日上午10点5分左右，世宗市所谈洞一所中学内，外部人员对教职员挥刀行凶。警方称3名教职员重伤，1名教师心脏骤停。",
+    "title": "世宗市一所初中持刀伤人 凶手为被开除的30多岁教育行政人员",
+    "summary": "据《每日经济》报道,工作日白天,世宗市一所初中有2名教职员工身受重伤,凶手是被开除的30多岁行政职男子。该男子曾有对教职员工跟踪骚扰的犯罪前科,校长表示监控未拍到其入校,可能是翻墙闯入。",
     "body": []
    }
   }
  },
  "country": "korea",
- "last_updated": "2026-11-30T11:18:00+09:00"
+ "last_updated": "2026-12-01T06:53:00+09:00"
 }

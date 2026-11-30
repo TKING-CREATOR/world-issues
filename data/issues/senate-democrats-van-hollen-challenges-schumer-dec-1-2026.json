@@ -1,75 +1,76 @@
 {
  "first_seen": "2026-11-30T11:18:00+09:00",
  "dates": [
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "item": {
   "id": "senate-democrats-van-hollen-challenges-schumer-dec-1-2026",
   "field": "politics",
   "scores": [
-   7,
-   7,
    9,
-   5
+   8,
+   10,
+   6
   ],
   "youth": false,
   "links": [
    {
     "p": "x",
-    "q": "Van Hollen Schumer leader"
+    "q": "Schumer Van Hollen leader vote"
    },
    {
     "p": "rd",
-    "q": "Van Hollen Schumer Senate leadership"
+    "q": "Senate Democrats leadership election Schumer"
    }
   ],
   "source": {
-   "name": "CBS News 11/29",
-   "url": "https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/"
+   "name": "CBS News 11/30",
+   "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/"
   },
   "text": {
    "ko": {
-    "title": "민주당 상원 원내대표 선거 12월 1일…반 홀런, 슈머에 도전",
-    "summary": "크리스 반 홀런 상원의원이 척 슈머 원내대표에게 도전하는 민주당 상원 지도부 선거가 12월 1일 열립니다. 슈머가 표를 확보했다는 보도가 있습니다.",
+    "title": "상원 민주당 원내대표 선거, 슈머 대 반 홀런",
+    "summary": "상원 민주당이 비공개 투표로 새 지도부를 뽑습니다. 척 슈머 현 대표에게 크리스 반 홀런 의원이 도전하는 수십 년 만의 경쟁 구도입니다.",
     "body": [
-     "메릴랜드주 크리스 반 홀런 상원의원이 뉴욕주 척 슈머 현 원내대표에게 도전하는 민주당 상원 지도부 선거가 12월 1일 열립니다. CBS뉴스에 따르면 슈머는 공개 지지 16명을 확보했고, 유지에 필요한 표를 가진 것으로 알려졌습니다. 반 홀런은 공개 지지 6명이며 비공개로 최소 15표를 얻었다고 주장합니다.",
-     "중간선거에서 민주당이 성과를 낸 직후 지도부 교체 요구가 나온 점이 관심을 끕니다. 반 홀런은 의료체계 개편과 필리버스터 개혁 같은 공약을 내세웠습니다.",
-     "반 홀런은 취임 첫 100일에 트럼프 행정부가 끼친 피해를 되돌리겠다고 했고, 장기적으로 전 국민 건강보험(메디케어 포 올)으로 가야 한다고 말했습니다. 필리버스터가 41명의 상원의원이 다수 의사를 막게 한다고 비판했습니다. 슈머와 첫 100일 우선순위에서는 \"큰 이견이 없다\"고 밝혔습니다.",
-     "12월 1일 표결에서 슈머가 유임하는지, 반 홀런이 몇 표를 얻는지가 볼 점입니다. 결과에 따라 민주당의 의료·필리버스터 노선 논쟁이 이어질 수 있습니다."
+     "CBS뉴스에 따르면 민주당 상원 의원들은 화요일 오전 비밀투표로 지도부를 선출합니다. 76세 슈머 의원은 2017년부터 원내대표를 맡아 왔고, 67세 반 홀런 의원이 도전장을 냈습니다. 승리에는 28표가 필요합니다.",
+     "민주당이 중간선거에서 상원 9석을 뒤집어 다수당이 된 직후라는 점, 수십 년 만의 경쟁 선거라는 점이 주목받습니다. 반 홀런 의원은 변화가 필요하다고 주장하며 전 국민 메디케어, 필리버스터 개혁 등을 지지합니다. 버니 샌더스 의원은 변화에 대한 유권자 요구를 이유로 슈머 의원을 지지하지 않겠다고 밝혔습니다.",
+     "공개 지지 표명은 슈머 의원 16명, 반 홀런 의원 6명이며 약 30명은 입장을 밝히지 않았습니다. 슈머 의원은 \"나는 다수당 대표로 선출될 것이며 표가 있다고 확신한다\"고 말했습니다. 반 홀런 의원은 첫 100일 우선순위에서는 큰 이견이 없겠지만 장기 과제에서는 차이가 있을 것이라고 밝혔습니다.",
+     "투표 결과와 낙선 측의 수용 여부가 다음 관전 포인트입니다. 새 의회가 시작되는 1월 이후 민주당의 우선 과제 설정도 지켜볼 대목입니다."
     ]
    },
    "en": {
-    "title": "Senate Democratic Leadership Vote Dec. 1: Van Hollen Challenges Schumer",
-    "summary": "The Senate Democratic leadership election, in which Sen. Chris Van Hollen challenges leader Chuck Schumer, will be held December 1. Reports say Schumer has secured the votes.",
+    "title": "Senate Democratic Leader Race: Schumer vs. Van Hollen",
+    "summary": "Senate Democrats will choose new leadership by secret ballot. Sen. Chris Van Hollen is challenging incumbent leader Chuck Schumer in a contest unlike any in decades.",
     "body": [
-     "The Senate Democratic leadership election, in which Sen. Chris Van Hollen of Maryland challenges current leader Chuck Schumer of New York, will be held December 1. According to CBS News, Schumer has 16 public endorsements and is believed to have the votes needed to stay on. Van Hollen has six public endorsements and claims at least 15 votes privately.",
-     "Calls for new leadership coming right after Democrats' showing in the midterms are drawing attention. Van Hollen has put forward pledges such as overhauling the health care system and reforming the filibuster.",
-     "Van Hollen said he would undo the damage the Trump administration has done in his first 100 days, and that in the long run the country should move to health coverage for all (Medicare for All). He criticized the filibuster for letting 41 senators block the will of the majority. He said there is \"no big disagreement\" with Schumer on first-100-days priorities.",
-     "What to watch is whether Schumer keeps his post in the December 1 vote and how many votes Van Hollen gets. Depending on the result, the Democrats' debate over health care and the filibuster could continue."
+     "According to CBS News, Senate Democrats will elect their leadership by secret ballot on Tuesday morning. Schumer, 76, has led the caucus since 2017, and Van Hollen, 67, has stepped forward to challenge him. Twenty-eight votes are needed to win.",
+     "The race stands out because it comes right after Democrats flipped nine Senate seats in the midterms to win the majority, and because it is the first real contest in decades. Van Hollen argues change is needed and backs Medicare for All and filibuster reform. Sen. Bernie Sanders said he will not support Schumer, citing voters' demand for change.",
+     "Sixteen senators have publicly backed Schumer and six Van Hollen, while about 30 have not said where they stand. Schumer said, “I will be elected majority leader, and I am confident I have the votes.” Van Hollen said there is little disagreement on first-100-days priorities but there will be differences on longer-term challenges.",
+     "The next things to watch are the vote result and whether the losing side accepts it. How Democrats set their priorities after the new Congress begins in January is also worth watching."
     ]
    },
    "ja": {
-    "title": "民主党上院トップ選、12月1日に実施 バンホーレンがシューマーに挑戦",
-    "summary": "クリス・バンホーレン上院議員がチャック・シューマー院内総務に挑む民主党上院指導部選挙が、12月1日に行われる。シューマー氏が票を確保したとの報道がある。",
+    "title": "米上院民主党の院内総務選、シューマー氏対バン・ホーレン氏",
+    "summary": "米上院民主党が非公開の投票で新たな指導部を選びます。チャック・シューマー現院内総務にクリス・バン・ホーレン議員が挑む、数十年ぶりの競争になります。",
     "body": [
-     "メリーランド州のクリス・バンホーレン上院議員が、ニューヨーク州選出のチャック・シューマー現院内総務に挑む民主党上院指導部選挙が、12月1日に行われる。CBSニュースによると、シューマー氏は公開の支持16人を確保し、続投に必要な票を握っているとされる。バンホーレン氏の公開支持は6人で、非公開で最低15票を得たと主張している。",
-     "中間選挙で民主党が成果を上げた直後に指導部交代を求める声が出た点が関心を集めている。バンホーレン氏は、医療制度の改革やフィリバスター改革といった公約を掲げた。",
-     "バンホーレン氏は、就任後最初の100日でトランプ政権がもたらした被害を元に戻すと述べ、長期的には国民皆保険(メディケア・フォー・オール)に進むべきだと語った。フィリバスターは41人の上院議員に多数意思を阻ませるものだと批判した。シューマー氏とは最初の100日の優先課題で「大きな意見の違いはない」と述べた。",
-     "12月1日の投票でシューマー氏が留任するのか、バンホーレン氏が何票を得るのかが注目点だ。結果次第では、民主党の医療・フィリバスター路線をめぐる論争が続く可能性がある。"
+     "CBSニュースによると、民主党の上院議員らは火曜日の朝、無記名投票で指導部を選出します。76歳のシューマー氏は2017年から院内総務を務めており、67歳のバン・ホーレン氏が挑戦を表明しました。勝利には28票が必要です。",
+     "民主党が中間選挙で上院9議席を奪って多数派になった直後であること、数十年ぶりの競争選挙であることが注目されています。バン・ホーレン氏は変化が必要だと訴え、国民皆メディケアやフィリバスター改革を支持しています。バーニー・サンダース議員は、有権者の変化への要求を理由にシューマー氏を支持しないと表明しました。",
+     "公に支持を表明しているのはシューマー氏が16人、バン・ホーレン氏が6人で、約30人は態度を明らかにしていません。シューマー氏は「私は多数党の院内総務に選ばれる。票はあると確信している」と述べました。バン・ホーレン氏は、最初の100日間の優先課題では大きな違いはないが、長期的な課題では差が出るだろうと述べました。",
+     "次の注目点は、投票結果と敗れた側が受け入れるかどうかです。新議会が始まる1月以降、民主党が優先課題をどう設定するかにも注目です。"
     ]
    },
    "zh": {
-    "title": "民主党参议院领袖选举12月1日举行，范霍伦挑战舒默",
-    "summary": "参议员克里斯·范霍伦挑战参议院领袖查克·舒默的民主党参议院领导层选举将于12月1日举行。有报道称舒默已确保票数。",
+    "title": "参议院民主党领袖选举:舒默对阵范霍伦",
+    "summary": "参议院民主党将以无记名投票选出新一届领导层。现任领袖查克·舒默(Chuck Schumer)遭到参议员克里斯·范霍伦(Chris Van Hollen)挑战,这是数十年来罕见的竞争格局。",
     "body": [
-     "马里兰州参议员克里斯·范霍伦挑战纽约州现任领袖查克·舒默的民主党参议院领导层选举，将于12月1日举行。据CBS新闻报道，舒默已获得16人公开支持，据称握有留任所需的票数。范霍伦有6人公开支持，并称私下至少拿到15票。",
-     "民主党在中期选举中取得成绩后随即出现更换领导层的呼声，这一点引人关注。范霍伦提出了医疗体系改革和终结阻挠议事（filibuster）改革等承诺。",
-     "范霍伦表示，要在上任头100天内扭转特朗普政府造成的损害，长期则应走向全民医保（Medicare for All）。他批评阻挠议事规则让41名参议员就能阻挡多数意见。他称，在头100天的优先事项上与舒默“没有大的分歧”。",
-     "要看12月1日投票中舒默能否留任，以及范霍伦拿到多少票。结果可能使民主党在医疗和阻挠议事路线上的争论持续下去。"
+     "据CBS新闻报道,民主党参议员周二上午将以无记名投票选出领导层。76岁的舒默自2017年起担任党团领袖,67岁的范霍伦宣布挑战。获胜需要28票。",
+     "此次选举受到关注,一是因为民主党刚在中期选举中从共和党手中夺回9个参议院席位成为多数党,二是这是数十年来首次出现竞争性选举。范霍伦主张需要变革,支持全民医保和改革阻挠议事制度(filibuster)。参议员伯尼·桑德斯以选民要求变革为由表示不支持舒默。",
+     "公开表态支持舒默的有16人,支持范霍伦的有6人,约30人尚未表态。舒默说:“我将当选多数党领袖,我确信我有票数。”范霍伦表示,在上任头100天的优先事项上分歧不大,但在长期议题上会有差异。",
+     "接下来的看点是投票结果以及落选一方是否接受。1月新一届国会开始后民主党如何确定优先议程也值得关注。"
     ]
    }
   }
  },
  "country": "usa",
- "last_updated": "2026-11-30T11:18:00+09:00"
+ "last_updated": "2026-12-01T06:53:00+09:00"
 }

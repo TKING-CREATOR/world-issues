@@ -3,13 +3,14 @@
  "dates": [
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "item": {
   "id": "spain-general-election-nov-29-2026-vox-kingmaker",
   "field": "politics",
   "scores": [
-   10,
+   9,
    9,
    10,
    8
@@ -18,60 +19,56 @@
   "links": [
    {
     "p": "x",
-    "q": "elecciones generales 29N"
-   },
-   {
-    "p": "rd",
-    "q": "Spain election Feijóo Vox majority"
+    "q": "Spain election Vox Feijoo"
    }
   ],
   "source": {
-   "name": "Euronews 11/29",
-   "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+   "name": "Euronews 11/30",
+   "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says"
   },
   "text": {
    "ko": {
-    "title": "스페인 총선, PP·Vox 합산 186석 과반…산체스 패배 인정, 8년 사회당 집권 끝",
-    "summary": "스페인 29일 조기 총선에서 국민당(PP)과 극우 Vox가 합산 약 186석으로 과반(176석)을 넘겼다. 산체스 총리는 패배를 인정했고 페이호 PP 대표가 집권하게 됐다.",
+    "title": "산체스, 총선 패배 뒤 사회노동당 대표직 사임…Vox 정부 참여 주목",
+    "summary": "페드로 산체스 총리가 총선 패배 이후 사회노동당(PSOE) 대표직에서 물러났습니다. 국민당(PP) 132석과 극우 Vox 52석을 합치면 하원 350석 중 과반입니다.",
     "body": [
-     "스페인에서 11월 29일 조기 총선이 치러졌고, 유로뉴스와 알자지라에 따르면 PP와 Vox가 합산 186석으로 과반 기준 176석을 넘겼습니다. 의석은 PP 133~134석, 사회노동당(PSOE) 116~117석, Vox 51~52석으로 매체마다 1석 안팎 차이가 있습니다. 산체스 총리는 페이호 대표에게 전화해 축하했고 8년간의 사회당 집권이 끝나게 됐습니다.",
-     "투표율은 오후 6시 기준 68%로 2023년 최종 53%보다 15%포인트 높았고, 최종 투표율은 매체에 따라 78.76%, 79.1%로 보도됐습니다. 가디언은 극우 Vox가 정부에 참여하면 1975년 민주화 이후 처음이 될 수 있다고 전했습니다. 주거비와 이민 문제가 핵심 쟁점이었습니다.",
-     "페이호 대표는 지지자들에게 '기적을 약속하지 않고 노동과 진중함, 좋은 관리를 약속한다'고 말했습니다. 알자지라는 Vox의 아바스칼 대표가 산체스 총리의 패배를 반겼고, 트럼프 미국 대통령이 이를 '좋은 소식'이라고 환영했다고 전했습니다. 유로뉴스는 급진좌파 Podemos가 의회에서 사라졌다고 전했습니다.",
-     "총리 지명과 Vox의 정부 참여 여부는 앞으로의 연립 협상에서 정해집니다. 가디언은 이번 결과가 다른 EU 회원국 선거의 보수 진영에도 영향을 줄 수 있다고 전했습니다."
+     "유로뉴스에 따르면 산체스 총리는 11월 30일 사회노동당 대표직 사임을 발표했습니다. 총선에서 국민당은 132석, Vox는 52석을 얻어 두 당의 합계가 350석 하원의 과반을 넘었습니다. 산체스 총리는 2018년부터 집권해 왔습니다.",
+     "산체스 총리는 유럽에서 몇 안 되는 좌파 지도자로 국제 진보 진영의 주목을 받아 왔습니다. 유로뉴스는 생활비 부담에 대한 불만과 그를 둘러싼 극심한 양극화가 패배의 배경이라고 전했습니다. 중도좌파가 EU 곳곳에서 약화되는 흐름의 일부로 해석되고 있습니다.",
+     "산체스 총리는 사임 이유를 \"일관성과 국가, 그리고 당에 대한 책임\"이라고 밝혔습니다. 국민당의 알베르토 누녜스 페이호 대표는 \"스페인이 변화를, 그것도 대대적인 변화를 요구했다\"고 말했습니다. 가디언은 Vox가 국가 우선과 '재이주(remigration)' 정책을 내세우며 \"결정적 세력\"이 되겠다고 밝혔다고 전했습니다.",
+     "관전 포인트는 페이호 대표의 총리 지명 절차와 Vox의 정부 참여 방식입니다. 구체적인 일정은 이번 기사들에서 확인되지 않았습니다. 프랑스와 이탈리아도 내년 주요 선거를 앞두고 있어 유럽 정치 지형 변화도 이어서 볼 사안입니다."
     ]
    },
    "en": {
-    "title": "Spain Election: PP and Vox Win 186-Seat Majority, Sanchez Concedes, Ending 8 Years of Socialist Rule",
-    "summary": "In Spain's snap general election on the 29th, the People's Party (PP) and far-right Vox together won about 186 seats, exceeding the 176-seat majority. Prime Minister Sanchez conceded defeat and PP leader Feijoo is set to take power.",
+    "title": "Sánchez Resigns as Socialist Leader After Election Defeat; Vox's Role in Government in Focus",
+    "summary": "Prime Minister Pedro Sánchez has stepped down as leader of the Spanish Socialist Workers' Party (PSOE) after the election defeat. The People's Party (PP) with 132 seats and the far-right Vox with 52 together hold a majority of the 350-seat lower house.",
     "body": [
-     "Spain held a snap general election on November 29, and according to Euronews and Al Jazeera, the PP and Vox together won 186 seats, above the 176 needed for a majority. Seat counts were 133-134 for the PP, 116-117 for the Socialist Workers' Party (PSOE) and 51-52 for Vox, differing by about one seat between outlets. Prime Minister Sanchez phoned Feijoo to congratulate him, ending eight years of Socialist rule.",
-     "Turnout stood at 68% as of 6 p.m., 15 percentage points above the final 53% in 2023, and final turnout was reported as 78.76% or 79.1% depending on the outlet. The Guardian reported that if far-right Vox joins the government, it would be the first time since the return to democracy in 1975. Housing costs and immigration were the central issues.",
-     "Feijoo told supporters, \"I do not promise miracles; I promise work, prudence and good management.\" Al Jazeera reported that Vox leader Abascal welcomed Sanchez's defeat and that U.S. President Trump welcomed it as \"good news.\" Euronews reported that the radical-left Podemos has disappeared from parliament.",
-     "The prime ministerial nomination and whether Vox joins the government will be decided in coalition talks ahead. The Guardian reported that the result could affect conservatives in elections in other EU member states."
+     "According to Euronews, Prime Minister Sánchez announced on November 30 that he is resigning as PSOE leader. In the election the PP won 132 seats and Vox 52, and together the two parties exceed a majority in the 350-seat lower house. Sánchez has been in power since 2018.",
+     "Sánchez had drawn international attention from the progressive camp as one of the few left-wing leaders in Europe. Euronews said discontent over the cost of living and the intense polarization surrounding him lay behind the defeat. It is being read as part of a trend of the center-left weakening across the EU.",
+     "Sánchez gave “consistency and responsibility to the country and to the party” as his reason for resigning. PP leader Alberto Núñez Feijóo said, “Spain asked for change, and for sweeping change.” The Guardian reported that Vox, campaigning on putting the nation first and a “remigration” policy, said it would be a “decisive force.”",
+     "Things to watch are the process of nominating Feijóo as prime minister and how Vox takes part in government. A specific timetable was not confirmed in these articles. With France and Italy also facing major elections next year, further shifts in Europe's political landscape are worth following."
     ]
    },
    "ja": {
-    "title": "スペイン総選挙、PPとVoxで計186議席の過半数 サンチェス氏が敗北認め、8年の社会労働党政権に幕",
-    "summary": "スペインの29日の前倒し総選挙で、国民党(PP)と極右Voxが合わせて約186議席となり、過半数(176議席)を超えた。サンチェス首相は敗北を認め、フェイホーPP党首が政権を担うことになった。",
+    "title": "サンチェス氏、総選挙敗北で社会労働党党首を辞任 Voxの政権参加に注目",
+    "summary": "ペドロ・サンチェス首相が総選挙での敗北を受け、スペイン社会労働党(PSOE)の党首を辞任しました。国民党(PP)の132議席と極右Voxの52議席を合わせると、下院350議席の過半数になります。",
     "body": [
-     "スペインでは11月29日に前倒しの総選挙が行われ、ユーロニュースとアルジャジーラによると、PPとVoxが合わせて186議席となり、過半数の基準である176議席を超えた。議席はPPが133~134、社会労働党(PSOE)が116~117、Voxが51~52で、メディアごとに1議席前後の差がある。サンチェス首相はフェイホー党首に電話をかけて祝意を伝え、8年間続いた社会労働党政権が終わることになった。",
-     "投票率は午後6時時点で68%と、2023年の最終53%より15ポイント高かった。最終投票率は、メディアによって78.76%、79.1%と報じられた。ガーディアン紙は、極右Voxが政権に参加すれば、1975年の民主化以降初めてになりうると伝えた。住居費と移民問題が主な争点だった。",
-     "フェイホー党首は支持者に、「奇跡を約束するのではなく、労働と堅実さ、良い管理を約束する」と述べた。アルジャジーラは、Voxのアバスカル党首がサンチェス首相の敗北を歓迎し、トランプ米大統領がこれを「良いニュース」と歓迎したと伝えた。ユーロニュースは、急進左派のポデモスが議会から姿を消したと伝えた。",
-     "首相の指名とVoxの政権参加の有無は、今後の連立交渉で決まる。ガーディアン紙は、今回の結果が他のEU加盟国の選挙における保守陣営にも影響しうると伝えた。"
+     "ユーロニュースによると、サンチェス首相は11月30日、社会労働党の党首辞任を発表しました。総選挙で国民党は132議席、Voxは52議席を獲得し、2党の合計は下院350議席の過半数を超えました。サンチェス首相は2018年から政権を担ってきました。",
+     "サンチェス首相は欧州では数少ない左派の指導者として、国際的な進歩派から注目されてきました。ユーロニュースは、生活費負担への不満と、彼をめぐる激しい分極化が敗北の背景にあると伝えました。EU各地で中道左派が弱体化する流れの一環と解釈されています。",
+     "サンチェス首相は辞任の理由を「一貫性と、国と党に対する責任」と述べました。国民党のアルベルト・ヌニェス・フェイホー党首は「スペインは変化を、それも大規模な変化を求めた」と述べました。ガーディアンは、Voxが自国第一と「再移住(remigration)」政策を掲げ、「決定的な勢力」になると述べたと伝えました。",
+     "注目点は、フェイホー党首の首相指名手続きと、Voxの政権参加の形です。具体的な日程は、今回の記事では確認されていません。フランスとイタリアも来年に主要選挙を控えており、欧州の政治地図の変化も引き続き注目されます。"
     ]
    },
    "zh": {
-    "title": "西班牙大选：人民党与呼声党合计186席过半，桑切斯认输，社工党8年执政结束",
-    "summary": "西班牙29日提前大选中，人民党（PP）与极右翼呼声党（Vox）合计约186席，超过半数（176席）。桑切斯首相承认败选，人民党领袖费霍将执政。",
+    "title": "桑切斯大选失利后辞去社会工人党党首 极右翼Vox参政受关注",
+    "summary": "首相佩德罗·桑切斯在大选失利后辞去西班牙社会工人党(PSOE)党首一职。人民党(PP)132席与极右翼Vox的52席相加,超过众议院350席的半数。",
     "body": [
-     "西班牙11月29日举行提前大选，据欧洲新闻台和半岛电视台报道，人民党与呼声党合计186席，超过过半门槛176席。席位方面，人民党133至134席、社会工人党（PSOE）116至117席、呼声党51至52席，各媒体有1席上下的差异。桑切斯首相致电费霍表示祝贺，社会党8年的执政就此结束。",
-     "投票率截至下午6点为68%，比2023年最终的53%高出15个百分点，最终投票率各媒体报道为78.76%和79.1%。《卫报》称，若极右翼呼声党参与政府，将是1975年民主化以来的首次。住房成本和移民问题是核心议题。",
-     "费霍对支持者说，“不承诺奇迹，承诺的是勤勉、稳重和良好的管理”。半岛电视台称，呼声党领袖阿巴斯卡尔对桑切斯落败表示欢迎，美国总统特朗普称其为“好消息”。欧洲新闻台称，激进左翼的“我们能”党在议会中消失了。",
-     "总理提名及呼声党是否参与政府，将在接下来的联合执政谈判中决定。《卫报》称，这一结果可能影响其他欧盟成员国选举中的保守阵营。"
+     "据欧洲新闻网(Euronews)报道,桑切斯首相11月30日宣布辞去社会工人党党首一职。大选中人民党获132席,Vox获52席,两党合计超过350席众议院的半数。桑切斯自2018年起执政。",
+     "桑切斯作为欧洲为数不多的左翼领导人,一直受到国际进步阵营关注。欧洲新闻网称,对生活成本压力的不满以及围绕他的严重对立,是败选的背景。这被解读为欧盟各地中左翼走弱趋势的一部分。",
+     "桑切斯称辞职原因是“出于一贯性以及对国家和党的责任”。人民党党首阿尔韦托·努涅斯·费霍(Alberto Núñez Feijóo)说:“西班牙要求变革,而且是大规模的变革。”《卫报》报道称,Vox打出国家优先和“再移民(remigration)”政策,表示将成为“决定性力量”。",
+     "看点是费霍的首相提名程序以及Vox以何种方式参与政府。具体日程在这些报道中未得到确认。法国和意大利明年也面临重大选举,欧洲政治版图的变化值得持续关注。"
     ]
    }
   }
  },
  "country": "world",
- "last_updated": "2026-11-30T11:18:00+09:00"
+ "last_updated": "2026-12-01T06:53:00+09:00"
 }

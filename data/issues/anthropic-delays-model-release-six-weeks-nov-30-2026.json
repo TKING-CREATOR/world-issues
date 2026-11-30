@@ -1,0 +1,71 @@
+{
+ "first_seen": "2026-12-01T06:53:00+09:00",
+ "dates": [
+  "2026-12-01"
+ ],
+ "item": {
+  "id": "anthropic-delays-model-release-six-weeks-nov-30-2026",
+  "field": "tech",
+  "scores": [
+   8,
+   8,
+   9,
+   6
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "Anthropic delays model release"
+   }
+  ],
+  "source": {
+   "name": "Al Jazeera 11/30",
+   "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology"
+  },
+  "text": {
+   "ko": {
+    "title": "앤트로픽, 차기 AI 모델 출시 최소 6주 연기",
+    "summary": "앤트로픽이 보안 강화를 이유로 차기 AI 모델 출시를 최소 6주 미뤘습니다. 다리오 아모데이 CEO는 위험한 모델의 개발을 정부가 중단시킬 권한을 의회에 요청했습니다.",
+    "body": [
+     "알자지라에 따르면 앤트로픽은 차기 AI 모델 출시를 최소 6주 연기했습니다. 다리오 아모데이 CEO는 모델 보안을 개선할 시간이 필요하다고 설명했습니다. 회사는 AI 기반 취약점 탐색으로 내부 시스템의 보안 문제 1만 8천 건 이상을 찾아 고쳤다고 밝혔습니다.",
+     "AI 개발 경쟁 속에서 선두 기업이 출시를 스스로 늦췄다는 점이 화제입니다. 아모데이 CEO는 미국 의원들에게 지나치게 강력해 통제가 어려운 AI 모델의 개발을 연방정부가 중단시킬 수 있는 권한을 부여하라고 촉구했습니다.",
+     "아모데이 CEO는 \"'정상을 향한 경쟁'은 다른 곳이 위험한 AI를 만드는 것보다 안전한 AI를 더 빨리 만들려고 서두르는 것이 아니다\"라고 말했습니다. 전 구글 딥마인드 연구원 알렉스 터너는 \"훌륭한 조치다. 그들의 속도를 우려해 왔다\"고 평가했습니다. 다른 시장 관계자는 앤트로픽의 기존 규제 지지 입장과 일치한다고 짚었습니다.",
+     "출시는 최소 6주 뒤로 미뤄졌고, 각 모델은 훈련 후 2주 대기 기간을 거친 뒤에야 후속 AI 훈련에 쓰입니다. 미 의회가 정부의 개발 중단 권한 요청에 어떻게 반응할지가 관전 포인트입니다."
+    ]
+   },
+   "en": {
+    "title": "Anthropic Delays Next AI Model Release by at Least Six Weeks",
+    "summary": "Anthropic has pushed back the release of its next AI model by at least six weeks, citing stronger security. CEO Dario Amodei asked Congress to give the government the power to halt development of dangerous models.",
+    "body": [
+     "According to Al Jazeera, Anthropic has delayed the release of its next AI model by at least six weeks. CEO Dario Amodei explained that the company needs time to improve model security. The company said it found and fixed more than 18,000 security issues in its internal systems through AI-driven vulnerability discovery.",
+     "What is drawing attention is that a leading company slowed its own release amid the AI development race. Amodei urged U.S. lawmakers to give the federal government authority to halt the development of AI models that are too powerful to control.",
+     "Amodei said, “The ‘race to the top’ is not about rushing to build safe AI faster than others elsewhere build dangerous AI.” Alex Turner, a former Google DeepMind researcher, called it “a great move. I've been worried about their pace.” Another market observer noted it is consistent with Anthropic's existing support for regulation.",
+     "The release has been pushed back at least six weeks, and each model will go through a two-week waiting period after training before being used to train follow-on AI. How Congress responds to the request for government authority to halt development is the thing to watch."
+    ]
+   },
+   "ja": {
+    "title": "アンソロピック、次期AIモデルの公開を少なくとも6週間延期",
+    "summary": "アンソロピックは、セキュリティー強化を理由に、次期AIモデルの公開を少なくとも6週間延ばしました。ダリオ・アモデイCEOは、危険なモデルの開発を政府が止められる権限を議会に求めました。",
+    "body": [
+     "アルジャジーラによると、アンソロピックは次期AIモデルの公開を少なくとも6週間延期しました。ダリオ・アモデイCEOは、モデルのセキュリティーを改善する時間が必要だと説明しました。同社は、AIによる脆弱性探索で、社内システムのセキュリティー上の問題を1万8000件以上見つけて修正したとしています。",
+     "AI開発競争のなかで、先頭を走る企業が自ら公開を遅らせた点が話題です。アモデイCEOは米議員らに、強力すぎて制御が難しいAIモデルの開発を連邦政府が止められる権限を与えるよう促しました。",
+     "アモデイCEOは「『頂点への競争』とは、他の場所で誰かが危険なAIを作るよりも速く、安全なAIを作ろうと急ぐことではない」と述べました。元グーグル・ディープマインド研究員のアレックス・ターナー氏は「素晴らしい措置だ。彼らのスピードを懸念してきた」と評価しました。別の市場関係者は、アンソロピックのこれまでの規制支持の立場と一致していると指摘しました。",
+     "公開は少なくとも6週間後に延期され、各モデルは訓練後に2週間の待機期間を経てから、後続のAIの訓練に使われます。米議会が政府による開発停止権限の要請にどう反応するかが注目点です。"
+    ]
+   },
+   "zh": {
+    "title": "Anthropic将下一代AI模型发布推迟至少六周",
+    "summary": "Anthropic以加强安全为由,将下一代AI模型的发布推迟至少六周。CEO达里奥·阿莫迪(Dario Amodei)请求国会授予政府叫停危险模型开发的权力。",
+    "body": [
+     "据半岛电视台报道,Anthropic已将下一代AI模型的发布推迟至少六周。CEO达里奥·阿莫迪解释说,需要时间来改进模型安全。公司称,通过AI驱动的漏洞发现,已找出并修复内部系统中1.8万多个安全问题。",
+     "在AI开发竞赛中,领先企业主动放慢发布节奏,成为话题。阿莫迪敦促美国议员授权联邦政府,叫停那些过于强大、难以控制的AI模型的开发。",
+     "阿莫迪说:“‘向顶峰的竞赛’不是争分夺秒地比别处开发危险AI更快地做出安全AI。”前谷歌DeepMind研究员亚历克斯·特纳(Alex Turner)评价说:“这是了不起的举措,我一直担心他们的速度。”另一位市场人士指出,这与Anthropic此前支持监管的立场一致。",
+     "发布已推迟至少六周,每个模型在训练后需经过两周等待期,才会用于训练后续AI。美国国会将如何回应政府叫停开发权力的请求,是看点。"
+    ]
+   }
+  }
+ },
+ "country": "world",
+ "last_updated": "2026-12-01T06:53:00+09:00"
+}

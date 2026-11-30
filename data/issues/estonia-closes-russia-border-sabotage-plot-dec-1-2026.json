@@ -1,0 +1,71 @@
+{
+ "first_seen": "2026-12-01T06:53:00+09:00",
+ "dates": [
+  "2026-12-01"
+ ],
+ "item": {
+  "id": "estonia-closes-russia-border-sabotage-plot-dec-1-2026",
+  "field": "politics",
+  "scores": [
+   8,
+   8,
+   10,
+   7
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "Estonia Russia border closure"
+   }
+  ],
+  "source": {
+   "name": "Al Jazeera 11/30",
+   "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
+  },
+  "text": {
+   "ko": {
+    "title": "에스토니아, 러시아 국경 검문소 폐쇄…드론 공장 방화 시도 배후 지목",
+    "summary": "에스토니아가 12월 1일부터 러시아와의 육로·도보 국경 검문소를 최소 6개월간 닫습니다. 11월 탈린 인근 드론 공장 방화 시도를 모스크바 소행으로 보고 있으나 러시아는 부인합니다.",
+    "body": [
+     "알자지라에 따르면 에스토니아는 12월 1일 오후 7시(GMT) 나르바를 포함한 모든 육로·도보 국경 검문소를 최소 6개월 폐쇄합니다. 계기는 11월 탈린 인근 드론 공장에서 있었던 방화 시도입니다. 에스토니아는 이를 러시아가 배후에 있는 사보타주로 보고 있습니다.",
+     "올해 에스토니아-러시아 국경 통과는 약 76만 건이었고 러시아 국적자가 약 30만 7천 명, 에스토니아 국민이 약 17만 5천 명이었습니다. 핀란드가 2023년 12월 국경을 닫은 뒤 EU-러시아 간 마지막 육로 통로 중 하나였다는 점에서 의미가 큽니다. 러시아계 주민이 많은 나르바(주민 약 5만 명)의 생활에도 영향이 예상됩니다.",
+     "크리스텐 미할 총리는 \"러시아가 에스토니아와 유럽 전역에서 공격 수위를 높이고 있다\"고 말했습니다. 이고르 타로 내무장관은 러시아가 우크라이나 침공과 유럽에 대한 \"공격적 행위\"를 멈출 때만 재개방하겠다고 밝혔습니다. 러시아는 사보타주 의혹을 부인하며 에스토니아가 \"새로운 철의 장막\"을 세운다고 비판했습니다.",
+     "미할 총리는 러시아발 철도 운행 중단도 거론했고, 다른 EU 국가가 뒤따를 수 있다는 뜻도 내비쳤습니다. 12월 1일 폐쇄 시행과 러시아의 후속 대응이 우선 확인할 대목입니다."
+    ]
+   },
+   "en": {
+    "title": "Estonia Closes Russian Border Crossings, Blames Moscow for Attempted Arson at Drone Factory",
+    "summary": "From December 1, Estonia will close its land and pedestrian border crossings with Russia for at least six months. It believes Moscow was behind an attempted arson at a drone factory near Tallinn in November, which Russia denies.",
+    "body": [
+     "According to Al Jazeera, Estonia will close all land and pedestrian border crossings, including Narva, at 7 p.m. GMT on December 1 for at least six months. The trigger was an attempted arson at a drone factory near Tallinn in November. Estonia sees it as sabotage with Russia behind it.",
+     "This year there were about 760,000 crossings of the Estonia-Russia border, including about 307,000 Russian nationals and about 175,000 Estonians. The closure is significant because the crossings were among the last land routes between the EU and Russia after Finland closed its border in December 2023. Life in Narva, home to many ethnic Russians (about 50,000 residents), is also expected to be affected.",
+     "Prime Minister Kristen Michal said, “Russia is stepping up its attacks on Estonia and across Europe.” Interior Minister Igor Taro said the border will reopen only if Russia stops its invasion of Ukraine and its “aggressive acts” against Europe. Russia denied the sabotage allegations and criticized Estonia for building a “new Iron Curtain.”",
+     "Michal also raised the idea of halting rail service from Russia and hinted that other EU countries could follow. The closure taking effect on December 1 and Russia's follow-up response are the first things to check."
+    ]
+   },
+   "ja": {
+    "title": "エストニア、ロシア国境の検問所を閉鎖 ドローン工場放火未遂の背後と指摘",
+    "summary": "エストニアは12月1日から、ロシアとの陸路・徒歩の国境検問所を少なくとも6カ月間閉鎖します。11月のタリン近郊のドローン工場放火未遂をモスクワの仕業と見ていますが、ロシアは否定しています。",
+    "body": [
+     "アルジャジーラによると、エストニアは12月1日午後7時(GMT)、ナルバを含むすべての陸路・徒歩の国境検問所を少なくとも6カ月間閉鎖します。きっかけは、11月にタリン近郊のドローン工場で起きた放火未遂です。エストニアは、これをロシアが背後にいる破壊工作とみています。",
+     "今年のエストニア・ロシア間の国境通過は約76万件で、ロシア国籍者が約30万7000人、エストニア国民が約17万5000人でした。フィンランドが2023年12月に国境を閉鎖した後、EUとロシアを結ぶ最後の陸路の一つだったことから、意味は大きいです。ロシア系住民が多いナルバ(住民約5万人)の生活にも影響が予想されます。",
+     "クリステン・ミハル首相は「ロシアはエストニアと欧州全域で攻撃の水準を引き上げている」と述べました。イゴール・タロ内相は、ロシアがウクライナ侵攻と欧州に対する「攻撃的行為」をやめた場合に限り再開すると述べました。ロシアは破壊工作の疑惑を否定し、エストニアが「新たな鉄のカーテン」を築いていると批判しました。",
+     "ミハル首相はロシア発の鉄道運行の停止にも言及し、他のEU加盟国が追随する可能性もほのめかしました。12月1日の閉鎖の実施と、ロシアの対抗措置がまず確認すべき点です。"
+    ]
+   },
+   "zh": {
+    "title": "爱沙尼亚关闭俄罗斯边境口岸 指纵火无人机工厂未遂事件系俄方所为",
+    "summary": "爱沙尼亚自12月1日起关闭与俄罗斯的陆路及步行边境口岸,期限至少六个月。爱方认为11月塔林附近无人机工厂纵火未遂事件系莫斯科所为,俄方予以否认。",
+    "body": [
+     "据半岛电视台报道,爱沙尼亚将于12月1日格林尼治时间19时关闭包括纳尔瓦在内的所有陆路和步行边境口岸,期限至少六个月。导火索是11月塔林附近一家无人机工厂发生的纵火未遂事件。爱沙尼亚认为这是俄罗斯幕后操纵的破坏活动。",
+     "今年爱沙尼亚—俄罗斯边境通行约76万人次,其中俄罗斯国籍约30.7万人,爱沙尼亚国民约17.5万人。芬兰2023年12月关闭边境后,这里是欧盟与俄罗斯之间最后的陆路通道之一,因此意义重大。俄裔居民众多的纳尔瓦(居民约5万人)的生活预计也将受到影响。",
+     "总理克里斯滕·米哈尔(Kristen Michal)说:“俄罗斯正在对爱沙尼亚乃至整个欧洲升级攻击。”内政部长伊戈尔·塔罗(Igor Taro)表示,只有在俄罗斯停止入侵乌克兰以及对欧洲的“侵略性行为”后才会重新开放。俄方否认破坏指控,并批评爱沙尼亚在筑起“新的铁幕”。",
+     "米哈尔还提到了停运来自俄罗斯的铁路,并暗示其他欧盟国家可能跟进。12月1日关闭措施的实施以及俄罗斯的后续反应,是首先要确认的看点。"
+    ]
+   }
+  }
+ },
+ "country": "world",
+ "last_updated": "2026-12-01T06:53:00+09:00"
+}

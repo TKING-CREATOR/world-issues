@@ -1,75 +1,72 @@
 {
  "first_seen": "2026-11-30T11:18:00+09:00",
  "dates": [
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "item": {
   "id": "israel-gaza-isf-pilot-entry-approved-nov-29-2026",
   "field": "politics",
   "scores": [
+   7,
    8,
    9,
-   9,
-   8
+   7
   ],
   "youth": false,
   "links": [
    {
     "p": "x",
-    "q": "International Stabilization Force Gaza"
-   },
-   {
-    "p": "rd",
-    "q": "Israel approves stabilization force Gaza"
+    "q": "Gaza International Stabilization Force"
    }
   ],
   "source": {
    "name": "Al Jazeera 11/30",
-   "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+   "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force"
   },
   "text": {
    "ko": {
-    "title": "이스라엘 내각, 가자 국제안정화군 시범 진입 승인…하마스 무장해제 목적",
-    "summary": "이스라엘 내각이 미국이 지원하는 국제안정화군(ISF)의 첫 병력이 가자지구에 들어가는 것을 승인했다. 벤그비르 장관만 반대했다.",
+    "title": "평화위원회, 트럼프에 가자 국제안정화군 보고…모로코·코소보·알바니아 참여",
+    "summary": "평화위원회 관계자들이 11월 30일 워싱턴에서 트럼프 대통령에게 가자 국제안정화군(ISF)을 보고할 예정입니다. 모로코, 코소보, 알바니아가 참여하기로 했습니다.",
     "body": [
-     "이스라엘 내각이 11월 29일 일요일 국제안정화군(ISF) 시범 병력의 가자지구 진입을 승인했다고 알자지라가 전했습니다. 표결에서 반대한 사람은 이타마르 벤그비르 국가안보장관뿐이었습니다. 첫 병력은 우간다와 모로코 등에서 온 약 200명입니다.",
-     "ISF는 외국군 2만 명과 팔레스타인 경찰 1만2천 명으로 구성될 계획이며 미군 소장 재스퍼 제프리스가 지휘합니다. 임무는 하마스 무장해제와 가자 비무장화, 구호 지원, 팔레스타인 경찰 훈련과 재건 지원입니다. 내각은 7월에도 배치를 승인했으나 네타냐후 총리가 극우 연정 파트너들의 압박으로 철회한 바 있습니다.",
-     "평화위원회 대표 니콜라이 믈라데노프는 '중요하고 의미 있는 조치'로 초기 배치의 길을 연다고 말했습니다. 알자지라 기사에는 하마스나 팔레스타인 당국의 입장이 담기지 않았습니다. 인도네시아, 모로코, 카자흐스탄, 코소보, 알바니아, 우간다가 병력을 약속했으나 인도네시아는 3월에 파병을 중단했습니다.",
-     "휴전 이후에도 이스라엘의 작전이 이어져 가자 보건부는 휴전 이후 팔레스타인인 1720명이 숨졌다고 집계했습니다. 시범 병력이 실제로 언제 들어가는지, 하마스가 무장해제에 응하는지가 앞으로 볼 점입니다."
+     "알자지라에 따르면 평화위원회의 니콜라이 믈라데노프 특사, 토니 블레어, 재러드 쿠슈너는 11월 30일 워싱턴에서 트럼프 대통령에게 가자 안정화군을 브리핑할 예정이었습니다. 모로코, 코소보, 알바니아가 ISF 참여에 합의했습니다. 믈라데노프는 이스라엘이 평화위원회와 ISF 주둔군지위협정에 서명했다고 밝혔습니다.",
+     "트럼프 구상은 하마스가 무장을 해제하고 이스라엘군이 철수하며 새 팔레스타인 지도부 아래 재건하는 틀입니다. 믈라데노프는 하마스의 영구적 무기 해체 의지가 성패를 가른다고 강조했습니다.",
+     "하마스는 완전 무장해제에 저항하며 이스라엘이 먼저 휴전 조건을 이행해야 한다고 요구하고 있습니다. 알자지라는 이스라엘이 가자 지역의 약 60%를 점령해 트럼프 구상의 50%를 넘으며, 2025년 10월 휴전 이후 1700명 넘는 팔레스타인인이 사망했다고 전했습니다.",
+     "이번 브리핑 결과와 ISF의 실제 투입 시점이 다음 확인 사항입니다. 하마스의 무장해제 수용 여부도 변수입니다."
     ]
    },
    "en": {
-    "title": "Israeli Cabinet Approves Pilot Entry of International Stabilization Force Into Gaza to Disarm Hamas",
-    "summary": "Israel's cabinet approved the entry into the Gaza Strip of the first troops of the U.S.-backed International Stabilization Force (ISF). Only Minister Ben-Gvir voted against.",
+    "title": "Board of Peace to Brief Trump on Gaza International Stabilization Force; Morocco, Kosovo and Albania Join",
+    "summary": "Board of Peace officials were due to brief President Trump in Washington on November 30 about the International Stabilization Force (ISF) for Gaza. Morocco, Kosovo and Albania have agreed to take part.",
     "body": [
-     "Al Jazeera reported that Israel's cabinet on Sunday, November 29, approved the entry of a pilot contingent of the International Stabilization Force (ISF) into the Gaza Strip. National Security Minister Itamar Ben-Gvir was the only one to vote against. The first troops number about 200 from countries including Uganda and Morocco.",
-     "The ISF is planned to consist of 20,000 foreign troops and 12,000 Palestinian police and will be commanded by U.S. Maj. Gen. Jasper Jeffers. Its mission is to disarm Hamas and demilitarize Gaza, provide relief aid, and train Palestinian police and support reconstruction. The cabinet also approved deployment in July, but Prime Minister Netanyahu withdrew it under pressure from far-right coalition partners.",
-     "Board of Peace representative Nickolay Mladenov said it is an \"important and meaningful step\" that paves the way for initial deployment. The Al Jazeera article did not include the position of Hamas or Palestinian authorities. Indonesia, Morocco, Kazakhstan, Kosovo, Albania and Uganda pledged troops, but Indonesia halted its deployment in March.",
-     "Israeli operations have continued since the ceasefire, and Gaza's health ministry counts 1,720 Palestinians killed since the truce. What to watch is when the pilot force actually enters and whether Hamas agrees to disarm."
+     "According to Al Jazeera, the Board of Peace's special envoy Nickolay Mladenov, Tony Blair and Jared Kushner were due to brief President Trump on the Gaza stabilization force in Washington on November 30. Morocco, Kosovo and Albania have agreed to take part in the ISF. Mladenov said Israel has signed a status-of-forces agreement for the ISF with the Board of Peace.",
+     "Trump's plan is a framework in which Hamas disarms, Israeli forces withdraw, and reconstruction proceeds under new Palestinian leadership. Mladenov stressed that Hamas's willingness to permanently give up its weapons will decide whether it succeeds.",
+     "Hamas is resisting full disarmament and demanding that Israel first carry out the ceasefire terms. Al Jazeera reported that Israel occupies about 60% of Gaza, exceeding the 50% envisioned in Trump's plan, and that more than 1,700 Palestinians have been killed since the October 2025 ceasefire.",
+     "The result of this briefing and the actual timing of the ISF's deployment are the next things to confirm. Whether Hamas accepts disarmament is also a variable."
     ]
    },
    "ja": {
-    "title": "イスラエル内閣、ガザへの国際安定化部隊の試験的進入を承認 ハマスの武装解除が目的",
-    "summary": "イスラエル内閣は、米国が支援する国際安定化部隊(ISF)の最初の部隊がガザ地区に入ることを承認した。反対したのはベングビール長官のみだった。",
+    "title": "平和評議会、トランプ氏にガザ国際安定化部隊を報告 モロッコ・コソボ・アルバニアが参加",
+    "summary": "平和評議会の関係者らが11月30日、ワシントンでトランプ大統領にガザの国際安定化部隊(ISF)について報告する予定です。モロッコ、コソボ、アルバニアが参加することになりました。",
     "body": [
-     "イスラエル内閣が11月29日日曜日、国際安定化部隊(ISF)の試験的な部隊のガザ地区への進入を承認したと、アルジャジーラが伝えた。採決で反対したのは、イタマル・ベングビール国家安全保障相だけだった。最初の部隊は、ウガンダやモロッコなどから来た約200人だ。",
-     "ISFは、外国軍2万人とパレスチナ警察1万2千人で構成される計画で、米軍少将のジャスパー・ジェフリーズ氏が指揮する。任務は、ハマスの武装解除とガザの非武装化、救援支援、パレスチナ警察の訓練と復興支援だ。内閣は7月にも配備を承認したが、ネタニヤフ首相が極右の連立パートナーの圧力で撤回したことがある。",
-     "平和評議会の代表ニコライ・ムラデノフ氏は、「重要で意義のある措置」で、初期配備への道を開くと述べた。アルジャジーラの記事には、ハマスやパレスチナ当局の立場は含まれていない。インドネシア、モロッコ、カザフスタン、コソボ、アルバニア、ウガンダが部隊を約束したが、インドネシアは3月に派遣を中断した。",
-     "停戦後もイスラエルの作戦が続き、ガザ保健省は、停戦以降にパレスチナ人1720人が亡くなったと集計している。試験的な部隊が実際にいつ入るのか、ハマスが武装解除に応じるのかが今後の注目点だ。"
+     "アルジャジーラによると、平和評議会のニコライ・ムラデノフ特使、トニー・ブレア氏、ジャレッド・クシュナー氏は11月30日、ワシントンでトランプ大統領にガザ安定化部隊について説明する予定でした。モロッコ、コソボ、アルバニアがISFへの参加に合意しました。ムラデノフ氏は、イスラエルが平和評議会とISFの駐留軍地位協定に署名したと述べました。",
+     "トランプ氏の構想は、ハマスが武装を解除し、イスラエル軍が撤退し、新たなパレスチナ指導部のもとで再建を進める枠組みです。ムラデノフ氏は、ハマスが恒久的に武器を放棄する意思があるかどうかが成否を分けると強調しました。",
+     "ハマスは完全な武装解除に抵抗し、イスラエルが先に停戦条件を履行するよう求めています。アルジャジーラは、イスラエルがガザ地区の約60%を占領しており、トランプ構想の50%を超えていること、2025年10月の停戦以降に1700人を超えるパレスチナ人が死亡したことを伝えました。",
+     "今回の報告の結果と、ISFが実際に投入される時期が次の確認事項です。ハマスが武装解除を受け入れるかも変数です。"
     ]
    },
    "zh": {
-    "title": "以色列内阁批准国际稳定部队试点进入加沙，旨在解除哈马斯武装",
-    "summary": "以色列内阁批准美国支持的国际稳定部队（ISF）首批兵力进入加沙地带。仅本-格维尔部长投反对票。",
+    "title": "“和平委员会”向特朗普汇报加沙国际稳定部队 摩洛哥、科索沃、阿尔巴尼亚参与",
+    "summary": "“和平委员会”官员原定于11月30日在华盛顿向特朗普总统汇报加沙国际稳定部队(ISF)的情况。摩洛哥、科索沃和阿尔巴尼亚已同意参与。",
     "body": [
-     "半岛电视台报道，以色列内阁11月29日周日批准国际稳定部队（ISF）试点兵力进入加沙地带。表决中投反对票的只有国家安全部长伊塔马尔·本-格维尔一人。首批兵力约200人，来自乌干达和摩洛哥等国。",
-     "ISF计划由2万名外国军人和1.2万名巴勒斯坦警察组成，由美军少将贾斯珀·杰弗斯指挥。任务是解除哈马斯武装、加沙非军事化、救济援助、培训巴勒斯坦警察和协助重建。内阁7月也曾批准部署，但内塔尼亚胡总理在极右翼联合执政伙伴的压力下撤回。",
-     "和平委员会代表尼古拉·姆拉德诺夫表示，这是“重要且有意义的措施”，为初期部署铺平道路。半岛电视台的报道中没有哈马斯或巴勒斯坦当局的立场。印度尼西亚、摩洛哥、哈萨克斯坦、科索沃、阿尔巴尼亚、乌干达承诺派兵，但印尼3月已中止派兵。",
-     "停火后以色列的行动仍在继续，加沙卫生部统计称停火以来有1720名巴勒斯坦人死亡。试点兵力实际何时进入，哈马斯是否接受解除武装，是接下来的看点。"
+     "据半岛电视台报道,“和平委员会”特使尼古拉·姆拉德诺夫(Nickolay Mladenov)、托尼·布莱尔和贾里德·库什纳原定于11月30日在华盛顿向特朗普总统简要介绍加沙稳定部队的情况。摩洛哥、科索沃和阿尔巴尼亚已同意参加ISF。姆拉德诺夫表示,以色列已与和平委员会签署了ISF的驻军地位协定。",
+     "特朗普的构想是,哈马斯解除武装、以色列军队撤出,并在新的巴勒斯坦领导层下重建。姆拉德诺夫强调,哈马斯是否有意永久放弃武器将决定成败。",
+     "哈马斯抵制完全解除武装,并要求以色列先履行停火条件。半岛电视台报道称,以色列占领了加沙地带约60%的地区,超过特朗普构想中的50%,自2025年10月停火以来已有1700多名巴勒斯坦人死亡。",
+     "此次汇报的结果以及ISF实际部署的时间是接下来要确认的事项。哈马斯是否接受解除武装也是变数。"
     ]
    }
   }
  },
  "country": "world",
- "last_updated": "2026-11-30T11:18:00+09:00"
+ "last_updated": "2026-12-01T06:53:00+09:00"
 }

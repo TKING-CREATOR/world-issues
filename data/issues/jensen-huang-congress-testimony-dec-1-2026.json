@@ -1,7 +1,8 @@
 {
  "first_seen": "2026-11-30T11:18:00+09:00",
  "dates": [
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "item": {
   "id": "jensen-huang-congress-testimony-dec-1-2026",
@@ -16,60 +17,60 @@
   "links": [
    {
     "p": "x",
-    "q": "Jensen Huang testify Congress"
+    "q": "Jensen Huang testimony"
    },
    {
     "p": "rd",
-    "q": "Jensen Huang Alice Huang Megaspeed"
+    "q": "Nvidia export controls Huang Congress"
    }
   ],
   "source": {
-   "name": "CBS News 11/29",
-   "url": "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-jensen-huangs-testimony/"
+   "name": "CBS News 11/30",
+   "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
   },
   "text": {
    "ko": {
-    "title": "젠슨 황 엔비디아 CEO, 이번 주 의회 출석…중국 연루 의혹 질의 예정",
-    "summary": "엔비디아 젠슨 황 CEO가 중국 스파이로 의심받는 인물과의 관계 보도 속에 이번 주 의회에서 증언합니다. 여야 모두 국가안보 우려를 제기하고 있습니다.",
+    "title": "젠슨 황, 하원 비공개 증언…엔비디아 수출통제 강화 발표",
+    "summary": "엔비디아 젠슨 황 CEO가 이번 주 의회에 출석해 자사 첨단 칩의 중국 유입 경위를 설명합니다. 엔비디아는 30일 칩 밀수 차단을 위한 수출통제 준수 조치 확대를 발표했습니다.",
     "body": [
-     "CBS뉴스에 따르면 젠슨 황 CEO는 이번 주 의회에서 증언할 예정입니다. 앞서 알자지라는 황 CEO가 하원 외교위·중국특위·정보위 등 3개 위원회에 12월 1일 출석하기로 했고, 비공개로 진행되며 속기록은 작성된다고 전했습니다. 의원들은 엔비디아 고객사인 싱가포르 메가스피드의 전 임원 앨리스 황과의 관계를 물을 예정입니다.",
-     "엔비디아는 황 CEO가 이 의혹으로 CEO직에서 물러났다고 발표한 바 있고, 황 CEO는 이사회가 허락하면 복귀하겠다는 뜻을 밝혔습니다. 복직 청원에는 일론 머스크 등 기술계 인사들이 지지했다고 알려졌습니다. AI 칩 대중 수출과 안보가 겹친 사안이라 주목받습니다.",
-     "공화당 브라이언 피츠패트릭 하원의원은 CBS 방송에서 황 CEO의 복직 경위와 보안 허가 보유 여부를 조사해야 한다고 말했습니다. CBS는 이번 증언을 두고 여야 모두에서 국가안보 우려가 나온다고 전했습니다. 로 카나 의원은 중국이 AI 칩을 어떻게 입수했는지 따져 묻겠다고 밝혔습니다.",
-     "청문회 이후 위원회가 어떤 후속 조치를 내놓는지, 엔비디아 이사회가 복귀 문제를 어떻게 정리하는지가 볼 점입니다. 비공개 진행이라 내용은 의원 발언이나 속기록 공개를 통해 알려질 수 있습니다."
+     "CBS뉴스에 따르면 황 CEO는 화요일 하원 외교위원회와 중국특별위원회 지도부 앞에서 비공개 증언을 합니다. 수요일에는 팀 테터 법률고문이 비공개 면담에 나서고, 목요일에는 상원 은행위원회에서 공개 증언을 합니다. 엔비디아는 30일 수출통제 준수 프로그램 확대를 발표했습니다.",
+     "황 CEO는 이달 초 사생활 문제가 공개된 뒤 물러났다가 트럼프 대통령의 개입으로 2주가 채 안 돼 복귀했습니다. 이 때문에 그가 국가안보 정책에 어떤 영향력을 행사했는지가 쟁점이 됐습니다. 엔비디아가 발표한 조치에는 칩 종류·수량 제한, 일부 해외 AI 데이터센터의 '플릿 인텔리전스' 위치 추적 도구 사용, 인도 후 현장 점검이 포함됩니다.",
+     "존 물레나르 의원은 황 CEO가 국가안보 정책에서 어떤 영향력을 가졌는지, 어떤 비공개 정보를 얻었는지 파악하는 것이 목표라고 밝혔습니다. 하킴 제프리스 하원 소수당 대표는 비공개 형식을 '방해'라고 부르며 선서 하에 진행되는지 물었습니다. 황 CEO는 미국 국가안보와 기술 리더십이 핵심 우선순위라고 밝혔습니다.",
+     "목요일 상원 은행위원회 공개 증언이 가장 가까운 일정입니다. 비공개 세션에서 제외된 하원 정보위원회는 별도로 기밀 브리핑을 추진하고 올해 이후에도 조사를 이어갈 계획입니다."
     ]
    },
    "en": {
-    "title": "Nvidia CEO Jensen Huang to Appear Before Congress This Week Over China Ties",
-    "summary": "Nvidia CEO Jensen Huang will testify before Congress this week amid reports about his ties to a person suspected of being a Chinese spy. Both parties have raised national security concerns.",
+    "title": "Jensen Huang to Testify Behind Closed Doors to House as Nvidia Announces Tighter Export-Control Compliance",
+    "summary": "Nvidia CEO Jensen Huang will appear before Congress this week to explain how the company's advanced chips ended up in China. On the 30th, Nvidia announced an expansion of export-control compliance measures aimed at stopping chip smuggling.",
     "body": [
-     "According to CBS News, CEO Jensen Huang is set to testify before Congress this week. Al Jazeera earlier reported that Huang will appear on December 1 before three House committees, including Foreign Affairs, the China Select Committee and Intelligence, in a closed session with a transcript to be kept. Lawmakers plan to ask about his relationship with Alice Huang, a former executive of Nvidia customer Megaspeed in Singapore.",
-     "Nvidia announced that Huang stepped down as CEO over the allegations, and Huang said he would return if the board allows. Tech figures including Elon Musk have reportedly backed a petition for his reinstatement. The matter draws attention because it combines AI chip exports to China with security.",
-     "Republican Rep. Brian Fitzpatrick said on CBS that the circumstances of Huang's reinstatement and whether he holds a security clearance should be investigated. CBS reported that concern over national security is coming from both parties over the testimony. Rep. Ro Khanna said he would press on how China obtained AI chips.",
-     "What to watch is what follow-up steps the committees take after the hearing and how Nvidia's board settles the question of his return. Because it is closed-door, details may emerge through lawmakers' remarks or the release of the transcript."
+     "According to CBS News, Huang will testify in private on Tuesday before leaders of the House Foreign Affairs Committee and the Select Committee on China. On Wednesday, general counsel Tim Teter will sit for a closed-door interview, and on Thursday Huang will testify publicly before the Senate Banking Committee. Nvidia announced an expanded export-control compliance program on the 30th.",
+     "Huang stepped aside earlier this month after personal matters became public, then returned in under two weeks after President Trump intervened. That has made his influence over national security policy a central question. The measures Nvidia announced include limits on chip types and quantities, the use of “Fleet Intelligence” location-tracking tools at some overseas AI data centers, and on-site checks after delivery.",
+     "Rep. John Moolenaar said the goal is to understand what influence Huang has had over national security policy and what non-public information he obtained. House Minority Leader Hakeem Jeffries called the closed format “obstruction” and asked whether it would be under oath. Huang said U.S. national security and technology leadership are core priorities.",
+     "Thursday's public Senate Banking Committee testimony is the nearest date on the calendar. The House Intelligence Committee, which was left out of the closed session, plans to seek a separate classified briefing and to continue its inquiry beyond this year."
     ]
    },
    "ja": {
-    "title": "エヌビディアのジェンセン・フアンCEO、今週議会に出席 中国との関係疑惑で質疑へ",
-    "summary": "エヌビディアのジェンセン・フアンCEOは、中国のスパイと疑われる人物との関係をめぐる報道のなか、今週議会で証言する。与野党双方が国家安全保障上の懸念を示している。",
+    "title": "ジェンスン・ファン氏が下院で非公開証言へ、エヌビディアは輸出規制の順守措置を強化",
+    "summary": "エヌビディアのジェンスン・ファンCEOが今週、議会に出席し、同社の先端半導体が中国に流入した経緯を説明します。エヌビディアは30日、半導体の密輸を防ぐため、輸出管理の順守措置を拡大すると発表しました。",
     "body": [
-     "CBSニュースによると、フアンCEOは今週議会で証言する予定だ。アルジャジーラは先に、フアンCEOが下院の外交委員会、中国特別委員会、情報委員会の3委員会に12月1日に出席する予定で、非公開で行われ、速記録は作成されると伝えた。議員らは、エヌビディアの顧客企業であるシンガポールのメガスピード社の元幹部、アリス・フアン氏との関係を尋ねる予定だ。",
-     "エヌビディアは、フアンCEOがこの疑惑でCEOを退いたと発表していたが、フアンCEOは取締役会が認めれば復帰する意向を示した。復職を求める請願には、イーロン・マスク氏らテック業界の人物が支持を表明したとされる。AI半導体の対中輸出と安全保障が重なる問題として注目されている。",
-     "共和党のブライアン・フィッツパトリック下院議員はCBSの番組で、フアンCEOの復職の経緯と、セキュリティクリアランスの保有の有無を調べるべきだと述べた。CBSは、今回の証言をめぐり与野党双方から国家安全保障上の懸念が出ていると伝えた。ロー・カンナ議員は、中国がどのようにAI半導体を入手したのかを問いただすと述べた。",
-     "聴聞会の後、委員会がどのような後続措置を打ち出すのか、エヌビディア取締役会が復帰問題をどう整理するのかが注目点だ。非公開で進められるため、内容は議員の発言や速記録の公開を通じて明らかになる可能性がある。"
+     "CBSニュースによると、ファン氏は火曜日、下院外交委員会と中国特別委員会の幹部らを前に非公開で証言します。水曜日にはティム・テター法務顧問が非公開の面談に臨み、木曜日にはファン氏が上院銀行委員会で公開証言を行います。エヌビディアは30日、輸出管理順守プログラムの拡大を発表しました。",
+     "ファン氏は今月初め、私生活の問題が明らかになって退いたものの、トランプ大統領の介入により2週間足らずで復帰しました。このため、国家安全保障政策にどのような影響力を行使したのかが焦点になっています。エヌビディアが発表した措置には、チップの種類・数量の制限、一部の海外AIデータセンターでの「フリート・インテリジェンス」位置追跡ツールの使用、納入後の現地点検が含まれます。",
+     "ジョン・ムーレナー議員は、ファン氏が国家安全保障政策でどんな影響力を持ち、どのような非公開情報を得たのかを把握することが目的だと述べました。ハキーム・ジェフリーズ下院民主党院内総務は非公開形式を「妨害」と批判し、宣誓のもとで行われるのかと問いました。ファン氏は、米国の国家安全保障と技術的リーダーシップが最優先事項だと述べました。",
+     "最も近い日程は、木曜日の上院銀行委員会での公開証言です。非公開の場から外された下院情報委員会は、別途機密ブリーフィングを求め、年が明けても調査を続ける方針です。"
     ]
    },
    "zh": {
-    "title": "英伟达CEO黄仁勋本周出席国会，将被问及涉华疑云",
-    "summary": "在有报道称英伟达CEO黄仁勋与一名涉嫌为中国从事间谍活动的人员有关联之际，他本周将在国会作证。两党均提出国家安全担忧。",
+    "title": "黄仁勋将在众议院闭门作证 英伟达宣布加强出口管制合规措施",
+    "summary": "英伟达CEO黄仁勋本周将出席国会,说明公司先进芯片流入中国的经过。英伟达30日宣布,为遏制芯片走私,将扩大出口管制合规措施。",
     "body": [
-     "据CBS新闻报道，黄仁勋本周将在国会作证。此前半岛电视台称，他将于12月1日出席众议院外交委员会、中国问题特别委员会、情报委员会三个委员会的会议，会议不公开举行，但会留有速记记录。议员们将询问他与英伟达客户、新加坡Megaspeed前高管艾丽斯·黄的关系。",
-     "英伟达曾宣布黄仁勋因此事辞去CEO职务，黄仁勋表示若董事会允许将回归。据称马斯克等科技界人士支持复职请愿。这一问题同时涉及AI芯片对华出口与安全，因而备受关注。",
-     "共和党众议员布赖恩·菲茨帕特里克在CBS节目中表示，应调查黄仁勋复职的经过及其是否持有安全许可。CBS称，此次作证在两党都引发国家安全担忧。议员罗·卡纳表示将追问中国是如何获得AI芯片的。",
-     "要关注听证会后委员会采取何种后续措施，以及英伟达董事会如何处理其复职问题。由于不公开进行，内容可能要靠议员发言或速记记录公开才能得知。"
+     "据哥伦比亚广播公司(CBS)新闻报道,黄仁勋周二将在众议院外交委员会和中国问题特别委员会负责人面前闭门作证。周三,总法律顾问蒂姆·泰特(Tim Teter)将接受闭门问询,周四黄仁勋将在参议院银行委员会公开作证。英伟达30日宣布扩大出口管制合规计划。",
+     "黄仁勋本月初因私人问题曝光而暂时离任,后在特朗普总统介入下不到两周便复职。因此,他对国家安全政策施加了何种影响成为焦点。英伟达公布的措施包括限制芯片类型和数量、在部分海外AI数据中心使用“Fleet Intelligence”位置追踪工具,以及交付后的现场检查。",
+     "议员约翰·穆勒纳尔(John Moolenaar)表示,目的是弄清黄仁勋在国家安全政策上有何影响力,以及获取了哪些非公开信息。众议院少数党领袖哈基姆·杰弗里斯称闭门形式是“阻挠”,并质问是否在宣誓下进行。黄仁勋表示,美国国家安全和技术领导地位是核心优先事项。",
+     "最近的日程是周四参议院银行委员会的公开作证。被排除在闭门会议之外的众议院情报委员会计划另行寻求机密简报,并将在年后继续调查。"
     ]
    }
   }
  },
  "country": "usa",
- "last_updated": "2026-11-30T11:18:00+09:00"
+ "last_updated": "2026-12-01T06:53:00+09:00"
 }

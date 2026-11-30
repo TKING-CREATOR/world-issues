@@ -3,75 +3,72 @@
  "dates": [
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "item": {
   "id": "eisenkot-coalition-talks-likud-stalling-nov-27-2026",
   "field": "politics",
   "scores": [
-   8,
+   7,
    8,
    9,
-   7
+   8
   ],
   "youth": false,
   "links": [
    {
     "p": "x",
-    "q": "Netanyahu Eisenkot unity government"
-   },
-   {
-    "p": "rd",
-    "q": "Netanyahu Eisenkot talks"
+    "q": "Eisenkot Netanyahu coalition"
    }
   ],
   "source": {
-   "name": "CBS News 11/29",
-   "url": "https://www.cbsnews.com/news/israel-netanyahu-meets-opposition-leader-discuss-forming-unity-government"
+   "name": "Al Jazeera 11/30",
+   "url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report"
   },
   "text": {
    "ko": {
-    "title": "네타냐후·아이젠코트 29일 회동 합의 없이 종료…연립 구성 이견",
-    "summary": "이스라엘 네타냐후 총리와 야당 대표 가디 아이젠코트가 일요일 아침 통합 정부 구성을 논의했지만 합의 없이 끝났다고 유로뉴스가 전했다.",
+    "title": "아이젠코트 연립 구성 12월 6일 시한…베네트 UAE 방문 보도",
+    "summary": "가디 아이젠코트가 12월 6일까지 의회 과반을 확보해야 하는 가운데 네타냐후와의 협상은 교착 상태입니다. 나프탈리 베네트가 UAE를 방문했다는 보도도 나왔습니다.",
     "body": [
-     "네타냐후 총리와 야당 대표 가디 아이젠코트가 11월 29일 일요일 아침 통합 정부 구성을 논의하려고 만났습니다. 유로뉴스는 회동이 정부 구성 합의 없이 끝났다고 전했습니다.",
-     "일본 CNN은 조각이 난항을 겪는 네타냐후 총리가 총리직을 번갈아 맡는 순환제를 제안했다고 전했습니다. 이 제안이 이번 회동의 배경입니다.",
-     "신화통신은 이스라엘 언론을 인용해 두 사람이 '중대한 이견'으로 회담을 끝냈다고 전했습니다. 가디언은 아이젠코트가 통합 정부 구성 압박을 거부하는 것으로 보인다고 전했습니다.",
-     "BBC는 두 지도자가 이견을 논의했지만 더 이상의 회담은 잡히지 않았다고 전했습니다. 추가 회동이 성사되는지가 앞으로 볼 점입니다."
+     "알자지라에 따르면 야샤르당의 가디 아이젠코트 대표는 12월 6일까지 의회 과반을 확보해야 합니다. 그와 네타냐후 총리 간 최근 회동은 합의 없이 끝났습니다. 아이젠코트는 기존 동맹인 변화 블록을 버리는 대신 리쿠드가 이미 구성된 정부에 합류하자고 제안했습니다.",
+     "걸림돌은 이스라엘 내 팔레스타인계 시민을 대표하는 정당의 포함 여부, 초정통파 정당의 참여, 초정통파 징병 문제, 베네트와 네타냐후의 권력 분담입니다. 이 가운데 징병 문제가 가장 민감한 쟁점으로 꼽힙니다.",
+     "언론 보도에 따르면 '함께' 연합의 베네트 대표는 지난주 UAE를 방문했고, UAE가 네타냐후를 포함한 통합 정부를 지지할 것이라는 인식을 갖고 돌아왔다고 합니다. UAE는 공식 입장을 내지 않았습니다. 베네트는 리쿠드와의 통합 정부를 선호합니다.",
+     "12월 6일 시한까지 아이젠코트가 과반을 확보할 수 있을지가 관건입니다. 초정통파 징병 문제 해소 여부가 협상의 향방을 좌우할 전망입니다."
     ]
    },
    "en": {
-    "title": "Netanyahu and Eisenkot Meet on 29th, End Without Agreement; Differences Over Coalition",
-    "summary": "Euronews reported that Israeli Prime Minister Netanyahu and opposition leader Gadi Eisenkot discussed forming a unity government on Sunday morning but ended without agreement.",
+    "title": "Eisenkot Faces December 6 Deadline to Form Coalition; Report Says Bennett Visited UAE",
+    "summary": "Gadi Eisenkot must secure a parliamentary majority by December 6, but talks with Netanyahu are deadlocked. Reports also emerged that Naftali Bennett visited the UAE.",
     "body": [
-     "Prime Minister Netanyahu and opposition leader Gadi Eisenkot met on the morning of Sunday, November 29, to discuss forming a unity government. Euronews reported that the meeting ended without an agreement on forming a government.",
-     "Japan's CNN reported that Netanyahu, who is struggling to form a cabinet, proposed a rotation in which they would alternate as prime minister. That proposal is the backdrop to this meeting.",
-     "Xinhua, citing Israeli media, reported that the two ended the talks over \"major disagreements.\" The Guardian reported that Eisenkot appears to be resisting pressure to form a unity government.",
-     "BBC reported that the two leaders discussed their differences but no further talks have been scheduled. Whether another meeting takes place is what to watch."
+     "According to Al Jazeera, Gadi Eisenkot, leader of the Yashar party, must secure a parliamentary majority by December 6. His latest meeting with Prime Minister Netanyahu ended without agreement. Eisenkot proposed abandoning his existing ally, the Change bloc, and instead joining a government that Likud has already formed.",
+     "The sticking points are whether to include parties representing Palestinian citizens of Israel, the participation of ultra-Orthodox parties, the ultra-Orthodox conscription issue, and power-sharing between Bennett and Netanyahu. Of these, conscription is considered the most sensitive.",
+     "According to media reports, Bennett, leader of the “Together” alliance, visited the UAE last week and returned with the impression that the UAE would support a unity government that includes Netanyahu. The UAE has not issued an official position. Bennett prefers a unity government with Likud.",
+     "The key question is whether Eisenkot can secure a majority by the December 6 deadline. Whether the ultra-Orthodox conscription issue is resolved is likely to determine the course of the talks."
     ]
    },
    "ja": {
-    "title": "ネタニヤフ首相とアイゼンコット氏、29日の会談は合意なく終了 連立構成で意見の相違",
-    "summary": "イスラエルのネタニヤフ首相と野党代表のガディ・アイゼンコット氏は、日曜日の朝に統一政府の構成を協議したが、合意なく終わったとユーロニュースが伝えた。",
+    "title": "アイゼンコット氏の連立協議は12月6日が期限 ベネット氏のUAE訪問報道も",
+    "summary": "ガディ・アイゼンコット氏は12月6日までに議会の過半数を確保しなければなりませんが、ネタニヤフ氏との協議は行き詰まっています。ナフタリ・ベネット氏がUAEを訪れたとの報道も出ました。",
     "body": [
-     "ネタニヤフ首相と野党代表のガディ・アイゼンコット氏は、11月29日日曜日の朝、統一政府の構成を協議するために会った。ユーロニュースは、会談は政府構成の合意なく終わったと伝えた。",
-     "日本のCNNは、組閣が難航するネタニヤフ首相が、首相職を交代で務める輪番制を提案したと伝えた。この提案が今回の会談の背景だ。",
-     "新華社通信は、イスラエルメディアを引用し、両氏は「重大な意見の相違」を残して会談を終えたと伝えた。ガーディアン紙は、アイゼンコット氏が統一政府構成への圧力を拒否しているようだと伝えた。",
-     "BBCは、両首脳が意見の相違を話し合ったが、それ以上の会談は予定されていないと伝えた。追加の会談が実現するかどうかが今後の注目点だ。"
+     "アルジャジーラによると、ヤシャル党のガディ・アイゼンコット党首は12月6日までに議会の過半数を確保する必要があります。ネタニヤフ首相との最近の会談は合意なしに終わりました。アイゼンコット氏は、従来の同盟である変化ブロックを捨てる代わりに、リクードがすでに構成した政権に合流しようと提案しました。",
+     "障害となっているのは、イスラエル国内のパレスチナ系市民を代表する政党を含めるか、超正統派政党の参加、超正統派の徴兵問題、ベネット氏とネタニヤフ氏の権力分担です。このうち徴兵問題が最も敏感な争点とされています。",
+     "メディアの報道によると、「ともに」連合のベネット党首は先週UAEを訪れ、UAEがネタニヤフ氏を含む統合政権を支持するだろうという認識を持って帰ってきたといいます。UAEは公式な立場を示していません。ベネット氏はリクードとの統合政権を望んでいます。",
+     "12月6日の期限までにアイゼンコット氏が過半数を確保できるかが焦点です。超正統派の徴兵問題が解消されるかが、協議の行方を左右する見通しです。"
     ]
    },
    "zh": {
-    "title": "内塔尼亚胡与艾森科特29日会面未达成协议，联合政府组建存分歧",
-    "summary": "据欧洲新闻台报道，以色列总理内塔尼亚胡与反对党领袖加迪·艾森科特周日上午讨论组建联合政府，但未达成协议。",
+    "title": "艾森科特组阁12月6日截止 传贝内特访问阿联酋",
+    "summary": "加迪·艾森科特(Gadi Eisenkot)必须在12月6日前获得议会多数席位,但与内塔尼亚胡的谈判陷入僵局。另有报道称纳夫塔利·贝内特(Naftali Bennett)访问了阿联酋。",
     "body": [
-     "内塔尼亚胡总理与反对党领袖加迪·艾森科特11月29日周日上午会面，讨论组建联合政府。欧洲新闻台称，会面在未就组阁达成协议的情况下结束。",
-     "日本CNN报道称，组阁遇阻的内塔尼亚胡总理提出了轮流担任总理的轮换制。这一提议是此次会面的背景。",
-     "新华社援引以色列媒体报道，两人因“重大分歧”结束了会谈。《卫报》称，艾森科特似乎在拒绝组建联合政府的压力。",
-     "BBC称，两位领导人讨论了分歧，但没有安排进一步会谈。能否促成再次会面是接下来的看点。"
+     "据半岛电视台报道,亚沙尔党领导人加迪·艾森科特必须在12月6日前获得议会多数席位。他与总理内塔尼亚胡最近的会面未达成协议。艾森科特提议放弃原有盟友“变革阵营”,转而加入利库德集团已组成的政府。",
+     "障碍包括是否纳入代表以色列境内巴勒斯坦裔公民的政党、极端正统派政党的参与、极端正统派兵役问题,以及贝内特与内塔尼亚胡的权力分配。其中兵役问题被认为是最敏感的议题。",
+     "据媒体报道,“共同”联盟领导人贝内特上周访问了阿联酋,回国后认为阿联酋将支持包含内塔尼亚胡在内的联合政府。阿联酋未发表官方立场。贝内特倾向于与利库德组成联合政府。",
+     "关键在于艾森科特能否在12月6日截止前获得多数席位。极端正统派兵役问题能否解决,可能决定谈判走向。"
     ]
    }
   }
  },
  "country": "world",
- "last_updated": "2026-11-30T11:18:00+09:00"
+ "last_updated": "2026-12-01T06:53:00+09:00"
 }

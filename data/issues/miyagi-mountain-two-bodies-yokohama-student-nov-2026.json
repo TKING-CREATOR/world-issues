@@ -1,55 +1,76 @@
 {
  "first_seen": "2026-11-30T11:18:00+09:00",
  "dates": [
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "item": {
   "id": "miyagi-mountain-two-bodies-yokohama-student-nov-2026",
   "field": "incidents",
   "scores": [
-   7,
-   6,
    8,
-   6
+   6,
+   9,
+   7
   ],
   "youth": false,
   "links": [
    {
     "p": "x",
-    "q": "宮城 山中 2遺体 女子高校生"
+    "q": "宮城 七ヶ宿 遺体"
    },
    {
-    "p": "tt",
-    "q": "宮城 山中 遺体 誘拐"
+    "p": "x",
+    "q": "横浜 女子高生 誘拐 宮城"
    }
   ],
   "source": {
-   "name": "NHKニュース 11/29",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BSEs1SzlicE9Sa2Nta0RwbU1QTGdLYXFTRXV6VFV2NWxjWExncU9RMEcyNEtqS0cwUFdnRHJ0WnVGTnlVQzZRLVBXUGhGeFY1OWhiTDlna19kNHRUYU9r"
+   "name": "Yahoo!ニュース 11/30",
+   "url": "https://news.yahoo.co.jp/pickup/6604617"
   },
   "text": {
    "ko": {
-    "title": "미야기 산속 시신 2구, 요코하마 고1 여학생 유괴 사건 관련…지리 밝은 지바현으로 불러냈나",
-    "summary": "NHK가 미야기 산속에서 발견된 시신 2구와 관련해 여고생을 지리에 밝은 지바현으로 불러낸 것으로 보인다고 전했습니다. 유괴 혐의로 33세 남성이 체포된 사건과 연결돼 보도됐습니다.",
-    "body": []
+    "title": "미야기 시치카슈쿠 산속 시신 2구, 요코하마 고1 여학생 신원 확인",
+    "summary": "미야기현 시치카슈쿠초 산속에서 발견된 시신 2구 중 1구가 요코하마시 고교 1학년 여학생(16)으로 확인됐습니다. 다른 1구는 10대 후반~20대 초반 여성으로 추정되며, 경찰은 유괴 혐의로 체포한 남성에 대해 살인 혐의로 전환해 수사 중입니다.",
+    "body": [
+     "11월 27일 미야기현 시치카슈쿠초 산속에서 시신 2구가 발견됐고, 11월 30일 사법해부로 1구가 요코하마시의 고교 1학년 여학생(16)으로 확인됐습니다. 사후 약 1개월가량 지난 것으로 추정됩니다.",
+     "다른 1구는 '10대 후반~20대 초반 여성'으로 추정되며 신원은 확인되지 않았습니다. 일부는 백골화됐다는 보도도 있었습니다.",
+     "여학생은 SNS에 '죽고 싶은 사람 있나요'라는 취지의 글을 올린 적이 있다고 전해졌습니다. 유괴 혐의로 체포된 남성에 대해 경찰은 혐의를 살인으로 바꿔 수사하고 있습니다.",
+     "나머지 시신의 신원 확인과 남성의 행적, 여학생과의 접점 규명이 향후 수사의 초점입니다."
+    ]
    },
    "en": {
-    "title": "Two Bodies Found in Miyagi Mountains Linked to Yokohama Girl Abduction; Was She Lured to Chiba, Which Suspect Knew Well?",
-    "summary": "NHK reported that in connection with two bodies found in the mountains of Miyagi, the high school girl appears to have been lured to Chiba Prefecture, an area the suspect knew well. It was reported in connection with the case in which a 33-year-old man was arrested on suspicion of abduction.",
-    "body": []
+    "title": "Two Bodies Found in Mountains of Shichikashuku, Miyagi; One Identified as First-Year Yokohama High School Girl",
+    "summary": "One of two bodies found in the mountains of Shichikashuku, Miyagi Prefecture, has been identified as a first-year high school girl (16) from Yokohama. The other is believed to be a woman in her late teens to early 20s, and police are investigating a man arrested on kidnapping suspicion on a murder charge instead.",
+    "body": [
+     "Two bodies were found in the mountains of Shichikashuku, Miyagi Prefecture, on November 27, and a judicial autopsy on November 30 identified one as a first-year high school girl (16) from Yokohama. She is thought to have died about a month earlier.",
+     "The other body is believed to be that of a woman in her late teens to early 20s and has not been identified. Some reports said part of it had skeletonized.",
+     "The girl had reportedly posted on social media something to the effect of “Is anyone out there who wants to die?” Police have changed the suspected charge against the man arrested on kidnapping suspicion to murder and are investigating.",
+     "The focus of the investigation going forward is identifying the other body and establishing the man's movements and his contact with the girl."
+    ]
    },
    "ja": {
-    "title": "宮城の山中で遺体2人、横浜の高1女子生徒誘拐事件に関連 土地勘のある千葉県に呼び出したか",
-    "summary": "NHKは、宮城県の山中で見つかった2人の遺体に関連し、女子高校生を土地勘のある千葉県に呼び出したとみられると伝えた。誘拐の疑いで33歳の男が逮捕された事件と結びつけて報じられている。",
-    "body": []
+    "title": "宮城・七ヶ宿の山中で遺体2人、横浜の高1女子と身元判明",
+    "summary": "宮城県七ヶ宿町の山中で見つかった遺体2人のうち、1人が横浜市の高校1年の女子生徒(16)と確認されました。もう1人は10代後半〜20代前半の女性とみられ、警察は誘拐容疑で逮捕した男について、殺人容疑に切り替えて捜査しています。",
+    "body": [
+     "11月27日に宮城県七ヶ宿町の山中で遺体2人が見つかり、11月30日の司法解剖で、1人が横浜市の高校1年の女子生徒(16)と確認されました。死後およそ1カ月とみられます。",
+     "もう1人は「10代後半〜20代前半の女性」とみられ、身元は確認されていません。一部が白骨化していたとの報道もありました。",
+     "女子生徒はSNSに「死にたい人いますか」という趣旨の投稿をしていたと伝えられました。誘拐容疑で逮捕された男について、警察は容疑を殺人に切り替えて捜査しています。",
+     "残る遺体の身元確認と、男の足取り、女子生徒との接点の解明が、今後の捜査の焦点です。"
+    ]
    },
    "zh": {
-    "title": "宫城山中2具遗体与横滨高一女生被拐案有关，疑被骗至熟悉地形的千叶县",
-    "summary": "NHK报道称，宫城山中发现的2具遗体，似与女高中生被骗至熟悉地形的千叶县有关。报道将其与一名33岁男子因涉嫌拐骗被捕的案件联系在一起。",
-    "body": []
+    "title": "宫城七个宿町山中发现两具遗体 其中一人确认为横滨高一女生",
+    "summary": "在宫城县七个宿町山中发现的两具遗体中,一具被确认为横滨市一名高中一年级女生(16岁)。另一具疑为十八九岁至二十出头的女性,警方正将因涉嫌诱拐被捕的男子改以杀人罪名展开调查。",
+    "body": [
+     "11月27日在宫城县七个宿町山中发现两具遗体,11月30日的司法解剖确认其中一具为横滨市一名高中一年级女生(16岁)。推测死亡已约一个月。",
+     "另一具疑为“十八九岁至二十出头的女性”,身份尚未确认。也有报道称部分遗体已白骨化。",
+     "据称该女生曾在社交媒体上发布过大意为“有想死的人吗”的帖子。对因涉嫌诱拐被捕的男子,警方已将罪名改为杀人并展开调查。",
+     "确认另一具遗体的身份,以及查明该男子的行踪和与女生的接触点,是今后调查的重点。"
+    ]
    }
   }
  },
  "country": "japan",
- "last_updated": "2026-11-30T11:18:00+09:00"
+ "last_updated": "2026-12-01T06:53:00+09:00"
 }

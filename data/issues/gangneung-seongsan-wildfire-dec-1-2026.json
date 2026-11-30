@@ -1,0 +1,55 @@
+{
+ "first_seen": "2026-12-01T06:53:00+09:00",
+ "dates": [
+  "2026-12-01"
+ ],
+ "item": {
+  "id": "gangneung-seongsan-wildfire-dec-1-2026",
+  "field": "incidents",
+  "scores": [
+   8,
+   7,
+   10,
+   6
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "naver",
+    "q": "강릉 산불"
+   },
+   {
+    "p": "th",
+    "q": "강릉 산불"
+   }
+  ],
+  "source": {
+   "name": "연합뉴스 12/1",
+   "url": "https://www.yna.co.kr/view/AKR20261201011600062"
+  },
+  "text": {
+   "ko": {
+    "title": "강릉 성산면 산불 확산…325명 대피, 헬기 16대 투입",
+    "summary": "1일 오전 3시 9분께 강원 강릉시 성산면 금산리 야산에서 불이 나 확산했고, 주민 325명이 대피했다고 연합뉴스가 보도했습니다. 일출과 동시에 헬기 16대가 투입됐으며 이재명 대통령은 신속한 진화를 위한 총력 대응을 지시했습니다.",
+    "body": []
+   },
+   "en": {
+    "title": "Gangneung Wildfire Spreads in Seongsan-myeon: 325 Evacuated, 16 Helicopters Deployed",
+    "summary": "A fire broke out around 3:09 a.m. on the 1st on a hillside in Geumsan-ri, Seongsan-myeon, Gangneung, Gangwon Province, and spread, forcing 325 residents to evacuate, Yonhap News reported. Sixteen helicopters were sent in at sunrise, and President Lee Jae-myung ordered an all-out effort to put out the fire quickly.",
+    "body": []
+   },
+   "ja": {
+    "title": "江陵・城山面で山火事拡大 住民325人避難、ヘリ16機投入",
+    "summary": "聯合ニュースによると、1日午前3時9分ごろ、江原道江陵市城山面金山里の山で火災が発生して延焼し、住民325人が避難しました。日の出とともにヘリコプター16機が投入され、李在明大統領は早期鎮火に総力を挙げるよう指示しました。",
+    "body": []
+   },
+   "zh": {
+    "title": "江陵城山面山火蔓延 325人撤离 出动16架直升机",
+    "summary": "据韩联社报道,1日凌晨3时9分左右,江原道江陵市城山面金山里一处山林起火并蔓延,325名居民已撤离。日出后16架直升机投入灭火,总统李在明下令全力迅速灭火。",
+    "body": []
+   }
+  }
+ },
+ "country": "korea",
+ "last_updated": "2026-12-01T06:53:00+09:00"
+}

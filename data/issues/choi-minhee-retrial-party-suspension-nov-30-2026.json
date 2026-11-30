@@ -1,36 +1,37 @@
 {
  "first_seen": "2026-11-30T11:18:00+09:00",
  "dates": [
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "item": {
   "id": "choi-minhee-retrial-party-suspension-nov-30-2026",
   "field": "politics",
   "scores": [
    7,
-   6,
-   9,
-   6
+   7,
+   8,
+   7
   ],
   "youth": false,
   "links": [
    {
     "p": "naver",
-    "q": "최민희 재심"
+    "q": "최민희 징계"
    },
    {
     "p": "th",
-    "q": "최민희 당원권 정지"
+    "q": "최민희"
    }
   ],
   "source": {
-   "name": "SBS 11/30",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869707"
+   "name": "매일경제 12/1",
+   "url": "https://www.mk.co.kr/news/politics/12222213"
   },
   "text": {
    "ko": {
-    "title": "최민희 \"정치적 사형 선고\"…당원권 정지 2년 재심 청구, 불수용 시 법적 대응",
-    "summary": "더불어민주당 윤리심판원이 최민희 최고위원에게 당원권 정지 2년 중징계를 내렸습니다. 최 최고위원은 7일 이내 재심을 신청하고 기각되면 법적 대응을 하겠다고 밝혔습니다.",
+    "title": "최민희 징계 내전 가열…민주당 지지율 31.8%, 5년 만 최저",
+    "summary": "매일경제는 민주당 지지율이 31.8%로 5년여 만에 최저를 기록했다고 전했습니다. 최민희 의원은 재심이 받아들여지지 않으면 법적 대응에 나서겠다는 입장이며, 민주당 의원 152명이 화합을 요구하자 김민석은 깊이 공감하며 소통을 강화하겠다고 밝혔습니다.",
     "body": [
      "더불어민주당 윤리심판원이 최민희 최고위원에게 당원권 정지 2년의 중징계를 결정했습니다. 지역구 비공개 간담회에서의 발언과 국회 기자들을 향한 표현이 사유로 거론됐습니다.",
      "최 최고위원은 징계를 \"정치적 사형 선고\"라고 표현했습니다. 소명 요구서가 키워드 중심이라 제대로 소명하기 어려웠고, 징계 통보도 언론 보도로 알았다고 주장했습니다.",
@@ -39,8 +40,8 @@
     ]
    },
    "en": {
-    "title": "Choi Min-hee Calls Party Suspension a \"Political Death Sentence,\" Seeks Retrial and Warns of Legal Action",
-    "summary": "The Democratic Party's ethics tribunal handed Supreme Council member Choi Min-hee a heavy penalty of a two-year suspension of party membership rights. Choi said she will request a retrial within seven days and take legal action if it is rejected.",
+    "title": "Choi Min-hee Disciplinary Infighting Heats Up as Democratic Party Support Hits 31.8%, a Five-Year Low",
+    "summary": "Maeil Business Newspaper reported that Democratic Party support fell to 31.8%, the lowest in more than five years. Rep. Choi Min-hee says she will take legal action if her retrial request is not accepted, while Kim Min-seok said he deeply sympathizes and will strengthen communication after 152 Democratic lawmakers called for unity.",
     "body": [
      "The Democratic Party's ethics tribunal decided on a heavy penalty of a two-year suspension of party membership rights for Supreme Council member Choi Min-hee. Remarks at a closed-door meeting in her district and comments aimed at National Assembly reporters were cited as the reasons.",
      "Choi called the penalty a \"political death sentence.\" She claimed the request for explanation was keyword-based, making it hard to respond properly, and that she learned of the disciplinary notice through media reports.",
@@ -49,8 +50,8 @@
     ]
    },
    "ja": {
-    "title": "崔敏喜氏「政治的死刑宣告」 党員資格停止2年に再審請求、不受理なら法的対応",
-    "summary": "共に民主党の倫理審判院は、崔敏喜最高委員に党員資格停止2年の重い懲戒を下した。崔最高委員は7日以内に再審を申請し、棄却されれば法的対応を取ると述べた。",
+    "title": "崔旻憙氏の懲戒めぐる党内対立が過熱 民主党支持率31.8%、5年ぶり最低",
+    "summary": "毎日経済新聞は、共に民主党の支持率が31.8%と5年余りぶりの最低を記録したと伝えました。崔旻憙議員は再審査が認められなければ法的対応に出る考えで、民主党議員152人が融和を求めると、金民錫氏は深く共感し、意思疎通を強化すると述べました。",
     "body": [
      "共に民主党の倫理審判院は、崔敏喜最高委員に党員資格停止2年の重い懲戒を決めた。地域区での非公開懇談会での発言や、国会担当記者に向けた表現が理由として挙げられた。",
      "崔最高委員は懲戒を「政治的死刑宣告」と表現した。釈明要求書がキーワード中心で十分に釈明しにくく、懲戒の通知も報道で知ったと主張した。",
@@ -59,8 +60,8 @@
     ]
    },
    "zh": {
-    "title": "崔旻希称“政治死刑判决”，对停止党员权利2年申请复议，不被接受将诉诸法律",
-    "summary": "共同民主党伦理审判院对最高委员崔旻希作出停止党员权利2年的重度处分。崔旻希表示将在7日内申请复议，若被驳回将采取法律手段。",
+    "title": "崔旻熙惩戒风波升级 民主党支持率31.8%创五年来新低",
+    "summary": "《每日经济》报道称,共同民主党支持率降至31.8%,为五年多来最低。议员崔旻熙表示,若复审申请不被受理将采取法律行动;在152名民主党议员呼吁团结后,金民锡表示深有同感,将加强沟通。",
     "body": [
      "共同民主党伦理审判院决定对最高委员崔旻希给予停止党员权利2年的重度处分。理由包括其在选区非公开座谈会上的发言以及针对国会记者的言辞。",
      "崔旻希称该处分是“政治死刑判决”。她主张，说明要求书以关键词为主，难以充分申辩，连处分通知也是通过媒体报道才得知。",
@@ -71,5 +72,5 @@
   }
  },
  "country": "korea",
- "last_updated": "2026-11-30T11:18:00+09:00"
+ "last_updated": "2026-12-01T06:53:00+09:00"
 }

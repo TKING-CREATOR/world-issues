@@ -1,0 +1,75 @@
+{
+ "first_seen": "2026-12-01T06:53:00+09:00",
+ "dates": [
+  "2026-12-01"
+ ],
+ "item": {
+  "id": "police-sergeant-arrested-pistol-theft-chiba-dec-1-2026",
+  "field": "incidents",
+  "scores": [
+   6,
+   4,
+   9,
+   4
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "巡査部長 拳銃 窃盗 逮捕"
+   },
+   {
+    "p": "x",
+    "q": "印西署 拳銃"
+   }
+  ],
+  "source": {
+   "name": "Yahoo!ニュース 12/1",
+   "url": "https://news.yahoo.co.jp/pickup/6604622"
+  },
+  "text": {
+   "ko": {
+    "title": "지바 인자이서 순사부장, 권총·탄 절도 혐의로 체포",
+    "summary": "지바현경은 인자이경찰서 지역안전과 소속 47세 순사부장을 절도 혐의로 체포했습니다. 경찰서에서 사라진 권총과 탄을 수사해 왔습니다.",
+    "body": [
+     "지바현경은 12월 1일 인자이경찰서 지역안전과 소속 하라구치 나오야(47) 순사부장을 절도 혐의로 체포했다고 전해졌습니다. 경찰서에서 권총과 탄이 사라진 사건과 관련된 것입니다.",
+     "권총은 지바시 미하마구의 용의자 자택에서 회수됐고 탄은 장전되어 있지 않았다고 합니다. 현경은 사용 흔적은 없다고 밝혔습니다.",
+     "용의자는 '기억이 없다'며 혐의를 부인하고 있다고 보도됐습니다.",
+     "경찰은 권총이 반출된 경위와 보관 관리 문제 여부를 계속 조사할 예정입니다."
+    ]
+   },
+   "en": {
+    "title": "Police Sergeant at Chiba's Inzai Station Arrested on Suspicion of Stealing Pistol and Ammunition",
+    "summary": "Chiba Prefectural Police arrested a 47-year-old police sergeant in the Community Safety Division at Inzai Police Station on suspicion of theft. Police had been investigating a pistol and ammunition that went missing from the station.",
+    "body": [
+     "Chiba Prefectural Police reportedly arrested Sergeant Naoya Haraguchi, 47, of the Community Safety Division at Inzai Police Station on suspicion of theft on December 1. The case concerns a pistol and ammunition that disappeared from the station.",
+     "The pistol was recovered from the suspect's home in Mihama Ward, Chiba, and the ammunition was not loaded. The prefectural police said there were no signs it had been used.",
+     "The suspect was reported to be denying the charge, saying he has no memory of it.",
+     "Police plan to keep investigating how the pistol was taken out and whether there were problems with its storage and management."
+    ]
+   },
+   "ja": {
+    "title": "千葉・印西署の巡査部長、拳銃と弾の窃盗容疑で逮捕",
+    "summary": "千葉県警は、印西署地域安全課の47歳の巡査部長を窃盗容疑で逮捕しました。署内から拳銃と弾がなくなった件を捜査していました。",
+    "body": [
+     "千葉県警は12月1日、印西署地域安全課の原口直也巡査部長(47)を窃盗容疑で逮捕したと伝えられました。署内から拳銃と弾がなくなった事案に関するものです。",
+     "拳銃は千葉市美浜区の容疑者の自宅から回収され、弾は装填されていなかったといいます。県警は、使用した形跡はないとしています。",
+     "容疑者は「記憶がない」と容疑を否認していると報じられました。",
+     "警察は、拳銃が持ち出された経緯と、保管・管理に問題がなかったかを引き続き調べる方針です。"
+    ]
+   },
+   "zh": {
+    "title": "千叶印西警署一名巡查部长因涉嫌盗窃手枪和子弹被捕",
+    "summary": "千叶县警方以涉嫌盗窃逮捕了印西警署地域安全科一名47岁的巡查部长。此前警方一直在调查警署内手枪和子弹失踪一案。",
+    "body": [
+     "据报道,千叶县警方12月1日以涉嫌盗窃逮捕了印西警署地域安全科的原口直也(47岁)巡查部长。此案涉及警署内手枪和子弹失踪事件。",
+     "手枪在位于千叶市美滨区的嫌疑人家中被找回,子弹未装填。县警表示没有使用痕迹。",
+     "据报道,嫌疑人称“没有记忆”,否认涉案。",
+     "警方将继续调查手枪被带出的经过以及保管管理是否存在问题。"
+    ]
+   }
+  }
+ },
+ "country": "japan",
+ "last_updated": "2026-12-01T06:53:00+09:00"
+}
