@@ -8,48 +8,68 @@
   "field": "tech",
   "scores": [
    8,
-   6,
-   9,
+   7,
+   10,
    5
   ],
   "youth": false,
   "links": [
    {
     "p": "wb",
-    "q": "神舟二十三号 返回"
+    "q": "神舟二十三号 着陆"
    },
    {
     "p": "wb",
-    "q": "神二十三 额济纳"
+    "q": "神二十三 航天员 出舱"
    }
   ],
   "source": {
-   "name": "人民网财经 11/29",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uZ1VkRTl3Q0E1czZUTWo1ZXNvczhUQ3FsOEY5dGlWNzItVDh"
+   "name": "新华网 11/30",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSGR4WE5yM3JuNXhTeHBNc2xmZWFSLVJzVHRjQWZsbUVjazgtQXc3WWc5T3p1T2M4WmdvaXYwbkZfZGZoYXV3bkpIaVljMkYtSjlYZGZPZDhkQ3pmVDdfSEV4dk9sYmdmMFdKVXcyZndCUEF6RG9pcFJXTmwwQ1FNTW5JUQ?oc=5"
   },
   "text": {
    "ko": {
-    "title": "신저우 23호 귀환 캡슐 30일 새벽 귀환 예정…어지나 착륙장 준비 완료",
-    "summary": "인민망과 신랑재경은 신저우 23호 유인우주선 귀환 캡슐이 30일 새벽 귀환하며 공중 팀이 준비를 마쳤다고 전했다.",
-    "body": []
+    "title": "신저우 23호 귀환 캡슐 착륙, 우주비행사 3명 모두 안전하게 출캡슐",
+    "summary": "중국 매체들은 신저우 23호 유인우주선 귀환 캡슐이 착륙해 우주비행사 3명이 안전하게 나왔다고 전했습니다. 탑승자에는 파키스탄 우주비행사도 포함됐다고 보도됐습니다.",
+    "body": [
+     "중국과기망은 신저우 23호 유인우주선 귀환 캡슐이 성공적으로 착륙했고 우주비행사 3명이 안전하게 캡슐 밖으로 나왔다고 전했습니다. 앙광망은 장즈위안, 리자잉, 무함마드 지샨 알리가 모두 순조롭게 출캡슐했다고 보도했습니다.",
+     "이번 임무는 파키스탄 우주비행사가 중국 우주정거장 임무에 참여했다는 점에서 주목받았습니다. 광명망은 파키스탄 청소년들의 우주 꿈을 자극했다는 기사를 냈고, 중화망은 지상과 통화에서 이중 언어로 중·파 우정을 찬탄했다고 전했습니다.",
+     "신화망은 이번 일정을 '닷새 왕복의 우주 출장'이라는 표현으로 소개했습니다. 리자차오(존 리) 홍콩 행정장관이 임무 성공을 축하했다고 더페이퍼가 전했습니다.",
+     "귀환 후 우주비행사들의 건강 상태와 실험 성과에 대한 후속 발표가 이어질 것으로 보입니다. 구체적인 임무 기간과 성과는 공식 발표로 확인할 필요가 있습니다."
+    ]
    },
    "en": {
-    "title": "Shenzhou-23 return capsule due back at dawn on the 30th; Ejina landing site ready",
-    "summary": "People's Daily Online and Sina Finance said the return capsule of the Shenzhou-23 crewed spacecraft will return at dawn on the 30th, with the aerial team ready.",
-    "body": []
+    "title": "Shenzhou-23 Return Capsule Lands, All Three Astronauts Exit Safely",
+    "summary": "Chinese media reported that the Shenzhou-23 crewed spacecraft's return capsule landed and three astronauts emerged safely. A Pakistani astronaut was reportedly among the crew.",
+    "body": [
+     "China Science and Technology Network reported that the Shenzhou-23 crewed spacecraft's return capsule landed successfully and the three astronauts safely emerged from it. Yangguang Net reported that Zhang Zhiyuan, Li Jiaying and Muhammad Zeeshan Ali all exited the capsule smoothly.",
+     "The mission drew attention because a Pakistani astronaut took part in a mission to China's space station. Guangming Online ran a piece on how it inspired space dreams among Pakistani youth, and China Net reported that in a call with the ground, the crew praised China-Pakistan friendship in two languages.",
+     "Xinhua Net described the trip with the phrase \"a five-day round-trip space business trip.\" The Paper reported that Hong Kong Chief Executive John Lee congratulated China on the mission's success.",
+     "Follow-up announcements on the astronauts' health and experiment results are expected after the return. The specific mission duration and results should be confirmed through official announcements."
+    ]
    },
    "ja": {
-    "title": "神舟23号の帰還カプセル、30日未明に帰還予定…額済納の着陸場は準備完了",
-    "summary": "人民網と新浪財経は、有人宇宙船「神舟23号」の帰還カプセルが30日未明に帰還し、空中チームが準備を整えたと伝えた。",
-    "body": []
+    "title": "神舟23号の帰還カプセルが着陸 宇宙飛行士3人全員が無事に脱出",
+    "summary": "中国メディアは、神舟23号有人宇宙船の帰還カプセルが着陸し、宇宙飛行士3人が無事に出てきたと伝えた。搭乗者にはパキスタンの宇宙飛行士も含まれていたと報じられた。",
+    "body": [
+     "中国科技網は、神舟23号有人宇宙船の帰還カプセルが無事に着陸し、宇宙飛行士3人が安全にカプセルの外に出たと伝えた。央広網は、張志遠、李嘉穎、ムハンマド・ジーシャン・アリの3人が全員スムーズに脱出したと報じた。",
+     "今回のミッションは、パキスタンの宇宙飛行士が中国の宇宙ステーションのミッションに参加した点で注目された。光明網は、パキスタンの若者たちの宇宙への夢を刺激したとする記事を出し、中華網は、地上との通話で二つの言語を使って中パ友好をたたえたと伝えた。",
+     "新華網は、今回の日程を「5日間の往復の宇宙出張」という表現で紹介した。李家超・香港行政長官がミッションの成功を祝ったと澎湃新聞が伝えた。",
+     "帰還後の宇宙飛行士の健康状態や実験成果について、後続の発表が続くとみられる。具体的なミッション期間や成果は、公式発表で確認する必要がある。"
+    ]
    },
    "zh": {
-    "title": "神舟二十三号返回舱30日凌晨返回……额济纳着陆场准备就绪",
-    "summary": "人民网和新浪财经报道称,神舟二十三号载人飞船返回舱将于30日凌晨返回,空中搜救分队已准备就绪。",
-    "body": []
+    "title": "神舟二十三号返回舱着陆，3名航天员全部安全出舱",
+    "summary": "中国媒体报道，神舟二十三号载人飞船返回舱着陆，3名航天员安全出舱。报道称乘组中包括一名巴基斯坦航天员。",
+    "body": [
+     "中国科技网报道，神舟二十三号载人飞船返回舱成功着陆，3名航天员安全走出舱外。央广网报道，张志远、李嘉颖、穆罕默德·吉山·阿里均顺利出舱。",
+     "此次任务因有巴基斯坦航天员参与中国空间站任务而受到关注。光明网发文称这激发了巴基斯坦青少年的航天梦，中华网报道称他在与地面通话中以双语赞叹中巴友谊。",
+     "新华网用“五天往返的太空出差”来介绍此次行程。据澎湃新闻报道，香港特区行政长官李家超祝贺任务成功。",
+     "返回后航天员的健康状况和实验成果预计将有后续发布。具体任务时长和成果需以官方发布为准。"
+    ]
    }
   }
  },
  "country": "china",
- "last_updated": "2026-11-30T02:23:00+09:00"
+ "last_updated": "2026-11-30T11:18:00+09:00"
 }

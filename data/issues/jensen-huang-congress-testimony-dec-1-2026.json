@@ -1,0 +1,75 @@
+{
+ "first_seen": "2026-11-30T11:18:00+09:00",
+ "dates": [
+  "2026-11-30"
+ ],
+ "item": {
+  "id": "jensen-huang-congress-testimony-dec-1-2026",
+  "field": "tech",
+  "scores": [
+   9,
+   8,
+   9,
+   7
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "Jensen Huang testify Congress"
+   },
+   {
+    "p": "rd",
+    "q": "Jensen Huang Alice Huang Megaspeed"
+   }
+  ],
+  "source": {
+   "name": "CBS News 11/29",
+   "url": "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-jensen-huangs-testimony/"
+  },
+  "text": {
+   "ko": {
+    "title": "젠슨 황 엔비디아 CEO, 이번 주 의회 출석…중국 연루 의혹 질의 예정",
+    "summary": "엔비디아 젠슨 황 CEO가 중국 스파이로 의심받는 인물과의 관계 보도 속에 이번 주 의회에서 증언합니다. 여야 모두 국가안보 우려를 제기하고 있습니다.",
+    "body": [
+     "CBS뉴스에 따르면 젠슨 황 CEO는 이번 주 의회에서 증언할 예정입니다. 앞서 알자지라는 황 CEO가 하원 외교위·중국특위·정보위 등 3개 위원회에 12월 1일 출석하기로 했고, 비공개로 진행되며 속기록은 작성된다고 전했습니다. 의원들은 엔비디아 고객사인 싱가포르 메가스피드의 전 임원 앨리스 황과의 관계를 물을 예정입니다.",
+     "엔비디아는 황 CEO가 이 의혹으로 CEO직에서 물러났다고 발표한 바 있고, 황 CEO는 이사회가 허락하면 복귀하겠다는 뜻을 밝혔습니다. 복직 청원에는 일론 머스크 등 기술계 인사들이 지지했다고 알려졌습니다. AI 칩 대중 수출과 안보가 겹친 사안이라 주목받습니다.",
+     "공화당 브라이언 피츠패트릭 하원의원은 CBS 방송에서 황 CEO의 복직 경위와 보안 허가 보유 여부를 조사해야 한다고 말했습니다. CBS는 이번 증언을 두고 여야 모두에서 국가안보 우려가 나온다고 전했습니다. 로 카나 의원은 중국이 AI 칩을 어떻게 입수했는지 따져 묻겠다고 밝혔습니다.",
+     "청문회 이후 위원회가 어떤 후속 조치를 내놓는지, 엔비디아 이사회가 복귀 문제를 어떻게 정리하는지가 볼 점입니다. 비공개 진행이라 내용은 의원 발언이나 속기록 공개를 통해 알려질 수 있습니다."
+    ]
+   },
+   "en": {
+    "title": "Nvidia CEO Jensen Huang to Appear Before Congress This Week Over China Ties",
+    "summary": "Nvidia CEO Jensen Huang will testify before Congress this week amid reports about his ties to a person suspected of being a Chinese spy. Both parties have raised national security concerns.",
+    "body": [
+     "According to CBS News, CEO Jensen Huang is set to testify before Congress this week. Al Jazeera earlier reported that Huang will appear on December 1 before three House committees, including Foreign Affairs, the China Select Committee and Intelligence, in a closed session with a transcript to be kept. Lawmakers plan to ask about his relationship with Alice Huang, a former executive of Nvidia customer Megaspeed in Singapore.",
+     "Nvidia announced that Huang stepped down as CEO over the allegations, and Huang said he would return if the board allows. Tech figures including Elon Musk have reportedly backed a petition for his reinstatement. The matter draws attention because it combines AI chip exports to China with security.",
+     "Republican Rep. Brian Fitzpatrick said on CBS that the circumstances of Huang's reinstatement and whether he holds a security clearance should be investigated. CBS reported that concern over national security is coming from both parties over the testimony. Rep. Ro Khanna said he would press on how China obtained AI chips.",
+     "What to watch is what follow-up steps the committees take after the hearing and how Nvidia's board settles the question of his return. Because it is closed-door, details may emerge through lawmakers' remarks or the release of the transcript."
+    ]
+   },
+   "ja": {
+    "title": "エヌビディアのジェンセン・フアンCEO、今週議会に出席 中国との関係疑惑で質疑へ",
+    "summary": "エヌビディアのジェンセン・フアンCEOは、中国のスパイと疑われる人物との関係をめぐる報道のなか、今週議会で証言する。与野党双方が国家安全保障上の懸念を示している。",
+    "body": [
+     "CBSニュースによると、フアンCEOは今週議会で証言する予定だ。アルジャジーラは先に、フアンCEOが下院の外交委員会、中国特別委員会、情報委員会の3委員会に12月1日に出席する予定で、非公開で行われ、速記録は作成されると伝えた。議員らは、エヌビディアの顧客企業であるシンガポールのメガスピード社の元幹部、アリス・フアン氏との関係を尋ねる予定だ。",
+     "エヌビディアは、フアンCEOがこの疑惑でCEOを退いたと発表していたが、フアンCEOは取締役会が認めれば復帰する意向を示した。復職を求める請願には、イーロン・マスク氏らテック業界の人物が支持を表明したとされる。AI半導体の対中輸出と安全保障が重なる問題として注目されている。",
+     "共和党のブライアン・フィッツパトリック下院議員はCBSの番組で、フアンCEOの復職の経緯と、セキュリティクリアランスの保有の有無を調べるべきだと述べた。CBSは、今回の証言をめぐり与野党双方から国家安全保障上の懸念が出ていると伝えた。ロー・カンナ議員は、中国がどのようにAI半導体を入手したのかを問いただすと述べた。",
+     "聴聞会の後、委員会がどのような後続措置を打ち出すのか、エヌビディア取締役会が復帰問題をどう整理するのかが注目点だ。非公開で進められるため、内容は議員の発言や速記録の公開を通じて明らかになる可能性がある。"
+    ]
+   },
+   "zh": {
+    "title": "英伟达CEO黄仁勋本周出席国会，将被问及涉华疑云",
+    "summary": "在有报道称英伟达CEO黄仁勋与一名涉嫌为中国从事间谍活动的人员有关联之际，他本周将在国会作证。两党均提出国家安全担忧。",
+    "body": [
+     "据CBS新闻报道，黄仁勋本周将在国会作证。此前半岛电视台称，他将于12月1日出席众议院外交委员会、中国问题特别委员会、情报委员会三个委员会的会议，会议不公开举行，但会留有速记记录。议员们将询问他与英伟达客户、新加坡Megaspeed前高管艾丽斯·黄的关系。",
+     "英伟达曾宣布黄仁勋因此事辞去CEO职务，黄仁勋表示若董事会允许将回归。据称马斯克等科技界人士支持复职请愿。这一问题同时涉及AI芯片对华出口与安全，因而备受关注。",
+     "共和党众议员布赖恩·菲茨帕特里克在CBS节目中表示，应调查黄仁勋复职的经过及其是否持有安全许可。CBS称，此次作证在两党都引发国家安全担忧。议员罗·卡纳表示将追问中国是如何获得AI芯片的。",
+     "要关注听证会后委员会采取何种后续措施，以及英伟达董事会如何处理其复职问题。由于不公开进行，内容可能要靠议员发言或速记记录公开才能得知。"
+    ]
+   }
+  }
+ },
+ "country": "usa",
+ "last_updated": "2026-11-30T11:18:00+09:00"
+}

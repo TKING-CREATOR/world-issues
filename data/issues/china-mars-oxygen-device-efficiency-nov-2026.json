@@ -1,0 +1,55 @@
+{
+ "first_seen": "2026-11-30T11:18:00+09:00",
+ "dates": [
+  "2026-11-30"
+ ],
+ "item": {
+  "id": "china-mars-oxygen-device-efficiency-nov-2026",
+  "field": "tech",
+  "scores": [
+   6,
+   5,
+   7,
+   4
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "wb",
+    "q": "火星 制氧 装置"
+   },
+   {
+    "p": "wb",
+    "q": "中国 火星 氧气"
+   }
+  ],
+  "source": {
+   "name": "SCMP 11/29",
+   "url": "https://www.scmp.com/news/china/science/article/3376003/strategic-significance-chinese-device-breaks-efficiency-limit-making-oxygen-mars"
+  },
+  "text": {
+   "ko": {
+    "title": "중국 연구진, 화성 대기에서 산소 만드는 시제품 효율 한계 돌파",
+    "summary": "SCMP는 중국 과학자들이 화성의 얇고 독성 있는 대기를 호흡 가능한 공기와 로켓 연료로 바꾸려는 산소 생성 시제품을 만들었다고 전했습니다. 실험실 시험 결과가 효율 한계를 넘었다고 합니다.",
+    "body": []
+   },
+   "en": {
+    "title": "Chinese Researchers' Prototype for Making Oxygen From Mars Atmosphere Breaks Efficiency Limit",
+    "summary": "SCMP reported that Chinese scientists built an oxygen-generating prototype aimed at turning Mars's thin, toxic atmosphere into breathable air and rocket fuel. Lab test results reportedly exceeded the efficiency limit.",
+    "body": []
+   },
+   "ja": {
+    "title": "中国の研究チーム、火星の大気から酸素を作る試作機の効率限界を突破",
+    "summary": "SCMPは、中国の科学者らが、火星の薄く有毒な大気を呼吸可能な空気とロケット燃料に変えるための酸素生成の試作機を作ったと伝えた。実験室での試験結果は、効率の限界を超えたという。",
+    "body": []
+   },
+   "zh": {
+    "title": "中国科研团队火星大气制氧原型机效率突破极限",
+    "summary": "《南华早报》称，中国科学家研制出旨在把火星稀薄有毒的大气转化为可呼吸空气和火箭燃料的制氧原型机。据称实验室测试结果突破了效率极限。",
+    "body": []
+   }
+  }
+ },
+ "country": "china",
+ "last_updated": "2026-11-30T11:18:00+09:00"
+}

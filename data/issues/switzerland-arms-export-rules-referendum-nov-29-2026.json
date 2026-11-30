@@ -24,32 +24,52 @@
    }
   ],
   "source": {
-   "name": "BBC 11/29",
-   "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
+   "name": "Euronews 11/29",
+   "url": "https://www.euronews.com/2026/11/29/swiss-voters-set-to-ease-arms-export-rules-in-tightly-contested-referendum-polling-forecas"
   },
   "text": {
    "ko": {
-    "title": "스위스 국민투표, 무기 수출 규제 완화안 통과…36개 서방국에 전쟁 중에도 수출",
-    "summary": "스위스 유권자가 엄격한 무기 수출 규제를 완화하는 안을 통과시켰다. BBC는 반대 측이 중립성을 해친다고 경고했다고 전했다.",
-    "body": []
+    "title": "스위스 국민투표, 무기 수출 규제 완화 약 54% 찬성…36개국 자동 승인",
+    "summary": "스위스 유권자가 무기 수출 규제를 완화하는 안을 근소한 차이로 통과시켰다. 유로뉴스는 출구조사 기준 찬성이 약 54%라고 전했다.",
+    "body": [
+     "스위스는 11월 29일 국민투표에서 무기 수출 규제를 완화하는 안을 통과시켰습니다. 유로뉴스가 전한 출구조사 기준 찬성은 약 54%였습니다. 같은 날 연금 재원용 부가세 인상은 55% 반대로 부결되고, 불꽃놀이 판매 제한은 61% 찬성으로 가결됐습니다.",
+     "개정안에 따라 유럽 국가와 아르헨티나, 호주, 캐나다, 일본, 미국 등 36개 파트너국에는 분쟁 중이어도 무기 수출이 자동 승인됩니다. 정부는 국익이 위협받으면 막을 권한을 유지합니다. 스위스 무기 수출은 2025년 43% 늘어 약 10억 유로였고 대부분 독일행 탄약과 부품이었습니다.",
+     "중도·우파 정당은 독립과 안보에 필수적인 전문성을 국내에 유지하려면 필요하다고 주장했습니다. 좌파 정당과 약 20개 NGO는 스위스 무기가 간접적으로 내전에 쓰일 위험이 커지고 중립성이 훼손된다고 반대했습니다.",
+     "의회는 지난해 우크라이나 전쟁 이후 이미 규제를 일부 풀었습니다. 시행 시기와 실제 수출 승인 실적이 앞으로 볼 점이며, 이번 기사에서 확인하지 못한 세부는 쓰지 않았습니다."
+    ]
    },
    "en": {
-    "title": "Swiss referendum passes easing of arms export rules, allowing exports to 36 Western countries even in wartime",
-    "summary": "Swiss voters approved a measure to ease strict arms export rules. The BBC reported that opponents warned it undermines neutrality.",
-    "body": []
+    "title": "Swiss Referendum: About 54% Back Easing Arms Export Rules, With Automatic Approval for 36 Countries",
+    "summary": "Swiss voters narrowly passed a measure to ease arms export rules. Euronews reported that exit polls showed about 54% in favor.",
+    "body": [
+     "Switzerland passed a measure easing arms export rules in a referendum on November 29. Exit polls reported by Euronews showed about 54% in favor. The same day, a VAT increase to fund pensions was rejected with 55% against, and a restriction on fireworks sales passed with 61% in favor.",
+     "Under the revision, arms exports are automatically approved to 36 partner countries, including European countries, Argentina, Australia, Canada, Japan and the United States, even when they are in conflict. The government retains the power to block exports if national interests are threatened. Swiss arms exports rose 43% in 2025 to about 1 billion euros, mostly ammunition and parts bound for Germany.",
+     "Center and right parties argued it is needed to keep expertise essential for independence and security at home. Left parties and about 20 NGOs opposed it, saying it raises the risk that Swiss weapons are used indirectly in civil wars and undermines neutrality.",
+     "Parliament already loosened some rules last year after the war in Ukraine. The implementation timing and actual export approvals are what to watch; details not confirmed in this article have been left out."
+    ]
    },
    "ja": {
-    "title": "スイス国民投票、武器輸出規制の緩和案が可決…36の西側諸国へ戦時中も輸出可能に",
-    "summary": "スイスの有権者は、厳格な武器輸出規制を緩和する案を可決した。BBCは、反対派が中立性を損なうと警告したと伝えた。",
-    "body": []
+    "title": "スイス国民投票、武器輸出規制の緩和に約54%が賛成 36カ国は自動承認",
+    "summary": "スイスの有権者は、武器輸出規制を緩和する案を僅差で可決した。ユーロニュースは、出口調査で賛成が約54%だったと伝えた。",
+    "body": [
+     "スイスは11月29日の国民投票で、武器輸出規制を緩和する案を可決した。ユーロニュースが伝えた出口調査では、賛成は約54%だった。同日、年金財源のための付加価値税の引き上げは55%の反対で否決され、花火の販売制限は61%の賛成で可決された。",
+     "改正案により、欧州諸国とアルゼンチン、オーストラリア、カナダ、日本、米国など36のパートナー国には、紛争中であっても武器輸出が自動的に承認される。政府は、国益が脅かされる場合に阻止する権限を維持する。スイスの武器輸出は2025年に43%増えて約10億ユーロとなり、大半はドイツ向けの弾薬と部品だった。",
+     "中道・右派政党は、独立と安全保障に不可欠な専門性を国内に維持するために必要だと主張した。左派政党と約20のNGOは、スイスの武器が間接的に内戦に使われる危険が高まり、中立性が損なわれるとして反対した。",
+     "議会は昨年、ウクライナ戦争を受けてすでに規制を一部緩和している。施行の時期と実際の輸出承認の実績が今後の注目点で、今回の記事で確認できなかった詳細は書いていない。"
+    ]
    },
    "zh": {
-    "title": "瑞士公投通过放宽武器出口规定……战时也可向36个西方国家出口",
-    "summary": "瑞士选民通过了放宽严格武器出口规定的提案。BBC报道称,反对方警告称这会损害中立性。",
-    "body": []
+    "title": "瑞士公投约54%赞成放宽武器出口限制，36国自动获批",
+    "summary": "瑞士选民以微弱优势通过了放宽武器出口限制的方案。欧洲新闻台称，据出口民调，赞成约为54%。",
+    "body": [
+     "瑞士11月29日公投通过了放宽武器出口限制的方案。据欧洲新闻台报道的出口民调，赞成约为54%。同日，为养老金筹资而提高增值税的方案以55%反对被否决，限制销售烟花的方案以61%赞成通过。",
+     "根据修正案，对欧洲国家以及阿根廷、澳大利亚、加拿大、日本、美国等36个伙伴国，即使处于冲突中，武器出口也自动获批。政府保留在国家利益受威胁时予以阻止的权力。瑞士武器出口2025年增长43%，约10亿欧元，大部分是运往德国的弹药和零部件。",
+     "中间派和右翼政党主张，为在国内保持对独立和安全至关重要的专业能力，这是必要的。左翼政党和约20个非政府组织反对，称瑞士武器间接用于内战的风险增大，中立性也会受损。",
+     "议会去年在乌克兰战争后已经部分放宽了限制。实施时间和实际出口审批情况是接下来的看点，本文未确认的细节没有写入。"
+    ]
    }
   }
  },
  "country": "world",
- "last_updated": "2026-11-30T02:23:00+09:00"
+ "last_updated": "2026-11-30T11:18:00+09:00"
 }

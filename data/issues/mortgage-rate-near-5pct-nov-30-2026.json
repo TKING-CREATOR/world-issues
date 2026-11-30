@@ -1,0 +1,55 @@
+{
+ "first_seen": "2026-11-30T11:18:00+09:00",
+ "dates": [
+  "2026-11-30"
+ ],
+ "item": {
+  "id": "mortgage-rate-near-5pct-nov-30-2026",
+  "field": "tech",
+  "scores": [
+   7,
+   8,
+   8,
+   6
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "naver",
+    "q": "주담대 금리 5%"
+   },
+   {
+    "p": "th",
+    "q": "주담대 금리"
+   }
+  ],
+  "source": {
+   "name": "매일경제 11/30",
+   "url": "https://www.mk.co.kr/news/economy/12221454"
+  },
+  "text": {
+   "ko": {
+    "title": "주담대 평균금리 4.98% 6개월째 상승…기준금리 3.25%, 추가 인상 가능성",
+    "summary": "한국은행이 기준금리를 올리면서 주택담보대출 이자 부담이 커질 전망입니다. 주담대 평균금리는 4.98%로 6개월째 오르고 있고 추가 긴축 가능성도 거론됩니다.",
+    "body": []
+   },
+   "en": {
+    "title": "Average Mortgage Rate Hits 4.98%, Up for Sixth Month; Base Rate 3.25% With More Hikes Possible",
+    "summary": "With the Bank of Korea raising its base rate, interest burdens on mortgages are expected to grow. The average mortgage rate has risen for six straight months to 4.98%, and further tightening is being discussed.",
+    "body": []
+   },
+   "ja": {
+    "title": "住宅ローン平均金利4.98%、6カ月連続上昇 政策金利3.25%で追加引き上げの可能性",
+    "summary": "韓国銀行が政策金利を引き上げたことで、住宅担保ローンの利払い負担が増える見通しだ。住宅ローンの平均金利は4.98%で6カ月連続の上昇となり、追加の引き締めの可能性も取り沙汰されている。",
+    "body": []
+   },
+   "zh": {
+    "title": "房贷平均利率4.98%连续6个月上升，基准利率3.25%，或进一步加息",
+    "summary": "韩国央行上调基准利率，房贷利息负担预计加重。房贷平均利率为4.98%，已连续6个月上升，也有人提到可能进一步收紧。",
+    "body": []
+   }
+  }
+ },
+ "country": "korea",
+ "last_updated": "2026-11-30T11:18:00+09:00"
+}

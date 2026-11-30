@@ -1,0 +1,75 @@
+{
+ "first_seen": "2026-11-30T11:18:00+09:00",
+ "dates": [
+  "2026-11-30"
+ ],
+ "item": {
+  "id": "thanksgiving-return-travel-wind-alerts-nov-29-2026",
+  "field": "incidents",
+  "scores": [
+   8,
+   6,
+   9,
+   4
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "Thanksgiving travel delays wind"
+   },
+   {
+    "p": "rd",
+    "q": "Thanksgiving travel weather"
+   }
+  ],
+  "source": {
+   "name": "CBS News 11/29",
+   "url": "https://www.cbsnews.com/news/post-thanksgiving-travel-weather-wind-alerts/"
+  },
+  "text": {
+   "ko": {
+    "title": "추수감사절 귀경 막바지, 6300만 명 강풍 경보…항공편 1600편 지연",
+    "summary": "추수감사절 귀경이 몰린 일요일 6300만 명 넘게 기상 경보 영향권에 들었습니다. 월요일 아침에는 1600편 넘는 항공편이 지연됐습니다.",
+    "body": [
+     "CBS뉴스에 따르면 일요일 미국 전역에서 6300만 명 넘게 기상 경보 영향권에 들었습니다. 기상청은 태평양 북서부에서 걸프 연안까지 12개 넘는 주에 돌풍 주의보를 내렸고, 최대 돌풍은 시속 45마일로 예상됐습니다.",
+     "일요일은 TSA가 항공 승객 약 300만 명으로 가장 붐비는 날로 전망한 날입니다. TSA는 11월 24~30일 약 1760만 명을 예상했고, 암트랙도 추수감사절 기간 최다 승객을 예상했습니다.",
+     "월요일 아침 1600편 넘는 항공편이 지연됐습니다. 기상청은 고차량 운전이 특히 어려울 수 있다고 경고했습니다.",
+     "월요일에는 동부에 돌풍이 퍼지고 남동부에 비와 뇌우가 예상됩니다. 북가주와 오리건 남서부는 이번 주 내내 폭우, 홍수, 산지 눈이 이어질 전망입니다."
+    ]
+   },
+   "en": {
+    "title": "Thanksgiving Return Travel Peaks: 63 Million Under Wind Alerts, 1,600 Flights Delayed",
+    "summary": "On Sunday, the peak of Thanksgiving return travel, more than 63 million people were under weather alerts. More than 1,600 flights were delayed Monday morning.",
+    "body": [
+     "According to CBS News, more than 63 million people across the U.S. were under weather alerts on Sunday. The National Weather Service issued wind advisories for more than a dozen states from the Pacific Northwest to the Gulf Coast, with gusts of up to 45 mph expected.",
+     "Sunday was projected by the TSA to be the busiest day, with about 3 million air passengers. The TSA expected about 17.6 million from November 24 to 30, and Amtrak also expected its highest passenger count for the Thanksgiving period.",
+     "More than 1,600 flights were delayed Monday morning. The weather service warned that driving high-profile vehicles could be especially difficult.",
+     "On Monday, gusts are expected to spread across the East, with rain and thunderstorms in the Southeast. Northern California and southwestern Oregon are forecast to see heavy rain, flooding and mountain snow throughout the week."
+    ]
+   },
+   "ja": {
+    "title": "感謝祭のUターンラッシュ終盤、6300万人に強風警報 航空便1600便が遅延",
+    "summary": "感謝祭のUターンが集中した日曜日、6300万人以上が気象警報の対象となった。月曜朝には1600便以上の航空便が遅延した。",
+    "body": [
+     "CBSニュースによると、日曜日には米国全土で6300万人以上が気象警報の対象となった。気象局は、太平洋岸北西部からメキシコ湾岸まで12州以上に突風注意報を出し、最大瞬間風速は時速45マイルと予想された。",
+     "日曜日は、TSAが航空旅客約300万人と最も混雑すると見込んでいた日だ。TSAは11月24~30日に約1760万人を予想し、アムトラックも感謝祭期間として最多の乗客を見込んでいた。",
+     "月曜朝には1600便以上の航空便が遅延した。気象局は、車高の高い車両の運転は特に難しくなる可能性があると警告した。",
+     "月曜日は東部で突風が広がり、南東部で雨と雷雨が予想される。北カリフォルニアとオレゴン州南西部は、今週いっぱい大雨、洪水、山地の雪が続く見通しだ。"
+    ]
+   },
+   "zh": {
+    "title": "感恩节返程高峰收尾，6300万人受大风预警影响，1600余个航班延误",
+    "summary": "感恩节返程集中的周日，超过6300万人处在气象预警范围内。周一早晨有1600多个航班延误。",
+    "body": [
+     "据CBS新闻报道，周日美国各地有超过6300万人处于气象预警影响范围。气象局向从太平洋西北部到墨西哥湾沿岸的十几个州发布阵风提示，最大阵风预计时速45英里。",
+     "周日是运输安全管理局（TSA）预测航空旅客约300万人的最繁忙一天。TSA预计11月24至30日约有1760万人次，美国铁路公司（Amtrak）也预计感恩节期间客流创纪录。",
+     "周一早晨有1600多个航班延误。气象局警告，驾驶高车身车辆可能尤其困难。",
+     "周一东部将出现阵风，东南部预计有降雨和雷暴。北加州和俄勒冈西南部本周将持续暴雨、洪水和山区降雪。"
+    ]
+   }
+  }
+ },
+ "country": "usa",
+ "last_updated": "2026-11-30T11:18:00+09:00"
+}

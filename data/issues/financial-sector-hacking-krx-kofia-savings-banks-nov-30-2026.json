@@ -1,0 +1,55 @@
+{
+ "first_seen": "2026-11-30T11:18:00+09:00",
+ "dates": [
+  "2026-11-30"
+ ],
+ "item": {
+  "id": "financial-sector-hacking-krx-kofia-savings-banks-nov-30-2026",
+  "field": "tech",
+  "scores": [
+   8,
+   8,
+   10,
+   7
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "naver",
+    "q": "금융권 해킹 한국거래소"
+   },
+   {
+    "p": "th",
+    "q": "금융권 해킹"
+   }
+  ],
+  "source": {
+   "name": "연합뉴스 11/30",
+   "url": "https://www.yna.co.kr/view/AKR20261130045653008"
+  },
+  "text": {
+   "ko": {
+    "title": "한국거래소 138명 정보 유출·금투협 해킹 시도…저축은행 해외 IP 차단",
+    "summary": "한국거래소 상장공시시스템에 악성코드가 삽입돼 138명의 개인정보가 유출됐다고 연합뉴스가 전했습니다. 금융투자협회도 해킹 시도가 확인됐고, 저축은행업권은 해외 IP 인터넷뱅킹 접속을 막았다고 매일경제가 보도했습니다.",
+    "body": []
+   },
+   "en": {
+    "title": "Korea Exchange Data of 138 People Leaked, Financial Investment Association Hack Attempted; Savings Banks Block Overseas IPs",
+    "summary": "Yonhap reported that malware was planted in the Korea Exchange's listing disclosure system, leaking personal information of 138 people. A hacking attempt on the Korea Financial Investment Association was also confirmed, and Maeil Business Newspaper reported that the savings bank sector blocked internet banking access from overseas IPs.",
+    "body": []
+   },
+   "ja": {
+    "title": "韓国取引所で138人分の情報流出、金融投資協会にハッキング未遂 貯蓄銀行は海外IPを遮断",
+    "summary": "韓国取引所の上場公示システムにマルウェアが仕込まれ、138人の個人情報が流出したと聯合ニュースが伝えた。金融投資協会でもハッキング未遂が確認され、貯蓄銀行業界は海外IPからのインターネットバンキング接続を遮断したと毎日経済が報じた。",
+    "body": []
+   },
+   "zh": {
+    "title": "韩国交易所138人信息泄露，金融投资协会遭黑客攻击企图，储蓄银行封堵海外IP",
+    "summary": "据韩联社报道，韩国交易所上市公示系统被植入恶意代码，138人的个人信息泄露。金融投资协会也确认遭到黑客攻击企图，《每日经济》报道称储蓄银行业界已封堵海外IP的网银访问。",
+    "body": []
+   }
+  }
+ },
+ "country": "korea",
+ "last_updated": "2026-11-30T11:18:00+09:00"
+}

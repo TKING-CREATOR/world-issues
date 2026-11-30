@@ -1,0 +1,75 @@
+{
+ "first_seen": "2026-11-30T11:18:00+09:00",
+ "dates": [
+  "2026-11-30"
+ ],
+ "item": {
+  "id": "food-price-hikes-4144-items-2027-teikoku",
+  "field": "tech",
+  "scores": [
+   8,
+   8,
+   9,
+   7
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "値上げ 飲食料品 2027"
+   },
+   {
+    "p": "tt",
+    "q": "値上げ 春"
+   }
+  ],
+  "source": {
+   "name": "Yahoo!ニュース(帝国データバンク) 11/30",
+   "url": "https://news.yahoo.co.jp/articles/5c2c1ceffd668e28b2aa87e09c51f2ae3fbb24fa"
+  },
+  "text": {
+   "ko": {
+    "title": "식음료 값 인상 내년 봄까지 이어져…2027년 4월분까지 4144품목",
+    "summary": "주요 식품업체 195개 사의 2027년 값 인상이 4월분까지 4144품목으로 확인됐습니다. 전년 같은 시기 전망의 약 4배 속도입니다.",
+    "body": [
+     "제국데이터뱅크 조사에 따르면 주요 식품업체 195개 사의 2027년 식음료 값 인상은 4월분까지 판명된 것만 4144품목입니다. 전년 같은 시기 전망(1044품목)의 약 4배 속도입니다. 2026년 연간 누계는 2만 368품목으로 전년(2만 609품목)보다 1.2% 줄었고, 평균 인상률은 13%였습니다.",
+     "2027년 분을 분야별로 보면 가공식품 1354품목, 빵 1010품목, 주류·음료 734품목, 조미료 636품목 순입니다. 월 1000품목을 넘는 인상이 봄까지 일상화할 가능성이 지적됐습니다.",
+     "요인으로는 원재료 가격 상승이 93.9%로 가장 많고, 에너지 76.4%, 물류비 70.7%, 포장·자재 70.2%, 인건비 50.6%가 뒤를 이었습니다. 이번 기사에서 소비자 반응은 확인하지 못했습니다.",
+     "2026년 12월 인상은 167품목(전년 12월 대비 23.0% 감소), 평균 인상률 11%입니다. 봄까지 월별 품목 수가 어떻게 움직이는지 지켜볼 만합니다."
+    ]
+   },
+   "en": {
+    "title": "Food and Beverage Price Hikes to Continue Into Next Spring: 4,144 Items Through April 2027",
+    "summary": "Price increases by 195 major food companies in 2027 have been confirmed for 4,144 items through April. That is roughly four times the pace projected at the same point last year.",
+    "body": [
+     "According to Teikoku Databank, price hikes in 2027 by 195 major food companies confirmed so far through April total 4,144 items. That is about four times the pace forecast at the same time last year (1,044 items). The 2026 full-year total came to 20,368 items, down 1.2% from the previous year (20,609 items), with an average increase of 13%.",
+     "By category for 2027, processed foods account for 1,354 items, bread 1,010, alcoholic and other beverages 734, and seasonings 636. The report noted the possibility that hikes of more than 1,000 items a month could become routine through spring.",
+     "Rising raw material prices were the top factor at 93.9%, followed by energy at 76.4%, logistics costs at 70.7%, packaging and materials at 70.2% and labor costs at 50.6%. Consumer reactions were not confirmed in this article.",
+     "December 2026 hikes total 167 items (down 23.0% from last December) with an average increase of 11%. It will be worth watching how monthly item counts move through spring."
+    ]
+   },
+   "ja": {
+    "title": "飲食料品の値上げ、来春まで続く 2027年4月分まで4144品目",
+    "summary": "主要食品メーカー195社の2027年の値上げは、4月分までで4144品目と判明した。前年の同時期の見通しの約4倍のペースとなる。",
+    "body": [
+     "帝国データバンクの調査によると、主要食品メーカー195社の2027年の飲食料品の値上げは、4月分までに判明しただけで4144品目に上る。前年の同時期の見通し(1044品目)の約4倍のペースだ。2026年の年間累計は2万368品目で、前年(2万609品目)より1.2%減り、平均値上げ率は13%だった。",
+     "2027年分を分野別に見ると、加工食品が1354品目、パンが1010品目、酒類・飲料が734品目、調味料が636品目の順。月に1000品目を超える値上げが春まで常態化する可能性が指摘された。",
+     "要因としては、原材料高が93.9%で最も多く、エネルギー76.4%、物流費70.7%、包装・資材70.2%、人件費50.6%が続いた。今回の記事では消費者の反応は確認できなかった。",
+     "2026年12月の値上げは167品目(前年12月比23.0%減)、平均値上げ率は11%だ。春にかけて月別の品目数がどう動くか注目される。"
+    ]
+   },
+   "zh": {
+    "title": "食品饮料涨价延续到明年春天，截至2027年4月已达4144个品项",
+    "summary": "主要食品企业195家公司2027年的涨价，截至4月已确认4144个品项。速度约为去年同期预测的4倍。",
+    "body": [
+     "据帝国数据银行调查，主要食品企业195家公司2027年的食品饮料涨价，仅截至4月已确认的就有4144个品项，速度约为去年同期预测（1044个品项）的4倍。2026年全年累计为2万368个品项，比上年（2万609个品项）减少1.2%，平均涨幅为13%。",
+     "按2027年的类别看，依次为加工食品1354个品项、面包1010个品项、酒类饮料734个品项、调味料636个品项。有分析指出，每月超过1000个品项的涨价可能在春天之前成为常态。",
+     "涨价因素中，原材料价格上涨占93.9%，居首，其后为能源76.4%、物流费70.7%、包装材料70.2%、人工费50.6%。本次报道中未确认消费者的反应。",
+     "2026年12月涨价为167个品项（比上年12月减少23.0%），平均涨幅为11%。到春天为止各月品项数如何变化，值得关注。"
+    ]
+   }
+  }
+ },
+ "country": "japan",
+ "last_updated": "2026-11-30T11:18:00+09:00"
+}
