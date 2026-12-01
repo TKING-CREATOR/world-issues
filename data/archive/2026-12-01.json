@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:53:00+09:00",
+ "updated": "2026-12-01T18:39:00+09:00",
  "countries": {
   "korea": {
    "items": [
@@ -946,6 +946,73 @@
        "body": []
       }
      }
+    },
+    {
+     "id": "canada-ai-enabled-cyberattack-government-dec-1-2026",
+     "field": "tech",
+     "scores": [
+      7,
+      7,
+      9,
+      6
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "Canada AI cyberattack"
+      },
+      {
+       "p": "rd",
+       "q": "Canada government AI-enabled cyberattack"
+      }
+     ],
+     "source": {
+      "name": "Euronews 12/1",
+      "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack"
+     },
+     "text": {
+      "ko": {
+       "title": "캐나다 정부 “AI 활용 사이버공격 받았다”…일부 온라인 서비스 중단 가능",
+       "summary": "캐나다 정부가 최근 몇 주 동안 AI 도구를 이용해 보안 취약점을 찾아 악용한 무단 네트워크 활동을 탐지했다고 12월 1일 밝혔다. 일부 공공 웹사이트와 서비스가 일시 중단될 수 있다.",
+       "body": [
+        "캐나다 정부는 12월 1일 최근 몇 주 동안 AI 기반 도구로 보안 취약점을 찾아 악용하는 무단 네트워크 활동을 탐지했다고 밝혔습니다. 이 때문에 일부 공공 웹사이트와 서비스가 일시적으로 중단될 수 있다고 경고했습니다.",
+        "Euronews는 이번 일이 공공기관을 겨냥한 세 번째 대형 AI 보조 사이버공격이라고 짚었으며, 영국 연금·복지 부처와 EU 집행위원회도 피해를 본 것으로 전했습니다. 유출된 정보의 규모는 공개되지 않았습니다.",
+        "캐나다 사이버안보센터는 “AI는 위협 행위자가 취약점을 더 빨리 찾아 쓰게 해 조직이 대응할 시간을 줄인다”고 밝혔습니다. 영국의 앤디 버넘 총리는 최첨단 AI 모델이 예상보다 빠르게 발전하고 있다며 국제 협력을 촉구했고, EU 컴퓨터긴급대응팀(CERT-EU)은 공개된 AI 도구가 공격을 가속할 수 있다고 경고했습니다.",
+        "피해를 본 부처와 공격 주체는 아직 특정되지 않았습니다. 정보가 침해된 개인과 기관에는 해당 부처가 통지할 예정이며, 서비스 중단 범위와 조사 결과가 이어서 볼 점입니다."
+       ]
+      },
+      "en": {
+       "title": "Canadian Government Says It Was Hit by \"AI-Enabled\" Cyberattack; Some Online Services May Go Offline",
+       "summary": "On December 1, Canada said it detected unauthorized network activity over recent weeks that used AI-enabled tools to find and exploit security vulnerabilities. Some public websites and services may be temporarily taken offline.",
+       "body": [
+        "On December 1, the Canadian government said it had detected, over the past several weeks, unauthorized network activity using AI-enabled tools to find and exploit security vulnerabilities. It warned that some public websites and services may go temporarily offline.",
+        "Euronews described it as the third major AI-assisted cyberattack on public institutions, and reported that the UK welfare and pensions department and the European Commission were also affected. No figures on stolen data have been disclosed.",
+        "Canada's Centre for Cyber Security said AI \"helps threat actors find and use [vulnerabilities] more quickly, giving organizations less time to respond.\" UK Prime Minister Andy Burnham said frontier AI models are advancing faster than expected and called for international cooperation, while CERT-EU cautioned that publicly available AI tools could accelerate attacks.",
+        "The affected departments and the attackers have not been identified. Departments will notify individuals and organizations if their information was compromised; the scope of service outages and the investigation findings are the next things to watch."
+       ]
+      },
+      "ja": {
+       "title": "カナダ政府「AIを使ったサイバー攻撃を受けた」、一部オンラインサービス停止の可能性",
+       "summary": "カナダ政府は12月1日、ここ数週間、AIツールで脆弱性を探して悪用する不正なネットワーク活動を検知したと発表した。一部の公的ウェブサイトやサービスが一時停止する可能性がある。",
+       "body": [
+        "カナダ政府は12月1日、数週間にわたり、AIを活用したツールでセキュリティ上の脆弱性を探し悪用する不正なネットワーク活動を検知したと発表しました。一部の公的ウェブサイトやサービスが一時的に停止する可能性があるとしています。",
+        "Euronewsは、公的機関を狙ったAI支援の大規模サイバー攻撃としては3件目だと指摘し、英国の福祉・年金担当省庁や欧州委員会も被害を受けたと伝えています。流出した情報の規模は公表されていません。",
+        "カナダ・サイバーセキュリティセンターは「AIは攻撃者が脆弱性をより速く見つけて悪用することを可能にし、組織の対応時間を短くする」と説明しました。英国のアンディ・バーナム首相は、最先端のAIモデルが想定より速く進歩しているとして国際協力を呼びかけ、EUのCERT-EUは、公開されたAIツールが攻撃を加速させうると警告しました。",
+        "被害を受けた省庁や攻撃者は特定されていません。情報が侵害された個人や組織には各省庁が通知する予定で、サービス停止の範囲や調査結果が今後の焦点です。"
+       ]
+      },
+      "zh": {
+       "title": "加拿大政府称遭“AI赋能”网络攻击，部分在线服务或暂停",
+       "summary": "加拿大政府12月1日表示，数周来检测到利用AI工具查找并利用安全漏洞的未经授权网络活动，部分公共网站和服务可能暂时下线。",
+       "body": [
+        "加拿大政府12月1日表示，在过去数周内检测到有人利用AI工具查找并利用安全漏洞的未经授权网络活动，并警告部分公共网站和服务可能暂时下线。",
+        "Euronews指出，这是针对公共机构的第三起重大AI辅助网络攻击，英国负责福利与养老金的部门和欧盟委员会也受到影响。目前未公布被窃取数据的规模。",
+        "加拿大网络安全中心称，AI“帮助威胁行为者更快地发现并利用漏洞，使机构的应对时间更短”。英国首相安迪·伯纳姆表示前沿AI模型的发展快于预期，并呼吁开展国际合作；欧盟计算机应急响应小组（CERT-EU）则警告称，公开可用的AI工具可能加速攻击。",
+        "受影响的部门和攻击者尚未确认。若信息遭到泄露，相关部门将通知个人和机构；服务中断的范围和调查结果是接下来的关注点。"
+       ]
+      }
+     }
     }
    ],
    "cut": []
@@ -1684,6 +1751,73 @@
        ]
       }
      }
+    },
+    {
+     "id": "shodo-unesco-intangible-heritage-dec-1-2026",
+     "field": "culture",
+     "scores": [
+      7,
+      5,
+      9,
+      6
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "書道 無形文化遺産"
+      },
+      {
+       "p": "x",
+       "q": "書道 ユネスコ"
+      }
+     ],
+     "source": {
+      "name": "Yahoo!ニュース 12/1",
+      "url": "https://news.yahoo.co.jp/pickup/6604701"
+     },
+     "text": {
+      "ko": {
+       "title": "일본 서예 ‘쇼도’, 유네스코 무형문화유산 등재 결정…일본 24번째",
+       "summary": "12월 1일 일본의 서예 ‘쇼도(書道)’가 유네스코 무형문화유산으로 등재되기로 결정됐다고 NHK와 야후 재팬 등이 전했다. 일본의 무형문화유산으로는 24번째다.",
+       "body": [
+        "12월 1일 유네스코 무형문화유산 등재가 결정된 일본의 ‘쇼도(書道)’는 한자와 가나를 붓으로 쓰는 일본의 전통 서예입니다. 일본 매체들은 일본에서 24번째 등재라고 전했습니다.",
+        "쇼도는 앞서 유네스코 평가기구가 등재를 권고한 바 있어 결정이 예상돼 왔습니다. 일본 매체들은 와식(和食)과 전통 주조 기술에 이은 등재라고 보도했습니다.",
+        "‘서(書)의 도시 만들기’를 추진해 온 후쿠이현 에치젠시의 시장은 ‘마음을 기르는 문화’라며 등재를 반기고, 이를 문화 발전의 계기로 삼겠다는 취지로 말했다고 전해졌습니다.",
+        "이번 결정은 같은 날 중국의 ‘중국 요리’ 등재가 결정된 정부간위원회 회기에서 나왔습니다. 일본 정부와 지자체가 이후 어떤 보존·홍보 사업을 내놓는지가 관심사입니다."
+       ]
+      },
+      "en": {
+       "title": "Japan's Calligraphy \"Shodo\" Added to UNESCO Intangible Cultural Heritage List — Japan's 24th Item",
+       "summary": "Japanese media including NHK and Yahoo! Japan reported on December 1 that shodo, Japanese calligraphy, has been inscribed on UNESCO's Intangible Cultural Heritage list. It is Japan's 24th item.",
+       "body": [
+        "On December 1, UNESCO decided to inscribe shodo, the traditional Japanese art of writing kanji and kana with a brush, on its Intangible Cultural Heritage list. Japanese media described it as Japan's 24th item.",
+        "A UNESCO evaluation body had earlier recommended the inscription, so the decision was widely expected. Japanese outlets noted it follows washoku and traditional sake brewing.",
+        "The mayor of Echizen, Fukui Prefecture, which has promoted a \"calligraphy town\" initiative, welcomed the decision as a \"culture that nurtures the heart,\" and said the city sees it as a chance to further develop its culture, according to reports.",
+        "The decision came at the same intergovernmental committee session where Chinese cuisine was also inscribed. What preservation and promotion programs the Japanese government and local authorities announce next is worth watching."
+       ]
+      },
+      "ja": {
+       "title": "「書道」がユネスコ無形文化遺産に登録決定、日本で24件目",
+       "summary": "NHKやYahoo!ニュースなどは12月1日、日本の「書道」がユネスコの無形文化遺産に登録されることが決まったと伝えた。日本の無形文化遺産としては24件目となる。",
+       "body": [
+        "12月1日、日本の「書道」がユネスコの無形文化遺産に登録されることが決まりました。漢字とかなを筆で書く日本の伝統的な書の文化で、国内の登録としては24件目と報じられています。",
+        "書道は、ユネスコの評価機関が先に登録を勧告しており、決定が見込まれていました。報道では「和食」「伝統的酒造り」に続く登録とされています。",
+        "「書のまちづくり」を進める福井県越前市の市長は「心育む文化」だとして登録を喜び、文化発展の契機にしたい考えを示したと伝えられています。",
+        "今回の決定は、中国の「中華料理」も登録された政府間委員会の会期中に出されました。今後、国や自治体がどのような保護・発信事業を打ち出すかが注目されます。"
+       ]
+      },
+      "zh": {
+       "title": "日本“书道”获准列入联合国教科文组织非遗名录，为日本第24项",
+       "summary": "NHK、雅虎日本等媒体12月1日报道，日本“书道”被决定列入联合国教科文组织非物质文化遗产名录，这是日本的第24项非遗。",
+       "body": [
+        "12月1日，日本的“书道”被决定列入联合国教科文组织非物质文化遗产名录。书道是以毛笔书写汉字和假名的日本传统书法文化，日本媒体称其为日本第24项非遗。",
+        "此前联合国教科文组织的评审机构已建议列入书道，因此这一结果在预料之中。日媒指出，这是继“和食”和“传统酿酒技艺”之后的又一项列入。",
+        "一直推进“书之城”建设的福井县越前市市长表示欢迎，称其为“滋养心灵的文化”，并表示希望以此为契机推动文化发展，据报道。",
+        "这一决定是在中国“中餐”也获准列入的同一届政府间委员会会议上作出的。日本政府和地方政府接下来会推出哪些保护与宣传举措，值得关注。"
+       ]
+      }
+     }
     }
    ],
    "cut": []
@@ -2056,6 +2190,73 @@
        "title": "中国“海豚皮”螺旋桨涂层使超大型油轮燃油消耗降低2.6%",
        "summary": "《南华早报》报道称,中国研究团队研发出全球首款“海豚皮”螺旋桨涂层,在大型油轮上进行了两年多的试验,燃油消耗降低了2.6%。",
        "body": []
+      }
+     }
+    },
+    {
+     "id": "chinese-cuisine-unesco-intangible-heritage-dec-1-2026",
+     "field": "culture",
+     "scores": [
+      8,
+      7,
+      9,
+      6
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "wb",
+       "q": "中餐 申遗成功"
+      },
+      {
+       "p": "wb",
+       "q": "中餐 非遗"
+      }
+     ],
+     "source": {
+      "name": "Xinhua 12/1",
+      "url": "https://english.news.cn/20261201/086d716ca46f42c5a42221b2dabfaa50/c.html"
+     },
+     "text": {
+      "ko": {
+       "title": "‘중국 요리’ 유네스코 무형문화유산 등재…중국 항목 46개로 늘어",
+       "summary": "12월 1일 샤먼에서 열린 유네스코 무형문화유산 정부간위원회 제21차 회기에서 ‘중국 요리’가 대표목록에 올랐다고 신화통신 등이 전했다. 중국의 유네스코 무형유산 관련 항목은 모두 46개가 됐다.",
+       "body": [
+        "12월 1일 중국 샤먼에서 열린 유네스코 무형문화유산 보호 정부간위원회 제21차 회기에서 ‘중국 요리: 음식의 조리와 향유에 관한 중국인의 지식과 실천’이 인류무형문화유산 대표목록에 올랐다고 신화통신이 전했습니다.",
+        "글로벌타임스는 이로써 중국의 유네스코 무형유산 항목(대표목록과 모범 보호 사례 등록부 포함)이 46개로 세계 최다가 됐다고 보도했습니다. 같은 회기에는 일본의 서예 ‘쇼도’ 등도 등재 대상으로 올랐습니다.",
+        "매체들은 이번 등재가 특정 요리나 조리법이 아니라 식재료를 고르고 가공하고 조합해 조리하고 함께 즐기는 전체 체계를 기린 것이라고 설명했습니다.",
+        "중국 정부와 지방정부가 등재를 계기로 어떤 보호·홍보 계획을 내놓는지, 샤먼 회기에서 다른 신청 항목이 어떻게 결정되는지가 이어서 볼 대목입니다."
+       ]
+      },
+      "en": {
+       "title": "\"Chinese Cuisine\" Inscribed on UNESCO Intangible Cultural Heritage List, Bringing China's Total to 46",
+       "summary": "Xinhua and others reported that \"Chinese cuisine\" was inscribed on UNESCO's Representative List at the 21st session of the intangible heritage committee in Xiamen on December 1. China now has 46 UNESCO intangible heritage entries.",
+       "body": [
+        "On December 1, \"Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food\" was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity at the 21st session of the Intergovernmental Committee in Xiamen, Xinhua reported.",
+        "Global Times reported that this raises China's total entries on UNESCO's intangible heritage lists and Register of Good Safeguarding Practices to 46, the most of any country. Japan's calligraphy \"shodo\" was also among the items decided at the same session.",
+        "Coverage described the recognition as honoring not a single dish or cooking technique, but an entire system of how people select, process and pair ingredients, cook, and share and savor food.",
+        "Worth watching next: what protection and promotion plans Chinese authorities announce, and how other nominations are decided at the Xiamen session."
+       ]
+      },
+      "ja": {
+       "title": "「中華料理」がユネスコ無形文化遺産に登録、中国の登録は46件に",
+       "summary": "新華社などによると、12月1日に厦門で開かれたユネスコ無形文化遺産保護条約政府間委員会の第21回会合で「中華料理」が代表一覧表に登録された。中国の関連登録は計46件となった。",
+       "body": [
+        "新華社によると、12月1日に中国・厦門で開かれた政府間委員会の第21回会合で、「中華料理：食の調理と享受に関する中国の人々の知識と実践」が人類の無形文化遺産の代表一覧表に登録されました。",
+        "環球時報は、これで中国の無形文化遺産の登録（代表一覧表と良好な保護事例の登録簿を含む）が46件となり、世界最多になったと報じました。同じ会合では日本の「書道」も登録が決まりました。",
+        "各媒体は、今回の登録は特定の料理や調理法ではなく、食材を選び、加工し、組み合わせ、調理して、分かち合い味わうまでの体系全体を評価したものだと伝えています。",
+        "今後は、中国政府や自治体がどのような保護・発信計画を打ち出すか、厦門の会合で他の申請案件がどう決まるかが注目されます。"
+       ]
+      },
+      "zh": {
+       "title": "“中餐”列入联合国教科文组织非遗代表作名录，中国入选项目增至46项",
+       "summary": "据新华社等报道，12月1日在厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上，“中餐”列入人类非物质文化遗产代表作名录，中国相关项目总数达46项。",
+       "body": [
+        "据新华社报道，12月1日在中国厦门举行的保护非物质文化遗产政府间委员会第21届常会上，“中餐：中国人关于食物制作与享用的知识和实践”列入人类非物质文化遗产代表作名录。",
+        "《环球时报》报道称，中国列入联合国教科文组织非遗名录及优秀实践名册的项目由此增至46项，为世界各国最多。日本的“书道”也在同一届会议上获准列入。",
+        "多家媒体介绍说，此次获认可的并非某道菜或某种烹饪技法，而是人们选择、加工、搭配食材，烹饪并共同分享品味食物的整个体系。",
+        "接下来值得关注的是，中国各级部门会推出哪些保护与推广举措，以及厦门会议上其他申报项目的审议结果。"
+       ]
       }
      }
     }

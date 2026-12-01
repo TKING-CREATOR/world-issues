@@ -1,0 +1,75 @@
+{
+ "first_seen": "2026-12-01T18:39:00+09:00",
+ "dates": [
+  "2026-12-01"
+ ],
+ "item": {
+  "id": "canada-ai-enabled-cyberattack-government-dec-1-2026",
+  "field": "tech",
+  "scores": [
+   7,
+   7,
+   9,
+   6
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "Canada AI cyberattack"
+   },
+   {
+    "p": "rd",
+    "q": "Canada government AI-enabled cyberattack"
+   }
+  ],
+  "source": {
+   "name": "Euronews 12/1",
+   "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack"
+  },
+  "text": {
+   "ko": {
+    "title": "캐나다 정부 “AI 활용 사이버공격 받았다”…일부 온라인 서비스 중단 가능",
+    "summary": "캐나다 정부가 최근 몇 주 동안 AI 도구를 이용해 보안 취약점을 찾아 악용한 무단 네트워크 활동을 탐지했다고 12월 1일 밝혔다. 일부 공공 웹사이트와 서비스가 일시 중단될 수 있다.",
+    "body": [
+     "캐나다 정부는 12월 1일 최근 몇 주 동안 AI 기반 도구로 보안 취약점을 찾아 악용하는 무단 네트워크 활동을 탐지했다고 밝혔습니다. 이 때문에 일부 공공 웹사이트와 서비스가 일시적으로 중단될 수 있다고 경고했습니다.",
+     "Euronews는 이번 일이 공공기관을 겨냥한 세 번째 대형 AI 보조 사이버공격이라고 짚었으며, 영국 연금·복지 부처와 EU 집행위원회도 피해를 본 것으로 전했습니다. 유출된 정보의 규모는 공개되지 않았습니다.",
+     "캐나다 사이버안보센터는 “AI는 위협 행위자가 취약점을 더 빨리 찾아 쓰게 해 조직이 대응할 시간을 줄인다”고 밝혔습니다. 영국의 앤디 버넘 총리는 최첨단 AI 모델이 예상보다 빠르게 발전하고 있다며 국제 협력을 촉구했고, EU 컴퓨터긴급대응팀(CERT-EU)은 공개된 AI 도구가 공격을 가속할 수 있다고 경고했습니다.",
+     "피해를 본 부처와 공격 주체는 아직 특정되지 않았습니다. 정보가 침해된 개인과 기관에는 해당 부처가 통지할 예정이며, 서비스 중단 범위와 조사 결과가 이어서 볼 점입니다."
+    ]
+   },
+   "en": {
+    "title": "Canadian Government Says It Was Hit by \"AI-Enabled\" Cyberattack; Some Online Services May Go Offline",
+    "summary": "On December 1, Canada said it detected unauthorized network activity over recent weeks that used AI-enabled tools to find and exploit security vulnerabilities. Some public websites and services may be temporarily taken offline.",
+    "body": [
+     "On December 1, the Canadian government said it had detected, over the past several weeks, unauthorized network activity using AI-enabled tools to find and exploit security vulnerabilities. It warned that some public websites and services may go temporarily offline.",
+     "Euronews described it as the third major AI-assisted cyberattack on public institutions, and reported that the UK welfare and pensions department and the European Commission were also affected. No figures on stolen data have been disclosed.",
+     "Canada's Centre for Cyber Security said AI \"helps threat actors find and use [vulnerabilities] more quickly, giving organizations less time to respond.\" UK Prime Minister Andy Burnham said frontier AI models are advancing faster than expected and called for international cooperation, while CERT-EU cautioned that publicly available AI tools could accelerate attacks.",
+     "The affected departments and the attackers have not been identified. Departments will notify individuals and organizations if their information was compromised; the scope of service outages and the investigation findings are the next things to watch."
+    ]
+   },
+   "ja": {
+    "title": "カナダ政府「AIを使ったサイバー攻撃を受けた」、一部オンラインサービス停止の可能性",
+    "summary": "カナダ政府は12月1日、ここ数週間、AIツールで脆弱性を探して悪用する不正なネットワーク活動を検知したと発表した。一部の公的ウェブサイトやサービスが一時停止する可能性がある。",
+    "body": [
+     "カナダ政府は12月1日、数週間にわたり、AIを活用したツールでセキュリティ上の脆弱性を探し悪用する不正なネットワーク活動を検知したと発表しました。一部の公的ウェブサイトやサービスが一時的に停止する可能性があるとしています。",
+     "Euronewsは、公的機関を狙ったAI支援の大規模サイバー攻撃としては3件目だと指摘し、英国の福祉・年金担当省庁や欧州委員会も被害を受けたと伝えています。流出した情報の規模は公表されていません。",
+     "カナダ・サイバーセキュリティセンターは「AIは攻撃者が脆弱性をより速く見つけて悪用することを可能にし、組織の対応時間を短くする」と説明しました。英国のアンディ・バーナム首相は、最先端のAIモデルが想定より速く進歩しているとして国際協力を呼びかけ、EUのCERT-EUは、公開されたAIツールが攻撃を加速させうると警告しました。",
+     "被害を受けた省庁や攻撃者は特定されていません。情報が侵害された個人や組織には各省庁が通知する予定で、サービス停止の範囲や調査結果が今後の焦点です。"
+    ]
+   },
+   "zh": {
+    "title": "加拿大政府称遭“AI赋能”网络攻击，部分在线服务或暂停",
+    "summary": "加拿大政府12月1日表示，数周来检测到利用AI工具查找并利用安全漏洞的未经授权网络活动，部分公共网站和服务可能暂时下线。",
+    "body": [
+     "加拿大政府12月1日表示，在过去数周内检测到有人利用AI工具查找并利用安全漏洞的未经授权网络活动，并警告部分公共网站和服务可能暂时下线。",
+     "Euronews指出，这是针对公共机构的第三起重大AI辅助网络攻击，英国负责福利与养老金的部门和欧盟委员会也受到影响。目前未公布被窃取数据的规模。",
+     "加拿大网络安全中心称，AI“帮助威胁行为者更快地发现并利用漏洞，使机构的应对时间更短”。英国首相安迪·伯纳姆表示前沿AI模型的发展快于预期，并呼吁开展国际合作；欧盟计算机应急响应小组（CERT-EU）则警告称，公开可用的AI工具可能加速攻击。",
+     "受影响的部门和攻击者尚未确认。若信息遭到泄露，相关部门将通知个人和机构；服务中断的范围和调查结果是接下来的关注点。"
+    ]
+   }
+  }
+ },
+ "country": "usa",
+ "last_updated": "2026-12-01T18:39:00+09:00"
+}
