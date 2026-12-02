@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T18:39:00+09:00",
+  "updated": "2026-12-02T15:27:00+09:00",
   "countries": {
     "korea": {
       "items": [
@@ -422,6 +422,100 @@
             "zh": {
               "title": "疑似LEET满分者在狱中带入高考真题集被证实",
               "summary": "据《每日经济》报道,出狱仅六个月就考入高丽大学的LEET(法学适性考试)满分者、已故的李镇宇(音译)疑似其人,经确认其在服刑期间曾带入高考(修能)历年真题集。",
+              "body": []
+            }
+          }
+        },
+        {
+          "id": "hanji-unesco-intangible-heritage-dec-2-2026",
+          "field": "culture",
+          "scores": [
+            7,
+            5,
+            9,
+            6
+          ],
+          "youth": false,
+          "links": [
+            {
+              "p": "naver",
+              "q": "한지 유네스코"
+            },
+            {
+              "p": "th",
+              "q": "한지"
+            }
+          ],
+          "source": {
+            "name": "매일경제 12/2",
+            "url": "https://www.mk.co.kr/news/culture/12223971"
+          },
+          "text": {
+            "ko": {
+              "title": "한지, 유네스코 인류무형문화유산 등재…한국 24건",
+              "summary": "한지 제작의 전통 지식과 기술, 이를 둘러싼 문화가 유네스코 인류무형문화유산에 올랐습니다. 이로써 한국의 인류무형유산은 24건이 됐습니다.",
+              "body": []
+            },
+            "en": {
+              "title": "Hanji Added to UNESCO Intangible Cultural Heritage, Korea's 24th Listing",
+              "summary": "The traditional knowledge, skills and culture surrounding hanji, Korean handmade paper, were inscribed on UNESCO's Intangible Cultural Heritage list. Korea now has 24 inscriptions.",
+              "body": []
+            },
+            "ja": {
+              "title": "韓紙（ハンジ）がユネスコ無形文化遺産に登録、韓国で24件目",
+              "summary": "韓紙づくりの伝統的な知識と技術、それを取り巻く文化がユネスコ無形文化遺産に登録されました。これで韓国の無形文化遺産は24件になりました。",
+              "body": []
+            },
+            "zh": {
+              "title": "韩纸（Hanji）列入联合国教科文组织非遗名录，韩国第24项",
+              "summary": "韩纸制作的传统知识、技艺及相关文化被列入联合国教科文组织人类非物质文化遗产名录，韩国的非遗项目增至24项。",
+              "body": []
+            }
+          }
+        },
+        {
+          "id": "jeon-do-yeon-nyfcc-best-actress-dec-1-2026",
+          "field": "culture",
+          "scores": [
+            7,
+            5,
+            9,
+            5
+          ],
+          "youth": false,
+          "links": [
+            {
+              "p": "naver",
+              "q": "전도연 뉴욕비평가협회"
+            },
+            {
+              "p": "th",
+              "q": "전도연"
+            }
+          ],
+          "source": {
+            "name": "매일경제 12/2",
+            "url": "https://www.mk.co.kr/news/culture/12223960"
+          },
+          "text": {
+            "ko": {
+              "title": "전도연, 뉴욕비평가협회 여우주연상…「가능한 사랑」 각본상 포함 2관왕",
+              "summary": "배우 전도연이 영화 「가능한 사랑」으로 뉴욕영화비평가협회(NYFCC) 여우주연상을 받았다고 NYFCC가 1일(현지시간) 밝혔습니다. 조선일보는 아시아 배우로는 처음이며 영화가 각본상까지 2관왕에 올랐다고 전했습니다.",
+              "body": []
+            },
+            "en": {
+              "title": "Jeon Do-yeon Wins Best Actress From New York Film Critics Circle for \"Possible Love\"",
+              "summary": "Actress Jeon Do-yeon won the New York Film Critics Circle (NYFCC) award for best actress for \"Possible Love,\" the group said on December 1 (local time). The Chosun Ilbo reported she is the first Asian actor to win it and that the film also took the screenplay award.",
+              "body": []
+            },
+            "ja": {
+              "title": "チョン・ドヨン、ニューヨーク映画批評家協会賞主演女優賞、「可能な愛」は脚本賞も",
+              "summary": "女優チョン・ドヨンが映画「可能な愛」でニューヨーク映画批評家協会(NYFCC)の主演女優賞を受賞したと、同協会が現地時間1日に発表しました。朝鮮日報は、アジアの俳優として初めてで、同作は脚本賞との2冠になったと報じました。",
+              "body": []
+            },
+            "zh": {
+              "title": "全度妍凭《可能的爱》获纽约影评人协会最佳女主角奖",
+              "summary": "据纽约影评人协会（NYFCC）当地时间1日宣布，演员全度妍凭电影《可能的爱》获最佳女主角奖。《朝鲜日报》报道称她是首位获此奖的亚洲演员，该片还获得最佳剧本奖。",
               "body": []
             }
           }
@@ -1011,6 +1105,187 @@
                 "加拿大网络安全中心称，AI“帮助威胁行为者更快地发现并利用漏洞，使机构的应对时间更短”。英国首相安迪·伯纳姆表示前沿AI模型的发展快于预期，并呼吁开展国际合作；欧盟计算机应急响应小组（CERT-EU）则警告称，公开可用的AI工具可能加速攻击。",
                 "受影响的部门和攻击者尚未确认。若信息遭到泄露，相关部门将通知个人和机构；服务中断的范围和调查结果是接下来的关注点。"
               ]
+            }
+          }
+        },
+        {
+          "id": "warren-buffett-dies-at-96-dec-1-2026",
+          "field": "tech",
+          "scores": [
+            10,
+            9,
+            10,
+            8
+          ],
+          "youth": false,
+          "links": [
+            {
+              "p": "x",
+              "q": "Warren Buffett"
+            },
+            {
+              "p": "rd",
+              "q": "Warren Buffett dies"
+            }
+          ],
+          "source": {
+            "name": "CBS News 12/1",
+            "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/"
+          },
+          "text": {
+            "ko": {
+              "title": "워런 버핏 별세, 향년 96세…버크셔 해서웨이를 1조 달러 기업으로 키운 투자자",
+              "summary": "CBS뉴스 등에 따르면 워런 버핏이 12월 1일(현지시간) 96세로 별세했습니다. 사인은 보도에 나오지 않았습니다.",
+              "body": [
+                "CBS뉴스에 따르면 버핏은 1965년 섬유회사였던 버크셔 해서웨이의 경영권을 잡아 세계에서 가장 가치 있는 기업 중 하나로 키웠습니다. 2025년 말 CEO에서 물러났고 후임은 그레그 아벨입니다. 블룸버그 억만장자 지수는 올해 그의 재산을 약 1,580억 달러로 평가했습니다.",
+                "2010년 빌 게이츠, 멜린다 프렌치 게이츠와 함께 기부 서약(Giving Pledge)을 만들어 재산의 99%를 자선에 쓰겠다고 밝힌 점도 함께 조명되고 있습니다. 1965~2024년 버크셔 주가가 5,500,000% 넘게 올랐다는 기록도 거론됩니다.",
+                "빌 게이츠는 그를 \"내 인생에서 가장 중요한 사람 중 하나이자 소중한 친구, 멘토, 아버지 같은 존재\"라고 했습니다. 제이미 다이먼 JP모건 CEO는 \"미국 자본주의의 가장 좋은 면을 대표한 인물\"이라고 했고, 아벨 CEO는 버핏이 마지막 추수감사절 메시지에서도 \"친절\"을 강조했다고 전했습니다.",
+                "확인된 장례 일정과 유산 처리 계획은 아직 보도되지 않았습니다. 버크셔는 이미 아벨 CEO 체제로 전환돼 있어 경영 승계보다 주식시장 반응과 기부 계획의 후속 발표가 관심사입니다."
+              ]
+            },
+            "en": {
+              "title": "Warren Buffett Dies at 96, Investor Who Built Berkshire Hathaway Into a $1 Trillion Company",
+              "summary": "Warren Buffett died on Tuesday, December 1, at age 96, CBS News and other outlets reported. No cause of death was given.",
+              "body": [
+                "According to CBS News, Buffett took control of Berkshire Hathaway, then a textile maker, in 1965 and built it into one of the world's most valuable companies. He stepped down as CEO at the end of 2025, and Greg Abel succeeded him. Bloomberg's Billionaires Index put his fortune at about $158 billion this year.",
+                "Coverage also highlights that he co-founded the Giving Pledge in 2010 with Bill Gates and Melinda French Gates, pledging to give away 99% of his wealth. Berkshire shares rose more than 5,500,000% from 1965 to 2024, according to the report.",
+                "Bill Gates called him \"one of the most important people in my life — a cherished friend, mentor, and father figure.\" JPMorgan Chase CEO Jamie Dimon said Buffett \"represented the best of American capitalism,\" and Abel noted that Buffett stressed \"kindness\" even in his final Thanksgiving message.",
+                "No funeral arrangements or estate plans had been reported as of the sources checked. Berkshire has already moved to Abel's leadership, so attention turns to market reaction and any follow-up on his philanthropy."
+              ]
+            },
+            "ja": {
+              "title": "ウォーレン・バフェット氏が96歳で死去、バークシャーを時価総額1兆ドル規模に育てた投資家",
+              "summary": "CBSニュースなどによると、ウォーレン・バフェット氏が現地時間12月1日に96歳で死去しました。死因は報じられていません。",
+              "body": [
+                "CBSニュースによると、バフェット氏は1965年、当時繊維会社だったバークシャー・ハサウェイの経営権を握り、世界有数の企業に育てました。2025年末にCEOを退き、後任はグレッグ・アベル氏です。ブルームバーグ長者番付は今年の資産を約1580億ドルと評価していました。",
+                "2010年にビル・ゲイツ氏、メリンダ・フレンチ・ゲイツ氏とともに「ギビング・プレッジ」を設立し、資産の99%を慈善に充てると表明したことも改めて報じられています。バークシャー株は1965〜2024年に550万%以上上昇したとされます。",
+                "ビル・ゲイツ氏は「私の人生で最も大切な人の一人で、かけがえのない友人、師、父のような存在」と述べました。JPモルガンのジェイミー・ダイモンCEOは「米国資本主義の最良の姿を体現した人物」と評し、アベルCEOは最後の感謝祭のメッセージでも「親切」を強調していたと明かしました。",
+                "葬儀の日程や遺産の扱いは、確認できた範囲ではまだ報じられていません。バークシャーはすでにアベルCEO体制に移っており、市場の反応や慈善計画のその後の発表が注目されます。"
+              ]
+            },
+            "zh": {
+              "title": "沃伦·巴菲特去世，享年96岁，曾将伯克希尔·哈撒韦打造成万亿美元企业",
+              "summary": "据CBS新闻等报道，沃伦·巴菲特于当地时间12月1日去世，享年96岁，报道未提及死因。",
+              "body": [
+                "据CBS新闻报道，巴菲特于1965年接管当时还是纺织企业的伯克希尔·哈撒韦，并将其打造成全球最具价值的公司之一。他在2025年底卸任CEO，由格雷格·阿贝尔接任。彭博亿万富翁指数今年估算其财富约为1580亿美元。",
+                "报道同时提到，他在2010年与比尔·盖茨、梅琳达·弗伦奇·盖茨共同发起“捐赠誓言”，承诺捐出99%的财富。1965至2024年，伯克希尔股价涨幅超过550万%。",
+                "比尔·盖茨称他是“我一生中最重要的人之一，是珍贵的朋友、导师和父亲般的人”。摩根大通CEO杰米·戴蒙说他“代表了美国资本主义最好的一面”，阿贝尔则表示，巴菲特在最后一次感恩节留言中仍强调“善意”。",
+                "就已核实的来源而言，葬礼安排和遗产处置计划尚未见报道。伯克希尔已转入阿贝尔领导，后续关注点是市场反应以及慈善计划的进一步消息。"
+              ]
+            }
+          }
+        },
+        {
+          "id": "michael-caine-dies-at-93-dec-1-2026",
+          "field": "culture",
+          "scores": [
+            9,
+            7,
+            10,
+            7
+          ],
+          "youth": false,
+          "links": [
+            {
+              "p": "x",
+              "q": "Michael Caine"
+            },
+            {
+              "p": "rd",
+              "q": "Michael Caine dies"
+            }
+          ],
+          "source": {
+            "name": "CBS News 12/1",
+            "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/"
+          },
+          "text": {
+            "ko": {
+              "title": "마이클 케인 별세, 향년 93세…오스카 2회 수상한 영국 배우",
+              "summary": "영국 배우 마이클 케인이 12월 1일 런던 자택에서 93세로 별세했습니다. 「알피」「이탈리안 잡」과 배트맨 3부작의 알프레드 역으로 알려졌고, 각계 추모가 이어지고 있습니다.",
+              "body": [
+                "CBS뉴스에 따르면 케인의 대리인은 \"케인 경이 오늘 아침 바라던 대로 집에서 평화롭게 세상을 떠났다\"고 밝혔습니다. 아내 샤키라와 자녀, 손주들이 곁을 지켰고 사인은 공개되지 않았습니다.",
+                "그는 130편 넘는 영화에 출연했습니다. 「줄루」(1964)로 이름을 알렸고 「알피」 「이탈리안 잡」으로 대표 배우가 됐으며, 「한나와 그 자매들」(1986)과 「사이더 하우스」(1999)로 아카데미 남우조연상을 두 번 받았습니다.",
+                "샌드라 불럭은 \"이보다 좋은 파트너는 없었다\"고 했고 모건 프리먼은 함께 작업한 것이 \"내 인생의 하이라이트 중 하나\"라고 말했습니다. 영국 왕실은 「이탈리안 잡」의 유명 대사를 빌려 \"케인 경, 당신은 정말 인생의 문을 날려버렸습니다\"라고 추모했습니다.",
+                "공식 장례 일정은 확인된 보도가 없습니다. 대표작 재상영과 추모 방송 등 후속 소식이 이어질 가능성이 있습니다."
+              ]
+            },
+            "en": {
+              "title": "Michael Caine, Two-Time Oscar-Winning Actor, Dies at 93",
+              "summary": "British actor Michael Caine died at his London home on December 1 at age 93. Known for \"Alfie,\" \"The Italian Job\" and Alfred in the Batman trilogy, he is being widely remembered.",
+              "body": [
+                "CBS News reported that Caine's agent said, \"Sir Michael Caine died peacefully this morning as he would have wished; at home.\" His wife Shakira, children and grandchildren were with him. No cause of death was given.",
+                "He appeared in more than 130 films. \"Zulu\" (1964) made his name, \"Alfie\" and \"The Italian Job\" made him a star, and he won two Academy Awards for Best Supporting Actor, for \"Hannah and Her Sisters\" (1986) and \"The Cider House Rules\" (1999).",
+                "Sandra Bullock said there was \"no greater partner in crime,\" and Morgan Freeman called working with him \"one of my life's highlights.\" The British Royal Family quoted the famous line from \"The Italian Job\": \"Sir Michael, you only went and blew the doors off life.\"",
+                "No funeral details had been reported in the sources checked. Retrospectives and tribute broadcasts of his best-known films may follow."
+              ]
+            },
+            "ja": {
+              "title": "マイケル・ケイン氏が93歳で死去、アカデミー賞を2度受賞した英国俳優",
+              "summary": "英国の俳優マイケル・ケイン氏が12月1日、ロンドンの自宅で93歳で死去しました。「アルフィー」「ミニミニ大作戦」やバットマン3部作のアルフレッド役で知られ、各界から追悼が寄せられています。",
+              "body": [
+                "CBSニュースによると、ケイン氏の代理人は「ケイン卿は今朝、望んでいたとおり自宅で安らかに亡くなりました」と発表しました。妻シャキラさんや子ども、孫が見守ったとされ、死因は公表されていません。",
+                "出演作は130本以上。「ズール戦争」(1964年)で注目され、「アルフィー」「ミニミニ大作戦」で看板俳優となり、「ハンナとその姉妹」(1986年)と「サイダーハウス・ルール」(1999年)でアカデミー助演男優賞を2度受賞しました。",
+                "サンドラ・ブロックさんは「これ以上の相棒はいなかった」、モーガン・フリーマンさんは共演を「人生のハイライトの一つ」と語りました。英王室は「ミニミニ大作戦」の有名なせりふを引いて「サー・マイケル、あなたは本当に人生の扉を吹き飛ばしました」と追悼しました。",
+                "葬儀の日程は、確認できた範囲では報じられていません。代表作の再上映や追悼番組などが続く可能性があります。"
+              ]
+            },
+            "zh": {
+              "title": "迈克尔·凯恩去世，享年93岁，曾两获奥斯卡奖的英国演员",
+              "summary": "英国演员迈克尔·凯恩于12月1日在伦敦家中去世，享年93岁。他因《风月俏佳人》《偷天陷阱》和蝙蝠侠三部曲中的阿尔弗雷德一角而闻名，各界纷纷悼念。",
+              "body": [
+                "据CBS新闻报道，凯恩的经纪人表示：“迈克尔·凯恩爵士今晨如其所愿，在家中安详离世。”他的妻子莎吉拉、子女和孙辈陪伴在侧，死因未公布。",
+                "他出演过130多部电影，以《祖鲁》（1964）成名，凭《风月俏佳人》《偷天陷阱》成为代表性演员，并以《汉娜姐妹》（1986）和《苹果酒屋法则》（1999）两度获奥斯卡最佳男配角奖。",
+                "桑德拉·布洛克说“再没有比他更好的搭档”，摩根·弗里曼称与他合作是“我人生的亮点之一”。英国王室引用《偷天陷阱》的经典台词悼念：“迈克尔爵士，你真的把人生的大门炸开了。”",
+                "就已核实的来源而言，葬礼安排尚无报道。其代表作重映和追悼节目等后续动态值得关注。"
+              ]
+            }
+          }
+        },
+        {
+          "id": "southern-california-storm-flash-flooding-dec-1-2026",
+          "field": "incidents",
+          "scores": [
+            7,
+            6,
+            10,
+            5
+          ],
+          "youth": false,
+          "links": [
+            {
+              "p": "x",
+              "q": "Southern California storm flooding"
+            },
+            {
+              "p": "rd",
+              "q": "California storm flooding rescues"
+            }
+          ],
+          "source": {
+            "name": "Guardian 12/1",
+            "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california"
+          },
+          "text": {
+            "ko": {
+              "title": "남부 캘리포니아 폭풍·돌발 홍수…노인 1명 실종, 다수 구조",
+              "summary": "강한 폭풍이 남부 캘리포니아를 덮쳐 돌발 홍수가 났습니다. 가디언은 노인 남성 1명이 실종·사망 가능성이 있고 여러 명이 구조됐다고 전했습니다. 벤투라 카운티 사우전드오크스에는 10인치(약 254mm) 넘는 비가 내렸다고 NYT가 보도했습니다.",
+              "body": []
+            },
+            "en": {
+              "title": "Powerful Storm Floods Southern California: One Man Missing, Many Rescued",
+              "summary": "A powerful storm hit Southern California and caused flash flooding. The Guardian reported one older man missing and feared dead, with multiple people rescued. The NYT said Thousand Oaks in Ventura County got more than 10 inches of rain.",
+              "body": []
+            },
+            "ja": {
+              "title": "南カリフォルニアで猛烈な嵐と鉄砲水、高齢男性1人不明・多数救助",
+              "summary": "強い嵐が南カリフォルニアを襲い、鉄砲水が発生しました。ガーディアンは高齢男性1人が行方不明で死亡の恐れがあり、複数が救助されたと報じ、NYTはベンチュラ郡サウザンドオークスで10インチ(約254mm)超の雨が降ったと伝えました。",
+              "body": []
+            },
+            "zh": {
+              "title": "强风暴袭击南加州引发山洪：1名老人失踪，多人获救",
+              "summary": "强风暴袭击南加州并引发山洪。《卫报》报道，一名老年男子失踪、恐已遇难，多人获救；《纽约时报》称文图拉县千橡市降雨超过10英寸（约254毫米）。",
+              "body": []
             }
           }
         }
@@ -1816,6 +2091,53 @@
                 "一直推进“书之城”建设的福井县越前市市长表示欢迎，称其为“滋养心灵的文化”，并表示希望以此为契机推动文化发展，据报道。",
                 "这一决定是在中国“中餐”也获准列入的同一届政府间委员会会议上作出的。日本政府和地方政府接下来会推出哪些保护与宣传举措，值得关注。"
               ]
+            }
+          }
+        },
+        {
+          "id": "luffy-case-watanabe-death-penalty-sought-dec-2-2026",
+          "field": "incidents",
+          "scores": [
+            8,
+            6,
+            9,
+            6
+          ],
+          "youth": false,
+          "links": [
+            {
+              "p": "x",
+              "q": "ルフィ事件 死刑求刑"
+            },
+            {
+              "p": "x",
+              "q": "渡辺優樹 求刑"
+            }
+          ],
+          "source": {
+            "name": "Yahoo!ニュース 12/2",
+            "url": "https://news.yahoo.co.jp/pickup/6604787"
+          },
+          "text": {
+            "ko": {
+              "title": "「루피 사건」 리더격 와타나베 피고에 검찰 사형 구형",
+              "summary": "도쿄지방법원에서 열린 재판에서 검찰이 「루피 사건」 리더격 와타나베 유키 피고에게 사형을 구형했다고 TBS 등이 보도했습니다. 도쿄 고마에시에서 90세 여성이 숨진 사건 등 강도치사 혐의입니다.",
+              "body": []
+            },
+            "en": {
+              "title": "Prosecutors Seek Death Penalty for Watanabe, Leader of Japan's \"Luffy\" Robbery Ring",
+              "summary": "At the Tokyo District Court, prosecutors sought the death penalty for Yuki Watanabe, a leader of the \"Luffy\" robbery ring, TBS and others reported. The charges include robbery resulting in death over the killing of a 90-year-old woman in Komae, Tokyo.",
+              "body": []
+            },
+            "ja": {
+              "title": "「ルフィ事件」リーダー格の渡辺優樹被告に検察が死刑求刑",
+              "summary": "東京地裁での公判で、検察側が「ルフィ事件」のリーダー格・渡辺優樹被告に死刑を求刑したと、TBSなどが報じました。東京・狛江市で90歳の女性が死亡した事件などの強盗致死罪に問われています。",
+              "body": []
+            },
+            "zh": {
+              "title": "“路飞”系列抢劫案：检方对头目渡边优树求处死刑",
+              "summary": "据TBS等报道，在东京地方法院的审理中，检方对“路飞”系列抢劫案头目渡边优树求处死刑。他被控东京狛江市一名90岁女性死亡案等强盗致死罪。",
+              "body": []
             }
           }
         }
@@ -2934,6 +3256,100 @@
             "zh": {
               "title": "意大利法院因米开朗基罗《大卫》玩笑判罚Netflix超40万欧元",
               "summary": "佛罗伦萨法院因迈克尔·贝(Michael Bay)执导的电影《地下六人组》中关于大卫像的玩笑,责令Netflix向意大利文化部支付40多万欧元。",
+              "body": []
+            }
+          }
+        },
+        {
+          "id": "saudi-qatar-defence-cooperation-agreement-dec-1-2026",
+          "field": "politics",
+          "scores": [
+            7,
+            8,
+            10,
+            7
+          ],
+          "youth": false,
+          "links": [
+            {
+              "p": "x",
+              "q": "Saudi Qatar defence agreement"
+            },
+            {
+              "p": "rd",
+              "q": "Saudi Arabia Qatar defence pact"
+            }
+          ],
+          "source": {
+            "name": "Al Jazeera 12/2",
+            "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement"
+          },
+          "text": {
+            "ko": {
+              "title": "사우디·카타르, 국방협력 협정 서명…이란 전쟁 속 걸프 공조 강화",
+              "summary": "사우디 국방장관 칼리드 빈 살만 왕자와 카타르 국방담당 국무장관 사우드 빈 압둘라흐만 알사니가 12월 1일 국방협력 협정에 서명했습니다. 알자지라는 양국의 \"국방 파트너십과 공동 조율\"을 강화하는 합의라고 전했습니다.",
+              "body": []
+            },
+            "en": {
+              "title": "Saudi Arabia and Qatar Sign Defence Cooperation Agreement Amid Iran War",
+              "summary": "Saudi Defence Minister Prince Khalid bin Salman and Qatar's Minister of State for Defence Affairs Sheikh Saoud bin Abdulrahman Al Thani signed a defence cooperation agreement on December 1. Al Jazeera said it will strengthen the two countries' \"defence partnership and joint coordination.\"",
+              "body": []
+            },
+            "ja": {
+              "title": "サウジアラビアとカタール、防衛協力協定に署名、イラン情勢下で湾岸の連携強化",
+              "summary": "サウジのハリド・ビン・サルマン国防相とカタールのサウード・ビン・アブドゥルラフマン・アール・サーニー国防担当国務相が12月1日、防衛協力協定に署名しました。アルジャジーラは、両国の「防衛パートナーシップと共同調整」を強化する内容だと伝えました。",
+              "body": []
+            },
+            "zh": {
+              "title": "沙特与卡塔尔签署防务合作协议，伊朗战事下海湾协调加强",
+              "summary": "沙特国防大臣哈立德·本·萨勒曼亲王与卡塔尔国防事务国务大臣沙特·本·阿卜杜拉赫曼·阿勒萨尼于12月1日签署防务合作协议。半岛电视台称，协议旨在加强两国的“防务伙伴关系和联合协调”。",
+              "body": []
+            }
+          }
+        },
+        {
+          "id": "kyiv-daytime-russian-attack-dec-2-2026",
+          "field": "incidents",
+          "scores": [
+            8,
+            8,
+            10,
+            7
+          ],
+          "youth": false,
+          "links": [
+            {
+              "p": "x",
+              "q": "Kyiv Russian attack"
+            },
+            {
+              "p": "rd",
+              "q": "Kyiv attack"
+            }
+          ],
+          "source": {
+            "name": "BBC 12/2",
+            "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo"
+          },
+          "text": {
+            "ko": {
+              "title": "러시아, 키이우 대낮 대규모 공습…5명 사망·50여 명 부상",
+              "summary": "BBC는 화요일(12월 1일) 러시아의 대규모 공습으로 우크라이나에서 최소 5명이 숨지고 50명 넘게 다쳤다고 현지 당국 발표를 전했습니다. 요미우리신문은 사상자를 사망 5명·부상 63명으로 보도했고, 영국 대사관저도 피해를 입었다고 전했습니다.",
+              "body": []
+            },
+            "en": {
+              "title": "Deadly Daytime Russian Attack on Kyiv Kills at Least Five, Injures More Than 50",
+              "summary": "BBC reported that at least five people were killed and more than 50 injured in a major Russian attack on Ukraine, citing local authorities. Yomiuri Shimbun put the toll at five dead and 63 injured and said the British ambassador's residence was also damaged.",
+              "body": []
+            },
+            "ja": {
+              "title": "ロシアがキーウを昼間に大規模攻撃、5人死亡・50人超負傷",
+              "summary": "BBCは、ロシアの大規模攻撃でウクライナで少なくとも5人が死亡し50人超が負傷したと、地元当局の発表として伝えました。読売新聞は死者5人・負傷者63人とし、英国大使公邸も被害を受けたと報じました。",
+              "body": []
+            },
+            "zh": {
+              "title": "俄罗斯白天大规模袭击基辅，至少5人死亡、50多人受伤",
+              "summary": "BBC援引当地官员称，俄罗斯的大规模袭击已造成乌克兰至少5人死亡、50多人受伤。《读卖新闻》报道称死亡5人、受伤63人，英国大使官邸也受损。",
               "body": []
             }
           }
