@@ -1,0 +1,55 @@
+{
+ "first_seen": "2026-12-02T15:27:00+09:00",
+ "dates": [
+  "2026-12-02"
+ ],
+ "item": {
+  "id": "kyiv-daytime-russian-attack-dec-2-2026",
+  "field": "incidents",
+  "scores": [
+   8,
+   8,
+   10,
+   7
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "Kyiv Russian attack"
+   },
+   {
+    "p": "rd",
+    "q": "Kyiv attack"
+   }
+  ],
+  "source": {
+   "name": "BBC 12/2",
+   "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo"
+  },
+  "text": {
+   "ko": {
+    "title": "러시아, 키이우 대낮 대규모 공습…5명 사망·50여 명 부상",
+    "summary": "BBC는 화요일(12월 1일) 러시아의 대규모 공습으로 우크라이나에서 최소 5명이 숨지고 50명 넘게 다쳤다고 현지 당국 발표를 전했습니다. 요미우리신문은 사상자를 사망 5명·부상 63명으로 보도했고, 영국 대사관저도 피해를 입었다고 전했습니다.",
+    "body": []
+   },
+   "en": {
+    "title": "Deadly Daytime Russian Attack on Kyiv Kills at Least Five, Injures More Than 50",
+    "summary": "BBC reported that at least five people were killed and more than 50 injured in a major Russian attack on Ukraine, citing local authorities. Yomiuri Shimbun put the toll at five dead and 63 injured and said the British ambassador's residence was also damaged.",
+    "body": []
+   },
+   "ja": {
+    "title": "ロシアがキーウを昼間に大規模攻撃、5人死亡・50人超負傷",
+    "summary": "BBCは、ロシアの大規模攻撃でウクライナで少なくとも5人が死亡し50人超が負傷したと、地元当局の発表として伝えました。読売新聞は死者5人・負傷者63人とし、英国大使公邸も被害を受けたと報じました。",
+    "body": []
+   },
+   "zh": {
+    "title": "俄罗斯白天大规模袭击基辅，至少5人死亡、50多人受伤",
+    "summary": "BBC援引当地官员称，俄罗斯的大规模袭击已造成乌克兰至少5人死亡、50多人受伤。《读卖新闻》报道称死亡5人、受伤63人，英国大使官邸也受损。",
+    "body": []
+   }
+  }
+ },
+ "country": "world",
+ "last_updated": "2026-12-02T15:27:00+09:00"
+}

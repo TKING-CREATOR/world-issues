@@ -1,0 +1,55 @@
+{
+ "first_seen": "2026-12-02T15:27:00+09:00",
+ "dates": [
+  "2026-12-02"
+ ],
+ "item": {
+  "id": "southern-california-storm-flash-flooding-dec-1-2026",
+  "field": "incidents",
+  "scores": [
+   7,
+   6,
+   10,
+   5
+  ],
+  "youth": false,
+  "links": [
+   {
+    "p": "x",
+    "q": "Southern California storm flooding"
+   },
+   {
+    "p": "rd",
+    "q": "California storm flooding rescues"
+   }
+  ],
+  "source": {
+   "name": "Guardian 12/1",
+   "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california"
+  },
+  "text": {
+   "ko": {
+    "title": "남부 캘리포니아 폭풍·돌발 홍수…노인 1명 실종, 다수 구조",
+    "summary": "강한 폭풍이 남부 캘리포니아를 덮쳐 돌발 홍수가 났습니다. 가디언은 노인 남성 1명이 실종·사망 가능성이 있고 여러 명이 구조됐다고 전했습니다. 벤투라 카운티 사우전드오크스에는 10인치(약 254mm) 넘는 비가 내렸다고 NYT가 보도했습니다.",
+    "body": []
+   },
+   "en": {
+    "title": "Powerful Storm Floods Southern California: One Man Missing, Many Rescued",
+    "summary": "A powerful storm hit Southern California and caused flash flooding. The Guardian reported one older man missing and feared dead, with multiple people rescued. The NYT said Thousand Oaks in Ventura County got more than 10 inches of rain.",
+    "body": []
+   },
+   "ja": {
+    "title": "南カリフォルニアで猛烈な嵐と鉄砲水、高齢男性1人不明・多数救助",
+    "summary": "強い嵐が南カリフォルニアを襲い、鉄砲水が発生しました。ガーディアンは高齢男性1人が行方不明で死亡の恐れがあり、複数が救助されたと報じ、NYTはベンチュラ郡サウザンドオークスで10インチ(約254mm)超の雨が降ったと伝えました。",
+    "body": []
+   },
+   "zh": {
+    "title": "强风暴袭击南加州引发山洪：1名老人失踪，多人获救",
+    "summary": "强风暴袭击南加州并引发山洪。《卫报》报道，一名老年男子失踪、恐已遇难，多人获救；《纽约时报》称文图拉县千橡市降雨超过10英寸（约254毫米）。",
+    "body": []
+   }
+  }
+ },
+ "country": "usa",
+ "last_updated": "2026-12-02T15:27:00+09:00"
+}
