@@ -1,0 +1,1275 @@
+{
+ "updated": "2026-12-03T01:29:00+09:00",
+ "countries": {
+  "korea": {
+   "items": [
+    {
+     "id": "korea-2027-budget-825tn-passed-dec-2-2026",
+     "field": "politics",
+     "scores": [
+      8,
+      9,
+      10,
+      6
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "825조 예산안 통과"
+      },
+      {
+       "p": "th",
+       "q": "예산안 통과"
+      }
+     ],
+     "source": {
+      "name": "SBS 12/2",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875002"
+     },
+     "text": {
+      "ko": {
+       "title": "825조 원 내년 예산안 본회의 통과…2년 연속 법정시한 지켜",
+       "summary": "국회가 12월 2일 825조 원 규모의 내년도 예산안을 여야 합의로 본회의에서 처리했다. 정부안보다 4조 1천억 원 늘었고 2년 연속 법정 시한을 지켰다.",
+       "body": [
+        "국회는 12월 2일 본회의를 열어 사상 최대인 825조 원 규모의 내년도 예산안을 통과시켰다. SBS 보도에 따르면 정부안보다 4조 1천억 원이 증액됐고, 국채 순발행은 계획보다 5조 원 줄인 17조 5천억 원으로 정해졌다. 지방 재정 지원은 10조 8천억 원 늘어난 15조 8천억 원이다.",
+        "막판까지 쟁점이 된 것은 미래대응기금 활용 방안, 국채 감축 규모, 정부의 기금 운용 재량권 범위였다. 결과적으로 기금 운용 재량 비율은 30%에서 20%로 줄었고, 영유아 보육료·어린이집 급식비·소상공인과 농어민 지원이 늘었다. 법정 시한 내 처리는 2년 연속이라는 점도 주목받았다.",
+        "청와대는 법정 시한을 2년 연속 지킨 것을 높이 평가하며 민생 개선을 체감할 수 있도록 집행에 총력을 기울이겠다고 밝혔다. 같은 날 국내 생산 세액공제에 전기차를 포함하는 법안과 가상자산 소득 과세를 2년 유예하는 소득세법도 본회의를 통과했다고 매일경제가 전했다.",
+        "이제 관심은 확정된 예산이 얼마나 빨리 집행되느냐로 옮겨 간다. 증액된 보육료와 지방 재정 지원이 연초부터 현장에 어떻게 반영되는지가 다음 관전 포인트다."
+       ]
+      },
+      "en": {
+       "title": "National Assembly Passes Record 825 Trillion Won Budget, Meeting Legal Deadline for 2nd Straight Year",
+       "summary": "The National Assembly passed next year's 825 trillion won budget at a plenary session on Dec. 2 with ruling and opposition backing. It is 4.1 trillion won above the government's proposal, and the legal deadline was met for the second year running.",
+       "body": [
+        "The National Assembly held a plenary session on Dec. 2 and passed a record 825 trillion won budget for next year. According to SBS, spending was raised by 4.1 trillion won from the government's proposal, while net issuance of government bonds was cut by 5 trillion won from plan to 17.5 trillion won. Support for local finances rises by 10.8 trillion won to 15.8 trillion won.",
+        "The sticking points to the end were how to use the Future Response Fund, how much to cut bond issuance, and how much discretion the government should have over fund management. The discretionary share was lowered from 30% to 20%, and funding grew for childcare fees, daycare meals, and support for small business owners, farmers and fishers. Passing the budget by the legal deadline for a second straight year also drew attention.",
+        "The presidential office praised meeting the deadline two years in a row and said it would devote all its efforts to execution so the public can feel the improvement in their livelihoods. Maeil Business reported that the same day the plenary also passed a bill adding electric vehicles to the domestic-production tax credit and an income tax act delaying taxation of virtual asset income by two years.",
+        "Attention now shifts to how quickly the approved budget is spent. The next thing to watch is how the larger childcare fees and local finance support reach the ground early next year."
+       ]
+      },
+      "ja": {
+       "title": "国会、過去最大825兆ウォンの来年度予算案を可決…2年連続で法定期限守る",
+       "summary": "韓国国会は12月2日の本会議で、825兆ウォン規模の来年度予算案を与野党の合意で可決した。政府案より4兆1000億ウォン増え、2年連続で法定期限内に成立した。",
+       "body": [
+        "韓国国会は12月2日に本会議を開き、過去最大となる825兆ウォン規模の来年度予算案を可決した。SBSによると、政府案より4兆1000億ウォン増額され、国債の純発行額は計画より5兆ウォン減の17兆5000億ウォンとなった。地方財政支援は10兆8000億ウォン増の15兆8000億ウォンだ。",
+        "最後まで争点となったのは、未来対応基金の活用方法、国債削減の規模、政府の基金運用の裁量範囲だった。結果として基金運用の裁量比率は30%から20%に下がり、乳幼児の保育料や保育園の給食費、小規模事業者や農漁民への支援が増えた。法定期限内の成立が2年連続となった点も注目された。",
+        "大統領府は2年連続で法定期限を守ったことを高く評価し、暮らしの改善を実感できるよう執行に全力を挙げると述べた。毎日経済新聞によると、同日の本会議では国内生産税額控除に電気自動車を含める法案と、仮想資産所得への課税を2年猶予する所得税法も可決された。",
+        "今後の関心は、確定した予算がどれだけ早く執行されるかに移る。増額された保育料や地方財政支援が年初から現場にどう反映されるかが次の焦点だ。"
+       ]
+      },
+      "zh": {
+       "title": "韩国国会通过创纪录的825万亿韩元明年预算案，连续两年如期完成",
+       "summary": "韩国国会12月2日在全体会议上经朝野协商通过了规模达825万亿韩元的明年预算案。比政府方案增加4.1万亿韩元，连续第二年在法定期限内通过。",
+       "body": [
+        "韩国国会12月2日召开全体会议，通过了规模创历史新高的825万亿韩元明年预算案。据SBS报道，预算比政府方案增加4.1万亿韩元，国债净发行额比计划减少5万亿韩元，定为17.5万亿韩元。地方财政支持增加10.8万亿韩元，达15.8万亿韩元。",
+        "直到最后仍存在争议的是未来应对基金的使用方式、国债削减规模，以及政府在基金运用上的裁量权范围。最终，基金运用的裁量比例由30%降至20%，婴幼儿保育费、托儿所伙食费以及对小商户和农渔民的支持有所增加。连续两年在法定期限内通过预算也受到关注。",
+        "青瓦台高度评价连续两年遵守法定期限，并表示将全力抓好执行，让民众切实感受到民生改善。据《每日经济》报道，当天全体会议还通过了将电动汽车纳入国内生产税额抵免的法案，以及将虚拟资产所得征税推迟两年的所得税法。",
+        "接下来的关注点转向已确定的预算能多快落实。增加的保育费和地方财政支持在年初如何落到基层，是下一个看点。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "kim-jong-un-china-visit-ahead-of-xi-us-trip-nov-27-2026",
+     "field": "politics",
+     "scores": [
+      9,
+      9,
+      9,
+      7
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "김정은 방중"
+      },
+      {
+       "p": "th",
+       "q": "김정은 방중"
+      }
+     ],
+     "source": {
+      "name": "조선일보 12/3",
+      "url": "https://www.chosun.com/international/international_general/2026/12/03/IH25Y53GQFCUHI3OT2X56Y6L5E/"
+     },
+     "text": {
+      "ko": {
+       "title": "김정은 첫 국빈 방중 마무리…톈진서 귀국길 오른 듯",
+       "summary": "연합뉴스는 김정은 국무위원장이 첫 국빈 방중 일정을 마치고 톈진에서 귀국길에 오른 것으로 보인다고 전했다. 미 국무장관은 트럼프가 김정은을 만날 의향은 있으나 간절히 원하지는 않는다고 말했다.",
+       "body": []
+      },
+      "en": {
+       "title": "Kim Jong Un Wraps Up First State Visit to China, Believed Heading Home From Tianjin",
+       "summary": "Yonhap reported that Kim Jong Un appears to have left Tianjin for home after finishing his first state visit to China. The U.S. secretary of state said Trump is willing to meet Kim but is not desperate to.",
+       "body": []
+      },
+      "ja": {
+       "title": "金正恩氏、初の国賓訪中を終える…天津から帰国の途に就いたもよう",
+       "summary": "聯合ニュースは、金正恩国務委員長が初の国賓訪中日程を終え、天津から帰国の途に就いたとみられると伝えた。米国務長官は、トランプ氏は金氏と会う意思はあるが切望してはいないと述べた。",
+       "body": []
+      },
+      "zh": {
+       "title": "金正恩首次对华国事访问结束，疑从天津启程回国",
+       "summary": "韩联社报道称，朝鲜国务委员长金正恩结束首次对华国事访问，似已从天津踏上归程。美国国务卿表示，特朗普愿意会见金正恩，但并不急切。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "dl-chairman-lee-haewook-late-night-summons-dec-2-2026",
+     "field": "incidents",
+     "scores": [
+      7,
+      6,
+      9,
+      6
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "이해욱 갑질 수사"
+      },
+      {
+       "p": "th",
+       "q": "DL 이해욱"
+      }
+     ],
+     "source": {
+      "name": "매일경제 12/2",
+      "url": "https://www.mk.co.kr/news/society/12224345"
+     },
+     "text": {
+      "ko": {
+       "title": "'심야 소집 갑질' 의혹 DL그룹 이해욱 회장, 경찰 수사 착수",
+       "summary": "경찰이 '심야 소집' 갑질 논란을 빚은 DL그룹 이해욱 회장 사건을 강서경찰서에 배당하고 수사에 착수했다.",
+       "body": []
+      },
+      "en": {
+       "title": "Police Open Probe Into DL Group Chairman Lee Hae-wook Over Alleged Late-Night Summons Abuse",
+       "summary": "Police have assigned the case of DL Group Chairman Lee Hae-wook, accused of abusive 'late-night summons', to Gangseo Police Station and begun investigating.",
+       "body": []
+      },
+      "ja": {
+       "title": "「深夜招集パワハラ」疑惑のDLグループ李海旭会長、警察が捜査着手",
+       "summary": "警察は、「深夜招集」によるパワハラ疑惑が持ち上がったDLグループの李海旭(イ・ヘウク)会長の事件を江西警察署に割り当て、捜査に着手した。",
+       "body": []
+      },
+      "zh": {
+       "title": "涉嫌“深夜召集”职场霸凌，DL集团会长李海旭被警方立案调查",
+       "summary": "警方已将涉及“深夜召集”职场霸凌争议的DL集团会长李海旭一案分配给江西警察署，并展开调查。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "tuorder-hacking-owner-passwords-leak-dec-2-2026",
+     "field": "tech",
+     "scores": [
+      7,
+      7,
+      9,
+      5
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "티오더 해킹"
+      },
+      {
+       "p": "th",
+       "q": "티오더"
+      }
+     ],
+     "source": {
+      "name": "매일경제 12/2",
+      "url": "https://www.mk.co.kr/news/business/12224361"
+     },
+     "text": {
+      "ko": {
+       "title": "테이블 주문 1위 티오더 해킹…점주 비밀번호·손님 번호 유출",
+       "summary": "테이블 오더 업계 1위 티오더가 해킹을 당해 점주 비밀번호와 손님 전화번호가 유출됐다고 매일경제가 보도했다.",
+       "body": []
+      },
+      "en": {
+       "title": "Table-Order Leader Tuorder Hacked: Owner Passwords and Customer Phone Numbers Leaked",
+       "summary": "Maeil Business reported that Tuorder, the top table-ordering company in South Korea, was hacked, leaking store owners' passwords and customers' phone numbers.",
+       "body": []
+      },
+      "ja": {
+       "title": "テーブルオーダー最大手ティオーダーがハッキング被害…店主のパスワードと客の電話番号が流出",
+       "summary": "毎日経済新聞は、テーブルオーダー業界首位のティオーダー(Tuorder)がハッキングを受け、店主のパスワードと客の電話番号が流出したと報じた。",
+       "body": []
+      },
+      "zh": {
+       "title": "桌边点餐龙头Tuorder遭黑客攻击，店主密码和顾客手机号外泄",
+       "summary": "《每日经济》报道称，桌边点餐行业第一的Tuorder遭到黑客攻击，店主密码和顾客手机号码被泄露。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "park-soo-hong-appeals-98-billion-suit-dec-2-2026",
+     "field": "culture",
+     "scores": [
+      7,
+      5,
+      9,
+      5
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "naver",
+       "q": "박수홍 항소"
+      },
+      {
+       "p": "th",
+       "q": "박수홍"
+      }
+     ],
+     "source": {
+      "name": "뉴시스 12/2",
+      "url": "https://www.newsis.com/view/NISX20261202_0003892274"
+     },
+     "text": {
+      "ko": {
+       "title": "박수홍, 친형 부부 상대 98억 손배소 1심 패소에 항소",
+       "summary": "방송인 박수홍이 친형 부부를 상대로 낸 98억 원 규모 손해배상 소송에서 1심에서 패소하자 항소했다.",
+       "body": []
+      },
+      "en": {
+       "title": "Park Soo-hong Appeals After Losing 9.8 Billion Won Damages Suit Against Brother and Sister-in-Law",
+       "summary": "TV personality Park Soo-hong has appealed after losing in the first trial his 9.8 billion won damages suit against his older brother and sister-in-law.",
+       "body": []
+      },
+      "ja": {
+       "title": "パク・スホン、兄夫婦への98億ウォン賠償訴訟で一審敗訴し控訴",
+       "summary": "タレントのパク・スホンが兄夫婦を相手取って起こした98億ウォン規模の損害賠償訴訟で一審で敗訴し、控訴した。",
+       "body": []
+      },
+      "zh": {
+       "title": "朴洙弘起诉亲兄嫂索赔98亿韩元一审败诉，提起上诉",
+       "summary": "艺人朴洙弘起诉亲兄嫂、索赔约98亿韩元的损害赔偿诉讼一审败诉，随后提起上诉。",
+       "body": []
+      }
+     }
+    }
+   ],
+   "cut": [
+    {
+     "ko": "박보검, 항공권·호텔 정보 불법 거래 경고 (4.5)",
+     "en": "Park Bo-gum warns over illegal trading of flight and hotel information (4.5)",
+     "ja": "パク・ボゴム、航空券・ホテル情報の不正取引に警告 (4.5)",
+     "zh": "朴宝剑就机票、酒店信息非法交易发出警告 (4.5)"
+    },
+    {
+     "ko": "철도 준법투쟁 퇴근길 지연 (4.8)",
+     "en": "Rail workers' work-to-rule action delays evening commute (4.8)",
+     "ja": "鉄道の順法闘争で帰宅時間帯に遅れ (4.8)",
+     "zh": "铁路工人“依法依规”斗争导致下班高峰延误 (4.8)"
+    }
+   ]
+  },
+  "usa": {
+   "items": [
+    {
+     "id": "jensen-huang-congress-testimony-dec-1-2026",
+     "field": "tech",
+     "scores": [
+      10,
+      10,
+      10,
+      8
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "Jensen Huang Congress"
+      },
+      {
+       "p": "rd",
+       "q": "Jensen Huang hearing"
+      }
+     ],
+     "source": {
+      "name": "Al Jazeera 12/2",
+      "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing"
+     },
+     "text": {
+      "ko": {
+       "title": "젠슨 황 하원 비공개 증언 11시간…중국행 칩·메가스피드 거래 쟁점",
+       "summary": "엔비디아 젠슨 황이 12월 1일 하원 위원회 비공개 증언에서 첨단 칩이 수출 규제에도 중국에 닿았다는 점을 인정했다. 의원들은 그가 모른다·기억나지 않는다는 답을 반복했다고 평가했다.",
+       "body": [
+        "엔비디아 CEO 젠슨 황은 12월 1일 하원 외교위원회·중국공산당 특별위원회·정보위원회 관련 조사에 비공개로 출석했다. 알자지라에 따르면 황은 첨단 AI 칩이 미국의 수출 규제에도 중국에 흘러 들어갔다는 점, 싱가포르 업체 메가스피드(현재 블랙리스트)에 칩을 판 사실을 인정했다. 매일경제는 조사가 11시간 이어졌다고 전했다.",
+        "황은 사업가 앨리스 황과의 불륜 문제로 물러났다가 복귀한 상태여서 이번 증언이 더 주목받았다. 그는 앨리스 황이 중국 스파이라고 믿었다는 점, 기밀을 알려 줬다는 점을 부인했다. 또 정부 요청으로 트럼프 대통령의 연회장에 2,500만 달러를 기부했다고 밝혔다.",
+        "공화당 존 물레나르 의원은 \"그의 국가안보 신뢰도가 심각한 타격을 입었다\"고 말했고, BBC는 공화당 의원들이 황이 회피적이었고 안보 우려에 '고의적 눈감기'를 했다고 지적했다고 전했다. 황은 메가스피드 거래의 기본 사실과 판매 수량 질문에 \"모른다\", \"기억나지 않는다\"고 자주 답했다.",
+        "엔비디아 법무책임자 팀 테터가 12월 2일 하원에서 비공개로 증언하고, 황은 3일 상원 은행위원회 공개 청문회에 나올 예정이다. CBS는 러트닉 상무장관도 상원 은행위에서 엔비디아 관련 증언을 하기로 했다고 전했다."
+       ]
+      },
+      "en": {
+       "title": "Jensen Huang's 11-Hour Closed-Door House Testimony: China-Bound Chips and Megaspeed Deal in Focus",
+       "summary": "In closed-door testimony to House panels on Dec. 1, Nvidia's Jensen Huang acknowledged that advanced chips reached China despite export controls. Lawmakers said he repeatedly answered that he didn't know or couldn't recall.",
+       "body": [
+        "Nvidia CEO Jensen Huang appeared behind closed doors on Dec. 1 for a House inquiry tied to the Foreign Affairs Committee, the Select Committee on the Chinese Communist Party and the Intelligence Committee. According to Al Jazeera, Huang acknowledged that advanced AI chips flowed into China despite U.S. export controls and that Nvidia sold chips to Singapore-based Megaspeed, now blacklisted. Maeil Business said the questioning lasted 11 hours.",
+        "The testimony drew extra attention because Huang had stepped aside over an affair with businesswoman Alice Huang before returning. He denied believing that Alice Huang was a Chinese spy and denied sharing secrets with her. He also said he donated $25 million to President Trump's ballroom at the government's request.",
+        "Republican Rep. John Moolenaar said \"his national security credibility has taken a serious hit,\" and the BBC reported that Republicans said Huang was evasive and had engaged in \"willful blindness\" to security concerns. Huang often answered \"I don't know\" or \"I don't recall\" when asked about basic facts of the Megaspeed deal and sales volumes.",
+        "Nvidia's chief legal officer Tim Teter is to testify behind closed doors in the House on Dec. 2, and Huang is due at a public Senate Banking Committee hearing on the 3rd. CBS reported that Commerce Secretary Lutnick has also agreed to testify on Nvidia before the Senate Banking Committee."
+       ]
+      },
+      "ja": {
+       "title": "ジェンスン・フアン氏、下院で11時間の非公開証言…中国向け半導体とメガスピード取引が焦点",
+       "summary": "エヌビディアのジェンスン・フアン氏は12月1日の下院委員会での非公開証言で、先端半導体が輸出規制にもかかわらず中国に渡ったことを認めた。議員らは、同氏が「知らない」「覚えていない」との答えを繰り返したと評価した。",
+       "body": [
+        "エヌビディアのジェンスン・フアンCEOは12月1日、下院の外交委員会、中国共産党特別委員会、情報委員会に関わる調査に非公開で出席した。アルジャジーラによると、フアン氏は先端AI半導体が米国の輸出規制にもかかわらず中国に流れ込んだこと、現在ブラックリスト入りしているシンガポール企業メガスピードに半導体を販売したことを認めた。毎日経済新聞は、聴取が11時間続いたと伝えた。",
+        "フアン氏は実業家アリス・フアン氏との不倫問題で退いた後に復帰した経緯があり、今回の証言はいっそう注目を集めた。同氏は、アリス・フアン氏が中国のスパイだと信じていたことや、機密を漏らしたことを否定した。また、政府の要請でトランプ大統領の宴会場に2500万ドルを寄付したと明らかにした。",
+        "共和党のジョン・ムーレナー議員は「同氏の国家安全保障上の信頼性は深刻な打撃を受けた」と述べ、BBCは共和党議員らがフアン氏は回答を避け、安全保障上の懸念に「意図的に目をつぶっていた」と指摘したと伝えた。フアン氏は、メガスピード取引の基本的事実や販売数量を問われ、「知らない」「覚えていない」と答える場面が多かった。",
+        "エヌビディアの最高法務責任者ティム・テッター氏が12月2日に下院で非公開証言を行い、フアン氏は3日の上院銀行委員会の公開公聴会に出席する予定だ。CBSは、ラトニック商務長官も上院銀行委員会でエヌビディア関連の証言を行うことになったと伝えた。"
+       ]
+      },
+      "zh": {
+       "title": "黄仁勋在众议院闭门作证11小时：输华芯片与Megaspeed交易成焦点",
+       "summary": "英伟达的黄仁勋12月1日在众议院委员会闭门作证时承认，先进芯片在出口管制下仍流入中国。议员们表示，他多次回答“不知道”“不记得”。",
+       "body": [
+        "英伟达首席执行官黄仁勋12月1日闭门出席了众议院外交委员会、中共问题特别委员会和情报委员会相关调查。据半岛电视台报道，黄仁勋承认先进AI芯片在美国出口管制下仍流入中国，并承认曾向新加坡公司Megaspeed（现已被列入黑名单）销售芯片。《每日经济》称，问询持续了11小时。",
+        "黄仁勋此前因与商人爱丽丝·黄的婚外情问题离职后又复出，因此这次作证格外受关注。他否认曾相信爱丽丝·黄是中国间谍，也否认向其透露机密。他还表示，应政府要求向特朗普总统的宴会厅捐赠了2500万美元。",
+        "共和党众议员约翰·穆勒纳尔表示，“他在国家安全方面的可信度受到严重打击”；BBC报道称，共和党议员指出黄仁勋态度回避，对安全担忧“故意视而不见”。被问及Megaspeed交易的基本事实和销售数量时，黄仁勋多次回答“不知道”“不记得”。",
+        "英伟达首席法务官蒂姆·特特12月2日将在众议院闭门作证，黄仁勋则定于3日出席参议院银行委员会的公开听证会。据CBS报道，商务部长卢特尼克也将在参议院银行委员会就英伟达问题作证。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "supreme-court-ar15-ban-viramontes-grant-dec-2-2026",
+     "field": "politics",
+     "scores": [
+      9,
+      10,
+      10,
+      8
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "Supreme Court AR-15"
+      },
+      {
+       "p": "rd",
+       "q": "assault weapons ban Supreme Court"
+      }
+     ],
+     "source": {
+      "name": "Al Jazeera 12/2",
+      "url": "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know"
+     },
+     "text": {
+      "ko": {
+       "title": "미 연방대법원, AR-15 등 반자동 소총 금지법 구두변론 시작",
+       "summary": "미국 연방대법원이 12월 2일 AR-15류 반자동 소총 판매·소지를 금지한 법이 수정헌법 2조에 어긋나는지 따지는 구두변론을 열었다. 쿡 카운티와 코네티컷주의 금지법이 대상이다.",
+       "body": [
+        "연방대법원은 12월 2일 쿡 카운티(일리노이)를 상대로 한 Viramontes 사건과 코네티컷주를 상대로 한 Grant v. Higgins 사건을 합쳐 구두변론을 열었다. 쟁점은 수정헌법 2조와 14조가 AR-15 같은 반자동 소총을 보호하느냐다.",
+        "현재 11개 주와 워싱턴DC가 공격용 무기 금지를 두고 있어 판결은 전국의 비슷한 규제에 영향을 줄 수 있다. 알자지라에 따르면 AR-15류 소총을 가진 미국인은 약 2,640만 명이며, 연방 금지법은 1994~2004년에 시행된 적이 있다. 대법원은 보수 6대 진보 3 구도다.",
+        "이번 변론에는 샌디훅 참사 피해 가족의 목소리도 CBS 등을 통해 소개됐다. 총기 규제 지지 측은 이런 무기가 자기방어 수단이 아니라고 주장하고, 청구인 측은 금지가 헌법상 권리를 침해한다고 맞선다. 헌법학자 애덤 윙클러는 금지가 깨지면 총기 접근에 대한 반발이 커질 것이라고 봤다.",
+        "판결은 2027년 6월 무렵 나올 것으로 예상된다. 연방 정부 측(법무차관)도 AR-15가 '무기'에 해당한다는 취지의 의견서를 냈다고 전해져, 결과에 따라 주별 규제 지형이 크게 바뀔 수 있다."
+       ]
+      },
+      "en": {
+       "title": "Supreme Court Hears Arguments on Bans on AR-15 and Other Semiautomatic Rifles",
+       "summary": "The U.S. Supreme Court on Dec. 2 heard oral arguments on whether laws banning the sale and possession of AR-15-style semiautomatic rifles violate the Second Amendment. The bans in Cook County and Connecticut are at issue.",
+       "body": [
+        "On Dec. 2 the Supreme Court held combined oral arguments in Viramontes, against Cook County, Illinois, and Grant v. Higgins, against the state of Connecticut. The question is whether the Second and Fourteenth Amendments protect semiautomatic rifles such as the AR-15.",
+        "Eleven states and Washington, D.C., currently have assault weapons bans, so the ruling could affect similar rules nationwide. According to Al Jazeera, about 26.4 million Americans own AR-15-style rifles, and a federal ban was in force from 1994 to 2004. The court has a 6-3 conservative majority.",
+        "Voices of families of Sandy Hook victims were also featured in coverage by CBS and others. Gun-control advocates argue such weapons are not tools of self-defense, while the challengers say the bans infringe a constitutional right. Constitutional law scholar Adam Winkler said that if the bans fall, backlash over access to guns is likely to grow.",
+        "A ruling is expected around June 2027. The federal government, through the solicitor general, is also reported to have filed a brief arguing that AR-15s qualify as 'arms,' so the outcome could greatly reshape the state-by-state regulatory landscape."
+       ]
+      },
+      "ja": {
+       "title": "米連邦最高裁、AR-15など半自動小銃の禁止法をめぐる口頭弁論を開始",
+       "summary": "米連邦最高裁は12月2日、AR-15型半自動小銃の販売・所持を禁じる法律が憲法修正第2条に反するかを争う口頭弁論を開いた。対象はクック郡とコネティカット州の禁止法。",
+       "body": [
+        "連邦最高裁は12月2日、イリノイ州クック郡を相手取ったビラモンテス事件と、コネティカット州を相手取ったグラント対ヒギンズ事件を併合して口頭弁論を開いた。争点は、憲法修正第2条と第14条がAR-15のような半自動小銃を保護するかどうかだ。",
+        "現在、11の州とワシントンDCが攻撃用武器の禁止を設けており、判決は全米の同様の規制に影響し得る。アルジャジーラによると、AR-15型小銃を持つ米国人は約2640万人で、連邦の禁止法は1994〜2004年に施行されていた。最高裁は保守派6人、リベラル派3人の構成だ。",
+        "今回の弁論では、サンディフック小学校銃乱射事件の被害者家族の声もCBSなどを通じて紹介された。銃規制支持派はこうした武器は自衛の手段ではないと主張し、申立人側は禁止が憲法上の権利を侵害すると反論している。憲法学者のアダム・ウィンクラー氏は、禁止が覆れば銃入手をめぐる反発が強まるとみる。",
+        "判決は2027年6月ごろに出る見通しだ。連邦政府側(訟務長官)もAR-15は「武器」に当たるとの趣旨の意見書を出したと伝えられ、結果次第で州ごとの規制の構図が大きく変わる可能性がある。"
+       ]
+      },
+      "zh": {
+       "title": "美国最高法院就AR-15等半自动步枪禁令开庭辩论",
+       "summary": "美国联邦最高法院12月2日就禁止销售和持有AR-15类半自动步枪的法律是否违反宪法第二修正案举行口头辩论，涉及库克县和康涅狄格州的禁令。",
+       "body": [
+        "联邦最高法院12月2日合并审理针对伊利诺伊州库克县的Viramontes案和针对康涅狄格州的Grant诉Higgins案，举行口头辩论。争议焦点是宪法第二修正案和第十四修正案是否保护AR-15这类半自动步枪。",
+        "目前有11个州和华盛顿特区设有攻击性武器禁令，因此判决可能影响全美类似规定。据半岛电视台报道，美国拥有AR-15类步枪的人约有2640万，联邦禁令曾在1994至2004年间实施。最高法院目前是保守派6人、自由派3人的格局。",
+        "此次辩论中，桑迪胡克惨案遇难者家属的声音也经CBS等媒体播出。支持控枪的一方主张这类武器并非自卫工具，原告一方则认为禁令侵犯宪法权利。宪法学者亚当·温克勒认为，若禁令被推翻，围绕枪支获取的反弹将会加大。",
+        "判决预计在2027年6月前后作出。据报道，联邦政府一方（司法部副部长）也提交了意见书，主张AR-15属于“武器”，因此结果可能大幅改变各州的监管格局。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "mlb-lockout-cba-deadline-dec-1-2026",
+     "field": "culture",
+     "scores": [
+      8,
+      8,
+      10,
+      8
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "MLB lockout"
+      },
+      {
+       "p": "rd",
+       "q": "MLB lockout"
+      }
+     ],
+     "source": {
+      "name": "CBS News 12/2",
+      "url": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/"
+     },
+     "text": {
+      "ko": {
+       "title": "MLB 직장폐쇄 돌입…구단주 샐러리캡 요구에 선수노조 반발",
+       "summary": "메이저리그 노사협약이 만료되며 12월 2일 0시 1분(미 동부시간) 직장폐쇄가 시작됐다. 구단주 측이 샐러리캡 도입을 요구해 협상이 막혔다.",
+       "body": [
+        "MLB 노사협약이 12월 1일 오후 11시 59분 만료되자 구단주들은 12월 2일 0시 1분(미 동부시간) 직장폐쇄에 들어갔다. 2021년 12월 이후 처음이며, 1972년 이후 열 번째 노사 분규다. 자유계약 선수 계약·트레이드·구단 시설 이용이 막히고 룰5 드래프트는 연기됐다.",
+        "핵심 쟁점은 샐러리캡이다. 구단주 측은 상한 2억 5,830만 달러, 하한 1억 8,020만 달러를 단계적으로 도입하자고 제안했고, MLB는 주요 미국 프로스포츠 중 유일하게 샐러리캡이 없는 리그다. 협약 만료 전 MLB는 노조 해산 시도와 반독점 주장에 대비해 선수노조를 상대로 선제 소송도 냈다.",
+        "롭 맨프레드 커미셔너는 중소 시장 구단이 \"심각한 불리함 속에 운영된다\"며 경쟁 균형 문제를 강조했다. 선수노조는 \"구단주가 샐러리캡을 원하는 이유는 주머니를 더 채우기 위해서\"라며 보수와 자유계약 권리가 줄어든다고 반발했다.",
+        "직장폐쇄가 길어지면 스토브리그가 멈추고 2027시즌에도 영향이 갈 수 있다. 1994년 파업으로 월드시리즈가 취소된 전례가 있어 협상 재개 시점이 관건이다."
+       ]
+      },
+      "en": {
+       "title": "MLB Lockout Begins as Owners Push Salary Cap and Players' Union Pushes Back",
+       "summary": "With the collective bargaining agreement expired, a lockout began at 12:01 a.m. Eastern on Dec. 2. Talks are stalled as owners demand a salary cap.",
+       "body": [
+        "After the MLB collective bargaining agreement expired at 11:59 p.m. on Dec. 1, owners began a lockout at 12:01 a.m. Eastern on Dec. 2. It is the first since December 2021 and the tenth work stoppage since 1972. Free-agent signings, trades and use of team facilities are frozen, and the Rule 5 draft has been postponed.",
+        "The core issue is the salary cap. Owners proposed phasing in a ceiling of $258.3 million and a floor of $180.2 million; MLB is the only major U.S. pro sports league without a salary cap. Before the agreement expired, MLB also sued the players' union preemptively to guard against attempts to decertify the union and antitrust claims.",
+        "Commissioner Rob Manfred stressed competitive balance, saying small-market clubs \"operate at a serious disadvantage.\" The union pushed back, saying \"owners want a salary cap to line their own pockets,\" and argued it would cut pay and free-agency rights.",
+        "A long lockout could freeze the offseason and affect the 2027 season. With the 1994 strike having cost the World Series as precedent, the timing of any return to talks is key."
+       ]
+      },
+      "ja": {
+       "title": "MLBがロックアウト突入…オーナー側のサラリーキャップ要求に選手会が反発",
+       "summary": "労使協定の失効に伴い、12月2日午前0時1分(米東部時間)にロックアウトが始まった。オーナー側がサラリーキャップ導入を求め、交渉は行き詰まっている。",
+       "body": [
+        "MLBの労使協定が12月1日午後11時59分に失効し、オーナー側は12月2日午前0時1分(米東部時間)にロックアウトに踏み切った。2021年12月以来で、1972年以降では10回目の労使紛争となる。フリーエージェント選手との契約、トレード、球団施設の利用が止まり、ルール5ドラフトは延期された。",
+        "核心の争点はサラリーキャップだ。オーナー側は上限2億5830万ドル、下限1億8020万ドルを段階的に導入するよう提案した。MLBは米主要プロスポーツで唯一、サラリーキャップがないリーグだ。協定失効前には、組合解散の試みや反トラスト法違反の主張に備え、MLBが選手会を相手に先制して提訴もした。",
+        "ロブ・マンフレッド・コミッショナーは、中小市場の球団は「深刻な不利を抱えて運営している」とし、戦力均衡の問題を強調した。選手会は「オーナーがサラリーキャップを求めるのは懐を肥やすため」と反発し、報酬とFA権が削られると訴えた。",
+        "ロックアウトが長引けばストーブリーグが止まり、2027年シーズンにも影響が及ぶ恐れがある。1994年のストライキでワールドシリーズが中止された前例もあり、交渉再開の時期が焦点だ。"
+       ]
+      },
+      "zh": {
+       "title": "MLB进入停摆：老板方要求设工资帽，球员工会强烈反对",
+       "summary": "劳资协议到期后，MLB于美东时间12月2日0时1分开始停摆（闭厂）。老板方要求引入工资帽，谈判陷入僵局。",
+       "body": [
+        "MLB劳资协议于12月1日晚11时59分到期，老板们随即在美东时间12月2日0时1分宣布停摆。这是2021年12月以来的首次，也是1972年以来的第十次劳资纠纷。自由球员签约、交易以及使用球队设施均被冻结，规则5选秀被推迟。",
+        "核心分歧是工资帽。老板方提议分阶段引入2.583亿美元的上限和1.802亿美元的下限；MLB是美国主要职业体育联盟中唯一没有工资帽的联盟。协议到期前，MLB还抢先起诉球员工会，以防范工会解散的企图和反垄断主张。",
+        "联盟主席罗布·曼弗雷德强调竞争平衡问题，称小市场球队“在严重不利的条件下运营”。球员工会则反驳说，“老板想要工资帽是为了中饱私囊”，并称这会削减薪酬和自由球员权利。",
+        "停摆若久拖不决，休赛期的转会市场将陷入停滞，还可能影响2027赛季。鉴于1994年罢工曾导致世界大赛取消，何时恢复谈判是关键。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "southern-california-storm-flash-flooding-dec-1-2026",
+     "field": "incidents",
+     "scores": [
+      8,
+      7,
+      9,
+      5
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "Southern California storm flooding"
+      },
+      {
+       "p": "rd",
+       "q": "California storm flooding"
+      }
+     ],
+     "source": {
+      "name": "NPR 12/2",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm"
+     },
+     "text": {
+      "ko": {
+       "title": "남부 캘리포니아 폭풍…돌발 홍수·진흙사태로 피해",
+       "summary": "남부 캘리포니아에 쏟아진 폭우로 돌발 홍수와 진흙사태가 발생했다. NPR과 뉴욕타임스, CBS가 피해 장면을 전하고 있다.",
+       "body": []
+      },
+      "en": {
+       "title": "Southern California Storm Brings Flash Flooding and Mudslides",
+       "summary": "Heavy rain in Southern California triggered flash flooding and mudslides. NPR, The New York Times and CBS are showing scenes of the damage.",
+       "body": []
+      },
+      "ja": {
+       "title": "南カリフォルニアで暴風雨…鉄砲水と土砂崩れで被害",
+       "summary": "南カリフォルニアを襲った豪雨で、鉄砲水と土砂崩れが発生した。NPRやニューヨーク・タイムズ、CBSが被害の様子を伝えている。",
+       "body": []
+      },
+      "zh": {
+       "title": "南加州遭暴风雨袭击，山洪和泥石流造成灾情",
+       "summary": "南加州的强降雨引发山洪和泥石流。NPR、《纽约时报》和CBS均在播报受灾情况。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "nvidia-lutnick-senate-banking-testimony-dec-2-2026",
+     "field": "politics",
+     "scores": [
+      7,
+      8,
+      9,
+      7
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "Lutnick Nvidia Senate"
+      },
+      {
+       "p": "rd",
+       "q": "Lutnick Nvidia testify"
+      }
+     ],
+     "source": {
+      "name": "CBS News 12/2",
+      "url": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/"
+     },
+     "text": {
+      "ko": {
+       "title": "러트닉 상무장관, 엔비디아 관련 상원 은행위 증언 예정",
+       "summary": "CBS 뉴스는 백악관 관계자를 인용해 하워드 러트닉 상무장관이 엔비디아 문제로 상원 은행위원회에서 증언할 것이라고 전했다. 트럼프 대통령은 젠슨 황 편에 서고 있다.",
+       "body": []
+      },
+      "en": {
+       "title": "Commerce Secretary Lutnick to Testify Before Senate Banking Committee on Nvidia",
+       "summary": "Citing White House officials, CBS News reported that Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee on Nvidia. President Trump is standing with Jensen Huang.",
+       "body": []
+      },
+      "ja": {
+       "title": "ラトニック商務長官、エヌビディア問題で上院銀行委員会に出席し証言へ",
+       "summary": "CBSニュースは、ホワイトハウス関係者の話として、ハワード・ラトニック商務長官がエヌビディア問題で上院銀行委員会で証言すると伝えた。トランプ大統領はジェンスン・フアン氏を擁護している。",
+       "body": []
+      },
+      "zh": {
+       "title": "商务部长卢特尼克将就英伟达问题出席参议院银行委员会作证",
+       "summary": "CBS新闻援引白宫官员的话报道，商务部长霍华德·卢特尼克将就英伟达问题在参议院银行委员会作证。特朗普总统站在黄仁勋一边。",
+       "body": []
+      }
+     }
+    }
+   ],
+   "cut": [
+    {
+     "ko": "포드 SUV 70만 대 리콜 (4.8)",
+     "en": "Ford recalls 700,000 SUVs (4.8)",
+     "ja": "フォード、SUV70万台をリコール (4.8)",
+     "zh": "福特召回70万辆SUV (4.8)"
+    },
+    {
+     "ko": "에이 프레슬리 의원 고혈압 치료 (4.3)",
+     "en": "Rep. Ayanna Pressley treated for high blood pressure (4.3)",
+     "ja": "アヤナ・プレスリー下院議員、高血圧の治療 (4.3)",
+     "zh": "众议员阿亚娜·普雷斯利接受高血压治疗 (4.3)"
+    }
+   ]
+  },
+  "japan": {
+   "items": [
+    {
+     "id": "luffy-case-watanabe-death-penalty-sought-dec-2-2026",
+     "field": "incidents",
+     "scores": [
+      9,
+      8,
+      10,
+      7
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "ルフィ事件 死刑求刑"
+      },
+      {
+       "p": "tt",
+       "q": "ルフィ事件"
+      }
+     ],
+     "source": {
+      "name": "Yahoo!ニュース 12/2",
+      "url": "https://news.yahoo.co.jp/pickup/6604849?source=rss"
+     },
+     "text": {
+      "ko": {
+       "title": "「루피 사건」 리더격 와타나베 피고에 검찰 사형 구형",
+       "summary": "필리핀을 거점으로 한 광역 강도 사건 '루피 사건'의 리더격 와타나베 유키 피고에게 검찰이 12월 2일 사형을 구형했다. 판결은 12월 14일로 예정돼 있다.",
+       "body": [
+        "도쿄지방법원 재판원 재판에서 12월 2일 검찰의 논고와 변호인 변론이 진행되며 리더격 와타나베 유키(42) 피고에게 사형이 구형된 것으로 전해졌다. 피고는 강도치사 등의 죄로 기소됐고, 판결은 12월 14일로 잡혀 있다.",
+        "기소장에 따르면 와타나베 피고는 2022년 10월부터 2023년 1월 사이 4개 도현에서 일어난 강도 7건에 지시역으로 관여했고, 이 중 도쿄 고마에시에서는 90세 여성이 폭행당해 숨졌다. 필리핀에서 2023년 송환된 간부 4명 중 한 명이다. 이 사건은 '어두운 아르바이트' 모집으로 젊은이를 실행역으로 모은 특수사기 조직의 연쇄 강도로 알려졌다.",
+        "야후 뉴스는 이번 구형을 '이례적인 사형 구형'으로 다뤘다. 피고는 첫 공판에서 일부 혐의를 부인한 것으로 구마니치 신문이 전했다.",
+        "12월 14일 도쿄지방법원 판결에서 사형이 선고될지, 무기징역 등 다른 형이 나올지가 관건이다. 앞서 실행역 리더에게는 무기징역이 선고된 바 있다."
+       ]
+      },
+      "en": {
+       "title": "Prosecutors Seek Death Penalty for Leader Watanabe in Japan's 'Luffy' Robbery Case",
+       "summary": "On Dec. 2, prosecutors sought the death penalty for Yuki Watanabe, a leader in the 'Luffy' wide-area robbery case run from the Philippines. The verdict is scheduled for Dec. 14.",
+       "body": [
+        "At the lay-judge trial in the Tokyo District Court on Dec. 2, prosecutors made their closing arguments and the defense gave its plea, and the death penalty was reportedly sought for Yuki Watanabe, 42, a leader of the group. He is charged with robbery resulting in death and other crimes, and the verdict is set for Dec. 14.",
+        "According to the indictment, Watanabe directed seven robberies in four prefectures between October 2022 and January 2023, including one in Komae, Tokyo, in which a 90-year-old woman was beaten to death. He is one of four senior members sent back from the Philippines in 2023. The case is known as a string of robberies by a fraud ring that recruited young people as perpetrators through 'dark part-time job' ads.",
+        "Yahoo News treated the demand as an 'unusual call for the death penalty.' Kumamoto Nichinichi Shimbun reported that he denied some of the charges at the first hearing.",
+        "The question is whether the Tokyo District Court will sentence him to death on Dec. 14 or hand down another sentence such as life imprisonment. A life sentence was previously handed down to a leader of the on-the-ground perpetrators."
+       ]
+      },
+      "ja": {
+       "title": "「ルフィ事件」リーダー格の渡辺被告に検察が死刑求刑",
+       "summary": "フィリピンを拠点とした広域強盗事件「ルフィ事件」のリーダー格、渡辺優樹被告に対し、検察は12月2日に死刑を求刑した。判決は12月14日に言い渡される予定だ。",
+       "body": [
+        "東京地裁の裁判員裁判で12月2日、検察側の論告と弁護側の弁論が行われ、リーダー格の渡辺優樹被告(42)に死刑が求刑されたと伝えられた。被告は強盗致死などの罪で起訴されており、判決は12月14日に予定されている。",
+        "起訴状によると、渡辺被告は2022年10月から2023年1月にかけて4都県で起きた強盗7件に指示役として関与し、このうち東京都狛江市では90歳の女性が暴行を受けて死亡した。2023年にフィリピンから移送された幹部4人のうちの1人だ。この事件は、「闇バイト」の募集で若者を実行役として集めた特殊詐欺グループによる連続強盗として知られる。",
+        "Yahoo!ニュースは今回の求刑を「異例の死刑求刑」として取り上げた。被告は初公判で一部の起訴内容を否認したと熊本日日新聞が伝えた。",
+        "12月14日の東京地裁判決で死刑が言い渡されるのか、無期懲役などほかの刑となるのかが焦点だ。先に実行役のリーダーには無期懲役が言い渡されている。"
+       ]
+      },
+      "zh": {
+       "title": "日本“鲁夫”系列抢劫案主犯渡边被告被检方求处死刑",
+       "summary": "以菲律宾为据点的跨区域抢劫案“鲁夫事件”中，检方12月2日对主犯之一渡边优树被告求处死刑。判决定于12月14日宣布。",
+       "body": [
+        "在东京地方法院的陪审员审判中，12月2日检方发表论告、辩方进行辩论，据报道检方对主犯之一渡边优树（42岁）被告求处死刑。被告因抢劫致死等罪被起诉，判决定于12月14日宣布。",
+        "起诉书显示，渡边被告自2022年10月至2023年1月，以指挥者身份参与了四个都县发生的7起抢劫案，其中东京都狛江市一名90岁女性遭殴打致死。他是2023年从菲律宾被遣返的4名头目之一。该案被称为诈骗集团通过“黑暗兼职”招募年轻人充当实行犯而实施的连环抢劫案。",
+        "雅虎新闻称此次求刑为“罕见的死刑求刑”。《熊本日日新闻》报道称，被告在首次开庭时否认了部分指控。",
+        "关键在于12月14日东京地方法院的判决是判处死刑，还是无期徒刑等其他刑罚。此前，实行犯的头目已被判处无期徒刑。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "nakamori-akina-kouhaku-declined-dec-2-2026",
+     "field": "culture",
+     "scores": [
+      8,
+      5,
+      9,
+      5
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "中森明菜 紅白"
+      },
+      {
+       "p": "tt",
+       "q": "中森明菜 紅白"
+      }
+     ],
+     "source": {
+      "name": "문춘온라인 12/2",
+      "url": "https://news.yahoo.co.jp/articles/ef4564d34bd201e13d0f54ec4bbf8ff5c5480fe7"
+     },
+     "text": {
+      "ko": {
+       "title": "나카모리 아키나, 홍백가합전 출전 정식 사퇴 보도",
+       "summary": "주간 문춘 온라인은 가수 나카모리 아키나(61)가 NHK의 출전 교섭에도 홍백가합전 출전을 정식으로 사퇴했다고 전했다.",
+       "body": []
+      },
+      "en": {
+       "title": "Akina Nakamori Reportedly Formally Declines to Appear on Kohaku Uta Gassen",
+       "summary": "Shukan Bunshun Online reported that singer Akina Nakamori, 61, has formally declined to appear on the Kohaku Uta Gassen despite NHK's approach.",
+       "body": []
+      },
+      "ja": {
+       "title": "中森明菜、紅白歌合戦への出場を正式に辞退と報道",
+       "summary": "週刊文春オンラインは、歌手の中森明菜(61)がNHKの出場交渉にもかかわらず、紅白歌合戦への出場を正式に辞退したと伝えた。",
+       "body": []
+      },
+      "zh": {
+       "title": "中森明菜被曝正式婉拒出演红白歌会",
+       "summary": "《周刊文春》在线版报道称，歌手中森明菜（61岁）在NHK邀约下，仍正式辞退了红白歌会的出演。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "china-pla-east-china-sea-patrol-japan-provocation-dec-2-2026",
+     "field": "politics",
+     "scores": [
+      8,
+      8,
+      9,
+      6
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "東シナ海 中国軍 日本"
+      },
+      {
+       "p": "tt",
+       "q": "東シナ海 中国軍"
+      }
+     ],
+     "source": {
+      "name": "共同通信 12/2",
+      "url": "https://news.yahoo.co.jp/articles/9d7b79e7106956853fed361fe8081d3fa302d1d4"
+     },
+     "text": {
+      "ko": {
+       "title": "중국군, 동중국해 상공 순찰…'일본 도발 대응' 이례적 명시",
+       "summary": "교도통신은 중국군이 동중국해 상공에서 '일본의 도발에 대응'한다며 순찰을 했다고 이례적으로 일본을 지목해 밝혔다고 전했다. 닛케이도 실전을 상정한 순찰이라고 보도했다.",
+       "body": []
+      },
+      "en": {
+       "title": "Chinese Military Patrols Skies Over East China Sea, Unusually Naming 'Response to Japan's Provocation'",
+       "summary": "Kyodo News reported that the Chinese military said it patrolled the skies over the East China Sea to 'respond to Japan's provocation,' unusually naming Japan. Nikkei also reported it was a patrol assuming real combat.",
+       "body": []
+      },
+      "ja": {
+       "title": "中国軍、東シナ海上空で哨戒…「日本の挑発に対処」と異例の名指し",
+       "summary": "共同通信は、中国軍が東シナ海上空で「日本の挑発に対処する」として哨戒を行ったと、異例にも日本を名指しして発表したと伝えた。日本経済新聞も、実戦を想定した哨戒だと報じた。",
+       "body": []
+      },
+      "zh": {
+       "title": "中国军队在东海上空巡逻，罕见点名“应对日方挑衅”",
+       "summary": "共同社报道称，中国军队在东海上空巡逻，并罕见地点名日本，称是“应对日方挑衅”。《日本经济新闻》也报道称，这是一次以实战为设想的巡逻。",
+       "body": []
+      }
+     }
+    }
+   ],
+   "cut": [
+    {
+     "ko": "스피츠 멤버 부상 근황 (4.7)",
+     "en": "Update on Spitz member's injury (4.7)",
+     "ja": "スピッツのメンバー、けがの近況 (4.7)",
+     "zh": "Spitz乐队成员伤情近况 (4.7)"
+    }
+   ]
+  },
+  "china": {
+   "items": [
+    {
+     "id": "kim-jong-un-china-state-visit-dec-2026",
+     "field": "politics",
+     "scores": [
+      9,
+      9,
+      9,
+      7
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "wb",
+       "q": "金正恩 访华"
+      },
+      {
+       "p": "wb",
+       "q": "习近平 金正恩"
+      }
+     ],
+     "source": {
+      "name": "SCMP 12/2",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit"
+     },
+     "text": {
+      "ko": {
+       "title": "시진핑, 김정은 국빈 방중서 당 대 당 관계 강화 다짐",
+       "summary": "SCMP에 따르면 시진핑 주석은 김정은 국무위원장의 역사적 첫 국빈 방중에서 북한과 당 간 관계를 더 긴밀히 하겠다고 밝혔다. 시 주석은 중북 관계가 세계적 불확실성에 맞서는 데 도움이 된다고도 말했다.",
+       "body": []
+      },
+      "en": {
+       "title": "Xi Jinping Pledges Closer Party Ties With North Korea During Kim Jong Un's State Visit",
+       "summary": "According to the SCMP, President Xi Jinping said during Kim Jong Un's historic first state visit that China will bring party-to-party ties with North Korea closer. Xi also said China-North Korea relations help in facing global uncertainty.",
+       "body": []
+      },
+      "ja": {
+       "title": "習近平氏、金正恩氏の国賓訪中で党間関係の強化を約束",
+       "summary": "SCMPによると、習近平国家主席は金正恩国務委員長の歴史的な初の国賓訪中の場で、北朝鮮との党間関係をいっそう緊密にすると表明した。習氏は、中朝関係は世界的な不確実性に立ち向かう助けになるとも述べた。",
+       "body": []
+      },
+      "zh": {
+       "title": "习近平在金正恩国事访问期间表示将加强党际关系",
+       "summary": "据《南华早报》报道，习近平主席在金正恩委员长历史性的首次对华国事访问中表示，将使中朝两党关系更加紧密。习近平还说，中朝关系有助于应对全球不确定性。",
+       "body": []
+      }
+     }
+    },
+    {
+     "id": "china-zhuhai-airshow-stealth-loyal-wingman-drone-dec-2-2026",
+     "field": "tech",
+     "scores": [
+      7,
+      7,
+      9,
+      6
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "wb",
+       "q": "珠海航展 无人机"
+      },
+      {
+       "p": "wb",
+       "q": "忠诚僚机"
+      }
+     ],
+     "source": {
+      "name": "SCMP 12/2",
+      "url": "https://www.scmp.com/news/china/military/article/3376582/china-teases-new-stealth-loyal-wingman-drone-ahead-zhuhai-air-show"
+     },
+     "text": {
+      "ko": {
+       "title": "중국, 주하이 에어쇼 앞두고 신형 스텔스 '충성 윙맨' 무인기 예고",
+       "summary": "SCMP는 중국이 주하이 에어쇼를 앞두고 새로운 스텔스 '충성 윙맨' 무인기를 예고했다고 전했다. 고속 헬리콥터형 무인기도 공개될 예정이다.",
+       "body": []
+      },
+      "en": {
+       "title": "China Teases New Stealth 'Loyal Wingman' Drone Ahead of Zhuhai Air Show",
+       "summary": "The SCMP reported that China is teasing a new stealth 'loyal wingman' drone ahead of the Zhuhai Air Show. A high-speed helicopter-type drone is also set to be unveiled.",
+       "body": []
+      },
+      "ja": {
+       "title": "中国、珠海航空ショーを前に新型ステルス「忠実なウィングマン」無人機を予告",
+       "summary": "SCMPは、中国が珠海航空ショーを前に、新型のステルス「ロイヤル・ウィングマン」無人機を予告したと伝えた。高速ヘリコプター型の無人機も公開される予定だ。",
+       "body": []
+      },
+      "zh": {
+       "title": "珠海航展前夕，中国预告新型隐身“忠诚僚机”无人机",
+       "summary": "《南华早报》报道称，中国在珠海航展前夕预告了新型隐身“忠诚僚机”无人机。高速直升机型无人机也将亮相。",
+       "body": []
+      }
+     }
+    }
+   ],
+   "cut": [
+    {
+     "ko": "중국 핵시계 2대 보유 (4.5)",
+     "en": "China holds two nuclear clocks (4.5)",
+     "ja": "中国、原子時計(核時計)を2台保有 (4.5)",
+     "zh": "中国拥有两台核钟 (4.5)"
+    }
+   ]
+  },
+  "world": {
+   "items": [
+    {
+     "id": "kyiv-daytime-russian-attack-dec-2-2026",
+     "field": "incidents",
+     "scores": [
+      10,
+      9,
+      10,
+      8
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "Kyiv attack"
+      },
+      {
+       "p": "x",
+       "q": "German embassy Kyiv"
+      }
+     ],
+     "source": {
+      "name": "Euronews 12/2",
+      "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"
+     },
+     "text": {
+      "ko": {
+       "title": "러시아, 키이우 공습…8명 사망·27명 부상, 독일대사관 인근 피해",
+       "summary": "12월 2일 러시아의 키이우 공습으로 최소 8명이 숨지고 27명이 다쳤다. 주우크라이나 독일대사관이 경미한 피해를 입었고 인근 오페라극장도 손상됐다.",
+       "body": [
+        "유로뉴스에 따르면 12월 2일 러시아의 공습으로 키이우에서 최소 8명이 숨지고 27명이 다쳤다. 셰우첸키우스키구에 있는 독일대사관은 창문이 깨지는 경미한 피해를 입었고 인근 오페라극장도 손상됐다. 하르키우의 버스터미널과 자포리자의 주거용 건물도 공격받았다.",
+        "전날(화요일) 공격에서는 6명이 숨지고 영국 대사 관저가 드론 파편에 피해를 입었는데, 영국은 의도적 공격이 아니라고 평가했다. 외교 공관 인근 피해가 이어지면서 국제적 관심이 커졌다.",
+        "젤렌스키 대통령은 이번 공격을 \"명백히 의도적이고 뻔뻔하며 비열한 러시아의 테러\"라고 규탄하고 방공망, F-16용 탄약, 요격미사일 증산을 요청했다. 뤼터 나토 사무총장은 우크라이나가 겨울을 날 수 있도록 지원하겠다고 밝혔다.",
+        "러시아의 대규모 공습이 이어지는 가운데 서방의 방공 지원 확대 여부가 관건이다. 루비오 미 국무장관은 전쟁이 다른 나라로 번질 위험을 경고했다고 BBC가 전했다."
+       ]
+      },
+      "en": {
+       "title": "Russian Strike on Kyiv Kills 8, Injures 27, Damaging Area Near German Embassy",
+       "summary": "A Russian attack on Kyiv on Dec. 2 killed at least 8 people and injured 27. The German embassy in Ukraine suffered minor damage and a nearby opera house was also damaged.",
+       "body": [
+        "According to Euronews, a Russian attack on Kyiv on Dec. 2 killed at least 8 people and injured 27. The German embassy in the Shevchenkivskyi district had minor damage including broken windows, and a nearby opera house was also damaged. A bus terminal in Kharkiv and a residential building in Zaporizhzhia were also hit.",
+        "In the previous day's (Tuesday) attack, 6 people were killed and the British ambassador's residence was damaged by drone debris, though Britain judged it was not a deliberate attack. Damage near diplomatic missions has continued, drawing growing international attention.",
+        "President Zelensky condemned the attack as \"obviously deliberate, brazen and vile Russian terror\" and asked for more air defense, F-16 ammunition and interceptor missiles. NATO Secretary General Rutte said the alliance will help Ukraine get through the winter.",
+        "As large-scale Russian strikes continue, the question is whether the West will expand air defense support. The BBC reported that U.S. Secretary of State Rubio warned of the risk of the war spreading to other countries."
+       ]
+      },
+      "ja": {
+       "title": "ロシアがキーウを空爆…8人死亡、27人負傷、ドイツ大使館近くにも被害",
+       "summary": "12月2日のロシアによるキーウ空爆で、少なくとも8人が死亡し27人が負傷した。在ウクライナ・ドイツ大使館が軽微な被害を受け、近くのオペラ劇場も損傷した。",
+       "body": [
+        "ユーロニュースによると、12月2日のロシアの攻撃でキーウでは少なくとも8人が死亡し、27人が負傷した。シェフチェンキウスキー区にあるドイツ大使館は窓が割れるなど軽微な被害を受け、近くのオペラ劇場も損傷した。ハルキウのバスターミナルとザポリージャの住宅も攻撃された。",
+        "前日(火曜日)の攻撃では6人が死亡し、英国大使公邸がドローンの破片で被害を受けたが、英国は意図的な攻撃ではないと評価した。外交公館の近くで被害が相次ぎ、国際的な関心が高まっている。",
+        "ゼレンスキー大統領は今回の攻撃を「明らかに意図的で恥知らずな卑劣なロシアのテロ」と非難し、防空システム、F-16向け弾薬、迎撃ミサイルの増産を求めた。ルッテNATO事務総長は、ウクライナが冬を越せるよう支援すると述べた。",
+        "ロシアの大規模空爆が続くなか、西側の防空支援が拡大されるかが焦点だ。BBCは、ルビオ米国務長官が戦争がほかの国に広がる危険を警告したと伝えた。"
+       ]
+      },
+      "zh": {
+       "title": "俄罗斯空袭基辅致8死27伤，德国使馆附近受损",
+       "summary": "12月2日俄罗斯对基辅发动空袭，至少造成8人死亡、27人受伤。德国驻乌克兰使馆轻微受损，附近的歌剧院也遭到破坏。",
+       "body": [
+        "据欧洲新闻台报道，12月2日俄罗斯的空袭造成基辅至少8人死亡、27人受伤。位于舍甫琴科区的德国使馆窗户破碎，受轻微损害，附近的歌剧院也受损。哈尔科夫的汽车站和扎波罗热的居民楼同样遭到袭击。",
+        "前一天（周二）的袭击造成6人死亡，英国大使官邸被无人机碎片损坏，但英国判断这并非蓄意攻击。外交使团附近接连受损，使国际社会的关注度上升。",
+        "泽连斯基总统谴责此次袭击是“明显蓄意、肆无忌惮、卑劣的俄罗斯恐怖行为”，并要求增产防空系统、F-16弹药和拦截导弹。北约秘书长吕特表示，将帮助乌克兰熬过冬天。",
+        "在俄罗斯大规模空袭持续之际，西方是否扩大防空援助成为关键。据BBC报道，美国国务卿鲁比奥警告称，战争有蔓延到其他国家的风险。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "indonesia-papua-independence-anniversary-unrest-dec-2-2026",
+     "field": "incidents",
+     "scores": [
+      8,
+      7,
+      10,
+      6
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "Papua unrest"
+      },
+      {
+       "p": "x",
+       "q": "Indonesia Papua killed"
+      }
+     ],
+     "source": {
+      "name": "Al Jazeera 12/2",
+      "url": "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest"
+     },
+     "text": {
+      "ko": {
+       "title": "인도네시아 파푸아 독립 기념일 소요…최소 17명 사망",
+       "summary": "알자지라에 따르면 12월 1일 파푸아 독립선언 기념일을 전후한 시위와 소요로 인도네시아 파푸아 지역에서 최소 17명이 숨졌다. 방화와 폭행이 이어졌다.",
+       "body": [
+        "알자지라는 인도네시아 파푸아 지역에서 독립 기념일 소요로 최소 17명이 숨졌다고 보도했다. 파푸아 주도 자야푸라와 중부 파니아이에서 사건이 일어났고, 술라웨시섬 켄다리에서도 1명이 숨지고 22명이 다쳤다.",
+        "1961년 12월 1일 파푸아 독립선언 기념일을 둘러싼 시위가 폭력 사태로 번졌다. 경찰에 따르면 신원 불명의 공격자들이 수요일 0시 직후 건물과 차량에 불을 질렀고 파니아이에서는 상점 약 40곳이 불탔다. 사망자에는 불에 갇힌 민간인, 경찰관 1명, 어린이 6명이 포함된다.",
+        "파푸아 경찰 대변인은 \"폭도가 재산을 파손하고 불을 질렀으며 주민을 폭행해 숨지게 했다\"며 범죄로 수사 중이라고 밝혔다. 서파푸아 민족해방군 대변인은 숨진 이들이 인도네시아 이주민이라며 군사작전에 대한 보복이라고 주장했다.",
+        "인도네시아는 1960년대 파푸아를 병합한 뒤 낮은 강도의 독립 무장 투쟁을 겪고 있다. 수사 결과와 추가 충돌 여부가 앞으로의 관건이다."
+       ]
+      },
+      "en": {
+       "title": "Unrest on Papua Independence Anniversary in Indonesia Leaves at Least 17 Dead",
+       "summary": "According to Al Jazeera, protests and unrest around the Dec. 1 anniversary of Papua's declaration of independence have killed at least 17 people in Indonesia's Papua region. Arson and assaults continued.",
+       "body": [
+        "Al Jazeera reported that at least 17 people were killed in unrest on the independence anniversary in Indonesia's Papua region. Incidents occurred in the provincial capital Jayapura and in Paniai in the central highlands, and in Kendari on Sulawesi one person was killed and 22 were injured.",
+        "Protests around the anniversary of the Dec. 1, 1961, declaration of Papuan independence turned violent. Police said unidentified attackers set buildings and vehicles on fire just after midnight on Wednesday, and about 40 shops burned in Paniai. The dead include civilians trapped in fires, one police officer and six children.",
+        "A Papua police spokesperson said \"rioters damaged property, set fires and beat residents to death,\" and that the incidents are being investigated as crimes. A spokesperson for the West Papua National Liberation Army claimed the dead were Indonesian migrants and said the attacks were retaliation for military operations.",
+        "Indonesia has faced a low-intensity armed independence struggle since annexing Papua in the 1960s. The results of the investigation and whether further clashes occur will be key."
+       ]
+      },
+      "ja": {
+       "title": "インドネシア・パプアで独立記念日に騒乱…少なくとも17人死亡",
+       "summary": "アルジャジーラによると、12月1日のパプア独立宣言記念日前後のデモと騒乱で、インドネシアのパプア地域で少なくとも17人が死亡した。放火や暴行が相次いだ。",
+       "body": [
+        "アルジャジーラは、インドネシアのパプア地域で独立記念日の騒乱により少なくとも17人が死亡したと報じた。事件はパプア州都ジャヤプラと中部のパニアイで起き、スラウェシ島ケンダリでも1人が死亡し22人が負傷した。",
+        "1961年12月1日のパプア独立宣言の記念日をめぐるデモが暴力に発展した。警察によると、身元不明の襲撃者らが水曜日の午前0時過ぎに建物や車両に火を放ち、パニアイでは約40店が焼けた。死者には、火に閉じ込められた民間人、警察官1人、子ども6人が含まれる。",
+        "パプア警察の報道官は「暴徒が財産を壊し、放火し、住民に暴行して死亡させた」と述べ、犯罪として捜査していると明らかにした。西パプア民族解放軍の報道官は、死亡したのはインドネシア人入植者で、軍事作戦への報復だと主張した。",
+        "インドネシアは1960年代にパプアを併合して以来、低強度の独立武装闘争に直面している。捜査の結果と、さらなる衝突があるかが今後の焦点だ。"
+       ]
+      },
+      "zh": {
+       "title": "印尼巴布亚独立纪念日发生骚乱，至少17人死亡",
+       "summary": "据半岛电视台报道，12月1日巴布亚宣布独立纪念日前后的示威和骚乱，已造成印尼巴布亚地区至少17人死亡。纵火和殴打事件接连发生。",
+       "body": [
+        "半岛电视台报道称，印尼巴布亚地区在独立纪念日骚乱中至少有17人死亡。事件发生在巴布亚省会查亚普拉和中部的帕尼艾，苏拉威西岛的肯达里也有1人死亡、22人受伤。",
+        "围绕1961年12月1日巴布亚宣布独立纪念日的示威演变为暴力事件。据警方称，身份不明的袭击者在周三凌晨刚过零点后向建筑和车辆纵火，帕尼艾约有40家商铺被烧毁。死者包括被困火中的平民、1名警察和6名儿童。",
+        "巴布亚警方发言人表示，“暴徒毁坏财物、纵火，并殴打居民致死”，目前正作为刑事案件调查。西巴布亚民族解放军发言人则称，死者是印尼移民，袭击是对军事行动的报复。",
+        "印尼自20世纪60年代吞并巴布亚以来，一直面临低强度的独立武装斗争。调查结果以及是否会发生进一步冲突，将是后续关键。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "eisenkot-coalition-talks-likud-stalling-nov-27-2026",
+     "field": "politics",
+     "scores": [
+      8,
+      8,
+      9,
+      8
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "Eisenkot coalition"
+      },
+      {
+       "p": "x",
+       "q": "Netanyahu protest"
+      }
+     ],
+     "source": {
+      "name": "Al Jazeera 12/2",
+      "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition"
+     },
+     "text": {
+      "ko": {
+       "title": "네타냐후, 아이젠코트 연립 구성에 반대 집회 촉구",
+       "summary": "이스라엘 아이젠코트 전 군 참모총장이 네타냐후 없는 연립정부 구성에 다가서자 네타냐후가 지지자들에게 집회를 촉구했다. 아랍계 정당의 지지 여부가 쟁점이다.",
+       "body": [
+        "알자지라에 따르면 이스라엘 총리 대행 네타냐후는 아이젠코트의 연립정부 구성에 반대하는 집회를 12월 1일 열도록 지지자들에게 촉구했다. 10월 총선 뒤 약 30년 이어진 네타냐후 중심 정치가 흔들리고 있다.",
+        "정부 구성에는 120석 중 61석이 필요하다. 아이젠코트 진영은 48석이고 아랍계 정당(라암 8석, 공동명단 11석) 19석의 지지를 받으면 과반이 된다. 네타냐후 진영은 53석이며 초정통파 정당 13석이 변수다.",
+        "네타냐후는 \"이 광기를 끝내야 한다\"며 '시온주의 통합정부'를 주장했다. 아랍계 의원 오페르 카시프는 네타냐후의 발언이 1995년 라빈 암살 이전의 언어를 닮았다고 경고했다. 아이젠코트 연립은 네타냐후의 사법 개편 일부를 되돌릴 계획이다.",
+        "아이젠코트 측 연립 구성 시한은 12월 6일로 알려져 있다. 네타냐후는 국제형사재판소 체포영장과 국내 부패 재판에도 직면해 있어 구성 결과가 그의 정치적 운명을 좌우할 전망이다."
+       ]
+      },
+      "en": {
+       "title": "Netanyahu Urges Rallies Against Eisenkot's Coalition Bid",
+       "summary": "As former military chief of staff Gadi Eisenkot moves closer to forming a coalition government without Netanyahu, Netanyahu urged supporters to rally. Whether Arab parties will back it is the key question.",
+       "body": [
+        "According to Al Jazeera, Israel's caretaker Prime Minister Benjamin Netanyahu urged supporters to hold rallies on Dec. 1 against Eisenkot's coalition efforts. Politics centered on Netanyahu for about 30 years is wobbling after the October election.",
+        "Forming a government takes 61 of the 120 seats. Eisenkot's bloc has 48 seats, and with the backing of Arab parties' 19 seats (Ra'am 8, Joint List 11) it would reach a majority. Netanyahu's bloc has 53 seats, and the 13 seats of the ultra-Orthodox parties are the wild card.",
+        "Netanyahu said \"this madness must end\" and called for a 'Zionist unity government.' Arab lawmaker Ofer Cassif warned that Netanyahu's remarks resemble the language used before Rabin's assassination in 1995. An Eisenkot coalition plans to reverse parts of Netanyahu's judicial overhaul.",
+        "The deadline for Eisenkot's side to form a coalition is reportedly Dec. 6. Netanyahu also faces an International Criminal Court arrest warrant and a domestic corruption trial, so the outcome is expected to shape his political fate."
+       ]
+      },
+      "ja": {
+       "title": "ネタニヤフ氏、アイゼンコット氏の連立工作に反対する集会を呼びかけ",
+       "summary": "イスラエルのアイゼンコット前軍参謀総長がネタニヤフ氏抜きの連立政権樹立に近づくなか、ネタニヤフ氏は支持者に集会を呼びかけた。アラブ系政党の支持の有無が焦点だ。",
+       "body": [
+        "アルジャジーラによると、イスラエルのネタニヤフ首相代行は12月1日、アイゼンコット氏の連立政権樹立に反対する集会を開くよう支持者に呼びかけた。10月の総選挙後、約30年続いたネタニヤフ氏中心の政治が揺らいでいる。",
+        "政権樹立には120議席中61議席が必要だ。アイゼンコット陣営は48議席で、アラブ系政党(ラアム8議席、統一リスト11議席)の19議席の支持を得れば過半数になる。ネタニヤフ陣営は53議席で、超正統派政党の13議席が鍵を握る。",
+        "ネタニヤフ氏は「この狂気を終わらせなければならない」と述べ、「シオニスト統一政権」を主張した。アラブ系議員のオフェル・カシフ氏は、ネタニヤフ氏の発言は1995年のラビン暗殺前の言葉遣いに似ていると警告した。アイゼンコット連立は、ネタニヤフ氏の司法改革の一部を元に戻す計画だ。",
+        "アイゼンコット陣営の連立樹立期限は12月6日とされる。ネタニヤフ氏は国際刑事裁判所の逮捕状と国内の汚職裁判にも直面しており、結果が同氏の政治的命運を左右するとみられる。"
+       ]
+      },
+      "zh": {
+       "title": "内塔尼亚胡号召集会反对艾森科特组建联合政府",
+       "summary": "以色列前总参谋长艾森科特逐步接近组建没有内塔尼亚胡的联合政府，内塔尼亚胡随即号召支持者举行集会。阿拉伯政党是否支持成为焦点。",
+       "body": [
+        "据半岛电视台报道，以色列看守总理内塔尼亚胡12月1日号召支持者举行集会，反对艾森科特组建联合政府。10月大选后，以内塔尼亚胡为中心持续约30年的政治格局正在动摇。",
+        "组建政府需要120席中的61席。艾森科特阵营有48席，若获得阿拉伯政党19席（拉姆党8席、联合名单11席）的支持即可过半。内塔尼亚胡阵营有53席，极端正统派政党的13席是变数。",
+        "内塔尼亚胡表示“必须结束这种疯狂”，并主张组建“犹太复国主义团结政府”。阿拉伯裔议员奥费尔·卡西夫警告说，内塔尼亚胡的言论类似1995年拉宾遇刺前的语言。艾森科特的联合政府计划撤销内塔尼亚胡司法改革的部分内容。",
+        "据悉，艾森科特一方组建联合政府的期限为12月6日。内塔尼亚胡还面临国际刑事法院的逮捕令和国内的腐败审判，结果预计将左右其政治命运。"
+       ]
+      }
+     }
+    },
+    {
+     "id": "us-trump-iran-no-deal-needed-hormuz-dec-2-2026",
+     "field": "politics",
+     "scores": [
+      9,
+      9,
+      9,
+      8
+     ],
+     "youth": false,
+     "links": [
+      {
+       "p": "x",
+       "q": "Iran Trump deal Hormuz"
+      },
+      {
+       "p": "x",
+       "q": "Strait of Hormuz"
+      }
+     ],
+     "source": {
+      "name": "CBS News 12/2",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+     },
+     "text": {
+      "ko": {
+       "title": "트럼프 \"이란과 합의 더는 필요 없다\"…호르무즈 유조선 피해 주장 이어져",
+       "summary": "트럼프 대통령은 이란전쟁을 끝내려고 합의가 필요하지 않다고 말했다. 이란은 호르무즈에서 24시간 동안 유조선 4척이 기뢰에 닿았다고 주장했고 국제유가는 1.5% 넘게 올랐다.",
+       "body": [
+        "CBS 뉴스에 따르면 트럼프 대통령은 \"더는 합의가 필요하다고 생각하지 않는다\"고 말해 이란과의 평화 협상 추진을 접은 듯한 입장을 보였다. 미 재무부는 '경제적 추방 작전' 100일 동안 이란의 석유 거래가 멈추고 통화 가치가 폭락했다고 밝혔다.",
+        "이란 측은 호르무즈 해협에서 24시간 동안 유조선 4척이 기뢰에 닿았다고 주장했지만 독립적 확인은 제한적이다. 이 영향으로 국제유가가 1.5% 넘게 올랐다.",
+        "이란 의회 의장 갈리바프는 \"페르시아만에서 석유를 수출하지 못한다면 다른 누구도 수출하지 못할 것\"이라고 맞섰고, 이란 최고 사령관은 정제시설이 공격당하면 역내 기반시설을 파괴하겠다고 위협했다. 사우디 주도 연합은 리야드로 향하던 이란 드론을 요격했다고 CBS가 전했다.",
+        "봉쇄와 해협 내 충돌이 이어지는 가운데 협상 없이 군사·경제 압박이 계속될지가 관건이다. 에너지 가격과 해상 보험료 등 시장 영향도 지켜봐야 한다."
+       ]
+      },
+      "en": {
+       "title": "Trump Says 'No Longer Need a Deal' With Iran as Claims of Tanker Hits in Hormuz Continue",
+       "summary": "President Trump said a deal is not needed to end the Iran war. Iran claimed four tankers hit mines in Hormuz within 24 hours, and global oil prices rose more than 1.5%.",
+       "body": [
+        "According to CBS News, President Trump said \"I don't think we need a deal anymore,\" appearing to drop efforts at peace talks with Iran. The U.S. Treasury said that during 100 days of its 'economic exile operation,' Iran's oil trade stalled and its currency collapsed.",
+        "Iran claimed that four tankers struck mines in the Strait of Hormuz within 24 hours, but independent confirmation is limited. Global oil prices rose more than 1.5% as a result.",
+        "Iranian parliament speaker Ghalibaf shot back, \"If we can't export oil from the Persian Gulf, no one else will,\" and Iran's top commander threatened to destroy regional infrastructure if refineries are attacked. CBS reported that a Saudi-led coalition intercepted Iranian drones headed for Riyadh.",
+        "With the blockade and clashes in the strait continuing, the question is whether military and economic pressure will go on without negotiations. Market effects such as energy prices and maritime insurance premiums also bear watching."
+       ]
+      },
+      "ja": {
+       "title": "トランプ氏「イランとの合意はもう必要ない」…ホルムズでのタンカー被害の主張続く",
+       "summary": "トランプ大統領は、イランとの戦争を終わらせるために合意は必要ないと述べた。イランはホルムズ海峡で24時間にタンカー4隻が機雷に触れたと主張し、国際原油価格は1.5%超上昇した。",
+       "body": [
+        "CBSニュースによると、トランプ大統領は「もう合意が必要だとは思わない」と述べ、イランとの和平交渉の推進を取りやめたような姿勢を見せた。米財務省は、「経済的追放作戦」の100日間でイランの石油取引が止まり、通貨価値が急落したと明らかにした。",
+        "イラン側は、ホルムズ海峡で24時間にタンカー4隻が機雷に触れたと主張したが、独立した確認は限られている。この影響で国際原油価格は1.5%超上昇した。",
+        "イラン議会のガリバフ議長は「ペルシャ湾から石油を輸出できないなら、ほかの誰も輸出できない」と反発し、イランの最高司令官は、製油施設が攻撃されれば地域のインフラを破壊すると警告した。CBSは、サウジ主導の有志連合がリヤドに向かうイランのドローンを迎撃したと伝えた。",
+        "封鎖と海峡での衝突が続くなか、交渉なしに軍事・経済的圧力が続くのかが焦点だ。エネルギー価格や海上保険料など、市場への影響も注視が必要だ。"
+       ]
+      },
+      "zh": {
+       "title": "特朗普称“不再需要与伊朗达成协议”，霍尔木兹油轮受损说法不断",
+       "summary": "特朗普总统表示，结束伊朗战争不需要达成协议。伊朗称霍尔木兹海峡24小时内有4艘油轮触雷，国际油价上涨超过1.5%。",
+       "body": [
+        "据CBS新闻报道，特朗普总统表示“我认为不再需要协议”，似乎放弃了推进与伊朗和平谈判的立场。美国财政部称，在“经济放逐行动”的100天里，伊朗的石油交易陷入停滞，货币急剧贬值。",
+        "伊朗方面称，霍尔木兹海峡24小时内有4艘油轮触雷，但独立证实有限。受此影响，国际油价上涨超过1.5%。",
+        "伊朗议会议长卡利巴夫反驳说，“如果波斯湾的石油出口不了，其他任何人也别想出口”，伊朗最高指挥官则威胁称，若炼油设施遭袭，将摧毁地区基础设施。据CBS报道，沙特主导的联军拦截了飞往利雅得的伊朗无人机。",
+        "在封锁和海峡冲突持续之际，没有谈判的军事与经济压力是否会继续成为关键。能源价格和海上保险费等市场影响也值得关注。"
+       ]
+      }
+     }
+    }
+   ],
+   "cut": [
+    {
+     "ko": "영국 로즈뱅크 유전 결정 연기 (4.8)",
+     "en": "UK delays Rosebank oil field decision (4.8)",
+     "ja": "英国、ロスバンク油田の決定を先送り (4.8)",
+     "zh": "英国推迟罗斯班克油田决定 (4.8)"
+    }
+   ]
+  }
+ },
+ "github": {
+  "date": "2026-12-03",
+  "items": [
+   {
+    "repo": "elementalsouls/Claude-BugHunter",
+    "language": "Python",
+    "stars": 32763,
+    "today": 1593,
+    "desc": {
+     "ko": "버그 헌팅과 외부 레드팀 작업을 위한 Claude Code 스킬 묶음. 스킬 85개, 슬래시 명령 16개, 24개 핵심 취약점 유형에서 정리한 공개 보고서 패턴 681개 수록.",
+     "en": "A bundle of Claude Code skills for bug hunting and external red-team work: 85 skills, 16 slash commands, and 681 public report patterns organized across 24 core vulnerability types.",
+     "ja": "バグハンティングと外部レッドチーム作業向けのClaude Codeスキル集。スキル85個、スラッシュコマンド16個、24の主要な脆弱性タイプで整理した公開レポートのパターン681件を収録。",
+     "zh": "面向漏洞赏金和外部红队工作的Claude Code技能包，包含85个技能、16个斜杠命令，以及按24种核心漏洞类型整理的681个公开报告模式。"
+    }
+   },
+   {
+    "repo": "obra/superpowers",
+    "language": "Shell",
+    "stars": 331174,
+    "today": 975,
+    "desc": {
+     "ko": "에이전트형 스킬 프레임워크이자 실제로 작동하는 소프트웨어 개발 방법론.",
+     "en": "An agentic skills framework and a software development methodology that actually works.",
+     "ja": "エージェント型スキルのフレームワークであり、実際に機能するソフトウェア開発手法。",
+     "zh": "一个代理式技能框架，也是一套真正行之有效的软件开发方法论。"
+    }
+   },
+   {
+    "repo": "HKUDS/CLI-Anything",
+    "language": "Python",
+    "stars": 69811,
+    "today": 578,
+    "desc": {
+     "ko": "모든 소프트웨어를 에이전트가 쓸 수 있게 만드는 프로젝트. CLI-Hub 제공.",
+     "en": "A project that makes all software usable by agents. Provides CLI-Hub.",
+     "ja": "あらゆるソフトウェアをエージェントが使えるようにするプロジェクト。CLI-Hubを提供。",
+     "zh": "让所有软件都能被智能体使用的项目，提供CLI-Hub。"
+    }
+   },
+   {
+    "repo": "jingyaogong/minimind",
+    "language": "Python",
+    "stars": 74719,
+    "today": 557,
+    "desc": {
+     "ko": "두 시간 만에 처음부터 64M 규모 대형 언어 모델을 직접 학습시키는 프로젝트.",
+     "en": "A project for training a 64M-parameter large language model from scratch yourself in two hours.",
+     "ja": "2時間でゼロから6400万パラメータ規模の大規模言語モデルを自分で学習させるプロジェクト。",
+     "zh": "在两小时内从零开始亲手训练一个6400万参数规模大语言模型的项目。"
+    }
+   },
+   {
+    "repo": "cursor/plugins",
+    "language": "TypeScript",
+    "stars": 21007,
+    "today": 232,
+    "desc": {
+     "ko": "Cursor 플러그인 규격과 공식 플러그인 모음.",
+     "en": "The Cursor plugin specification and a collection of official plugins.",
+     "ja": "Cursorのプラグイン規格と公式プラグイン集。",
+     "zh": "Cursor插件规范及官方插件合集。"
+    }
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "language": "TypeScript",
+    "stars": 215075,
+    "today": 842,
+    "desc": {
+     "ko": "에이전트를 웹과 방대한 자료 라이브러리 '알렉산드리아'에 연결해 더 똑똑하게 만드는 지식 인프라.",
+     "en": "Knowledge infrastructure that makes agents smarter by connecting them to the web and 'Alexandria,' a vast library of reference material.",
+     "ja": "エージェントをウェブと膨大な資料ライブラリ「アレクサンドリア」につなぎ、より賢くする知識インフラ。",
+     "zh": "将智能体连接到网络和庞大资料库“亚历山大”，让其更聪明的知识基础设施。"
+    }
+   },
+   {
+    "repo": "nginx/nginx",
+    "language": "C",
+    "stars": 34230,
+    "today": 130,
+    "desc": {
+     "ko": "NGINX 오픈소스 공식 저장소.",
+     "en": "The official repository of open-source NGINX.",
+     "ja": "NGINXオープンソースの公式リポジトリ。",
+     "zh": "NGINX开源项目的官方仓库。"
+    }
+   },
+   {
+    "repo": "openvinotoolkit/openvino",
+    "language": "C++",
+    "stars": 13566,
+    "today": 157,
+    "desc": {
+     "ko": "AI 추론을 최적화하고 배포하기 위한 오픈소스 툴킷 OpenVINO.",
+     "en": "OpenVINO, an open-source toolkit for optimizing and deploying AI inference.",
+     "ja": "AI推論を最適化・展開するためのオープンソースツールキット、OpenVINO。",
+     "zh": "用于优化和部署AI推理的开源工具包OpenVINO。"
+    }
+   },
+   {
+    "repo": "cathrynlavery/diagram-design",
+    "language": "HTML",
+    "stars": 77677,
+    "today": 807,
+    "desc": {
+     "ko": "Claude Code, Codex, GitHub Copilot, Cursor 등을 위한 편집용 다이어그램 디자인. 54가지 유형, 독립형 HTML+SVG.",
+     "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor and more. 54 types, standalone HTML+SVG.",
+     "ja": "Claude Code、Codex、GitHub Copilot、Cursorなど向けの編集用ダイアグラムデザイン。54種類、スタンドアロンのHTML+SVG。",
+     "zh": "适用于Claude Code、Codex、GitHub Copilot、Cursor等的编辑级图表设计，共54种类型，独立的HTML+SVG。"
+    }
+   },
+   {
+    "repo": "mvanhorn/last30days-skill",
+    "language": "Python",
+    "stars": 79389,
+    "today": 691,
+    "desc": {
+     "ko": "Reddit, X, YouTube, HN, Polymarket, 웹 전반에서 주제를 조사해 근거 있는 요약을 만드는 AI 에이전트 스킬.",
+     "en": "An AI agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the wider web and produces an evidence-based summary.",
+     "ja": "Reddit、X、YouTube、HN、Polymarket、ウェブ全般でテーマを調べ、根拠のある要約を作るAIエージェントスキル。",
+     "zh": "在Reddit、X、YouTube、HN、Polymarket及整个网络上调研主题并生成有依据摘要的AI智能体技能。"
+    }
+   }
+  ]
+ }
+}

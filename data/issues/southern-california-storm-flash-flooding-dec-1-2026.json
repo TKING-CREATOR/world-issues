@@ -1,15 +1,16 @@
 {
  "first_seen": "2026-12-02T15:27:00+09:00",
  "dates": [
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "item": {
   "id": "southern-california-storm-flash-flooding-dec-1-2026",
   "field": "incidents",
   "scores": [
+   8,
    7,
-   6,
-   10,
+   9,
    5
   ],
   "youth": false,
@@ -20,36 +21,36 @@
    },
    {
     "p": "rd",
-    "q": "California storm flooding rescues"
+    "q": "California storm flooding"
    }
   ],
   "source": {
-   "name": "Guardian 12/1",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california"
+   "name": "NPR 12/2",
+   "url": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm"
   },
   "text": {
    "ko": {
-    "title": "남부 캘리포니아 폭풍·돌발 홍수…노인 1명 실종, 다수 구조",
-    "summary": "강한 폭풍이 남부 캘리포니아를 덮쳐 돌발 홍수가 났습니다. 가디언은 노인 남성 1명이 실종·사망 가능성이 있고 여러 명이 구조됐다고 전했습니다. 벤투라 카운티 사우전드오크스에는 10인치(약 254mm) 넘는 비가 내렸다고 NYT가 보도했습니다.",
+    "title": "남부 캘리포니아 폭풍…돌발 홍수·진흙사태로 피해",
+    "summary": "남부 캘리포니아에 쏟아진 폭우로 돌발 홍수와 진흙사태가 발생했다. NPR과 뉴욕타임스, CBS가 피해 장면을 전하고 있다.",
     "body": []
    },
    "en": {
-    "title": "Powerful Storm Floods Southern California: One Man Missing, Many Rescued",
-    "summary": "A powerful storm hit Southern California and caused flash flooding. The Guardian reported one older man missing and feared dead, with multiple people rescued. The NYT said Thousand Oaks in Ventura County got more than 10 inches of rain.",
+    "title": "Southern California Storm Brings Flash Flooding and Mudslides",
+    "summary": "Heavy rain in Southern California triggered flash flooding and mudslides. NPR, The New York Times and CBS are showing scenes of the damage.",
     "body": []
    },
    "ja": {
-    "title": "南カリフォルニアで猛烈な嵐と鉄砲水、高齢男性1人不明・多数救助",
-    "summary": "強い嵐が南カリフォルニアを襲い、鉄砲水が発生しました。ガーディアンは高齢男性1人が行方不明で死亡の恐れがあり、複数が救助されたと報じ、NYTはベンチュラ郡サウザンドオークスで10インチ(約254mm)超の雨が降ったと伝えました。",
+    "title": "南カリフォルニアで暴風雨…鉄砲水と土砂崩れで被害",
+    "summary": "南カリフォルニアを襲った豪雨で、鉄砲水と土砂崩れが発生した。NPRやニューヨーク・タイムズ、CBSが被害の様子を伝えている。",
     "body": []
    },
    "zh": {
-    "title": "强风暴袭击南加州引发山洪：1名老人失踪，多人获救",
-    "summary": "强风暴袭击南加州并引发山洪。《卫报》报道，一名老年男子失踪、恐已遇难，多人获救；《纽约时报》称文图拉县千橡市降雨超过10英寸（约254毫米）。",
+    "title": "南加州遭暴风雨袭击，山洪和泥石流造成灾情",
+    "summary": "南加州的强降雨引发山洪和泥石流。NPR、《纽约时报》和CBS均在播报受灾情况。",
     "body": []
    }
   }
  },
  "country": "usa",
- "last_updated": "2026-12-02T15:27:00+09:00"
+ "last_updated": "2026-12-03T01:29:00+09:00"
 }

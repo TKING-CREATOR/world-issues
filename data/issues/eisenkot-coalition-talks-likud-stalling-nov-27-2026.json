@@ -5,13 +5,14 @@
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "item": {
   "id": "eisenkot-coalition-talks-likud-stalling-nov-27-2026",
   "field": "politics",
   "scores": [
-   7,
+   8,
    8,
    9,
    8
@@ -20,56 +21,60 @@
   "links": [
    {
     "p": "x",
-    "q": "Eisenkot Netanyahu coalition"
+    "q": "Eisenkot coalition"
+   },
+   {
+    "p": "x",
+    "q": "Netanyahu protest"
    }
   ],
   "source": {
-   "name": "Al Jazeera 11/30",
-   "url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report"
+   "name": "Al Jazeera 12/2",
+   "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition"
   },
   "text": {
    "ko": {
-    "title": "아이젠코트 연립 구성 12월 6일 시한…베네트 UAE 방문 보도",
-    "summary": "가디 아이젠코트가 12월 6일까지 의회 과반을 확보해야 하는 가운데 네타냐후와의 협상은 교착 상태입니다. 나프탈리 베네트가 UAE를 방문했다는 보도도 나왔습니다.",
+    "title": "네타냐후, 아이젠코트 연립 구성에 반대 집회 촉구",
+    "summary": "이스라엘 아이젠코트 전 군 참모총장이 네타냐후 없는 연립정부 구성에 다가서자 네타냐후가 지지자들에게 집회를 촉구했다. 아랍계 정당의 지지 여부가 쟁점이다.",
     "body": [
-     "알자지라에 따르면 야샤르당의 가디 아이젠코트 대표는 12월 6일까지 의회 과반을 확보해야 합니다. 그와 네타냐후 총리 간 최근 회동은 합의 없이 끝났습니다. 아이젠코트는 기존 동맹인 변화 블록을 버리는 대신 리쿠드가 이미 구성된 정부에 합류하자고 제안했습니다.",
-     "걸림돌은 이스라엘 내 팔레스타인계 시민을 대표하는 정당의 포함 여부, 초정통파 정당의 참여, 초정통파 징병 문제, 베네트와 네타냐후의 권력 분담입니다. 이 가운데 징병 문제가 가장 민감한 쟁점으로 꼽힙니다.",
-     "언론 보도에 따르면 '함께' 연합의 베네트 대표는 지난주 UAE를 방문했고, UAE가 네타냐후를 포함한 통합 정부를 지지할 것이라는 인식을 갖고 돌아왔다고 합니다. UAE는 공식 입장을 내지 않았습니다. 베네트는 리쿠드와의 통합 정부를 선호합니다.",
-     "12월 6일 시한까지 아이젠코트가 과반을 확보할 수 있을지가 관건입니다. 초정통파 징병 문제 해소 여부가 협상의 향방을 좌우할 전망입니다."
+     "알자지라에 따르면 이스라엘 총리 대행 네타냐후는 아이젠코트의 연립정부 구성에 반대하는 집회를 12월 1일 열도록 지지자들에게 촉구했다. 10월 총선 뒤 약 30년 이어진 네타냐후 중심 정치가 흔들리고 있다.",
+     "정부 구성에는 120석 중 61석이 필요하다. 아이젠코트 진영은 48석이고 아랍계 정당(라암 8석, 공동명단 11석) 19석의 지지를 받으면 과반이 된다. 네타냐후 진영은 53석이며 초정통파 정당 13석이 변수다.",
+     "네타냐후는 \"이 광기를 끝내야 한다\"며 '시온주의 통합정부'를 주장했다. 아랍계 의원 오페르 카시프는 네타냐후의 발언이 1995년 라빈 암살 이전의 언어를 닮았다고 경고했다. 아이젠코트 연립은 네타냐후의 사법 개편 일부를 되돌릴 계획이다.",
+     "아이젠코트 측 연립 구성 시한은 12월 6일로 알려져 있다. 네타냐후는 국제형사재판소 체포영장과 국내 부패 재판에도 직면해 있어 구성 결과가 그의 정치적 운명을 좌우할 전망이다."
     ]
    },
    "en": {
-    "title": "Eisenkot Faces December 6 Deadline to Form Coalition; Report Says Bennett Visited UAE",
-    "summary": "Gadi Eisenkot must secure a parliamentary majority by December 6, but talks with Netanyahu are deadlocked. Reports also emerged that Naftali Bennett visited the UAE.",
+    "title": "Netanyahu Urges Rallies Against Eisenkot's Coalition Bid",
+    "summary": "As former military chief of staff Gadi Eisenkot moves closer to forming a coalition government without Netanyahu, Netanyahu urged supporters to rally. Whether Arab parties will back it is the key question.",
     "body": [
-     "According to Al Jazeera, Gadi Eisenkot, leader of the Yashar party, must secure a parliamentary majority by December 6. His latest meeting with Prime Minister Netanyahu ended without agreement. Eisenkot proposed abandoning his existing ally, the Change bloc, and instead joining a government that Likud has already formed.",
-     "The sticking points are whether to include parties representing Palestinian citizens of Israel, the participation of ultra-Orthodox parties, the ultra-Orthodox conscription issue, and power-sharing between Bennett and Netanyahu. Of these, conscription is considered the most sensitive.",
-     "According to media reports, Bennett, leader of the “Together” alliance, visited the UAE last week and returned with the impression that the UAE would support a unity government that includes Netanyahu. The UAE has not issued an official position. Bennett prefers a unity government with Likud.",
-     "The key question is whether Eisenkot can secure a majority by the December 6 deadline. Whether the ultra-Orthodox conscription issue is resolved is likely to determine the course of the talks."
+     "According to Al Jazeera, Israel's caretaker Prime Minister Benjamin Netanyahu urged supporters to hold rallies on Dec. 1 against Eisenkot's coalition efforts. Politics centered on Netanyahu for about 30 years is wobbling after the October election.",
+     "Forming a government takes 61 of the 120 seats. Eisenkot's bloc has 48 seats, and with the backing of Arab parties' 19 seats (Ra'am 8, Joint List 11) it would reach a majority. Netanyahu's bloc has 53 seats, and the 13 seats of the ultra-Orthodox parties are the wild card.",
+     "Netanyahu said \"this madness must end\" and called for a 'Zionist unity government.' Arab lawmaker Ofer Cassif warned that Netanyahu's remarks resemble the language used before Rabin's assassination in 1995. An Eisenkot coalition plans to reverse parts of Netanyahu's judicial overhaul.",
+     "The deadline for Eisenkot's side to form a coalition is reportedly Dec. 6. Netanyahu also faces an International Criminal Court arrest warrant and a domestic corruption trial, so the outcome is expected to shape his political fate."
     ]
    },
    "ja": {
-    "title": "アイゼンコット氏の連立協議は12月6日が期限 ベネット氏のUAE訪問報道も",
-    "summary": "ガディ・アイゼンコット氏は12月6日までに議会の過半数を確保しなければなりませんが、ネタニヤフ氏との協議は行き詰まっています。ナフタリ・ベネット氏がUAEを訪れたとの報道も出ました。",
+    "title": "ネタニヤフ氏、アイゼンコット氏の連立工作に反対する集会を呼びかけ",
+    "summary": "イスラエルのアイゼンコット前軍参謀総長がネタニヤフ氏抜きの連立政権樹立に近づくなか、ネタニヤフ氏は支持者に集会を呼びかけた。アラブ系政党の支持の有無が焦点だ。",
     "body": [
-     "アルジャジーラによると、ヤシャル党のガディ・アイゼンコット党首は12月6日までに議会の過半数を確保する必要があります。ネタニヤフ首相との最近の会談は合意なしに終わりました。アイゼンコット氏は、従来の同盟である変化ブロックを捨てる代わりに、リクードがすでに構成した政権に合流しようと提案しました。",
-     "障害となっているのは、イスラエル国内のパレスチナ系市民を代表する政党を含めるか、超正統派政党の参加、超正統派の徴兵問題、ベネット氏とネタニヤフ氏の権力分担です。このうち徴兵問題が最も敏感な争点とされています。",
-     "メディアの報道によると、「ともに」連合のベネット党首は先週UAEを訪れ、UAEがネタニヤフ氏を含む統合政権を支持するだろうという認識を持って帰ってきたといいます。UAEは公式な立場を示していません。ベネット氏はリクードとの統合政権を望んでいます。",
-     "12月6日の期限までにアイゼンコット氏が過半数を確保できるかが焦点です。超正統派の徴兵問題が解消されるかが、協議の行方を左右する見通しです。"
+     "アルジャジーラによると、イスラエルのネタニヤフ首相代行は12月1日、アイゼンコット氏の連立政権樹立に反対する集会を開くよう支持者に呼びかけた。10月の総選挙後、約30年続いたネタニヤフ氏中心の政治が揺らいでいる。",
+     "政権樹立には120議席中61議席が必要だ。アイゼンコット陣営は48議席で、アラブ系政党(ラアム8議席、統一リスト11議席)の19議席の支持を得れば過半数になる。ネタニヤフ陣営は53議席で、超正統派政党の13議席が鍵を握る。",
+     "ネタニヤフ氏は「この狂気を終わらせなければならない」と述べ、「シオニスト統一政権」を主張した。アラブ系議員のオフェル・カシフ氏は、ネタニヤフ氏の発言は1995年のラビン暗殺前の言葉遣いに似ていると警告した。アイゼンコット連立は、ネタニヤフ氏の司法改革の一部を元に戻す計画だ。",
+     "アイゼンコット陣営の連立樹立期限は12月6日とされる。ネタニヤフ氏は国際刑事裁判所の逮捕状と国内の汚職裁判にも直面しており、結果が同氏の政治的命運を左右するとみられる。"
     ]
    },
    "zh": {
-    "title": "艾森科特组阁12月6日截止 传贝内特访问阿联酋",
-    "summary": "加迪·艾森科特(Gadi Eisenkot)必须在12月6日前获得议会多数席位,但与内塔尼亚胡的谈判陷入僵局。另有报道称纳夫塔利·贝内特(Naftali Bennett)访问了阿联酋。",
+    "title": "内塔尼亚胡号召集会反对艾森科特组建联合政府",
+    "summary": "以色列前总参谋长艾森科特逐步接近组建没有内塔尼亚胡的联合政府，内塔尼亚胡随即号召支持者举行集会。阿拉伯政党是否支持成为焦点。",
     "body": [
-     "据半岛电视台报道,亚沙尔党领导人加迪·艾森科特必须在12月6日前获得议会多数席位。他与总理内塔尼亚胡最近的会面未达成协议。艾森科特提议放弃原有盟友“变革阵营”,转而加入利库德集团已组成的政府。",
-     "障碍包括是否纳入代表以色列境内巴勒斯坦裔公民的政党、极端正统派政党的参与、极端正统派兵役问题,以及贝内特与内塔尼亚胡的权力分配。其中兵役问题被认为是最敏感的议题。",
-     "据媒体报道,“共同”联盟领导人贝内特上周访问了阿联酋,回国后认为阿联酋将支持包含内塔尼亚胡在内的联合政府。阿联酋未发表官方立场。贝内特倾向于与利库德组成联合政府。",
-     "关键在于艾森科特能否在12月6日截止前获得多数席位。极端正统派兵役问题能否解决,可能决定谈判走向。"
+     "据半岛电视台报道，以色列看守总理内塔尼亚胡12月1日号召支持者举行集会，反对艾森科特组建联合政府。10月大选后，以内塔尼亚胡为中心持续约30年的政治格局正在动摇。",
+     "组建政府需要120席中的61席。艾森科特阵营有48席，若获得阿拉伯政党19席（拉姆党8席、联合名单11席）的支持即可过半。内塔尼亚胡阵营有53席，极端正统派政党的13席是变数。",
+     "内塔尼亚胡表示“必须结束这种疯狂”，并主张组建“犹太复国主义团结政府”。阿拉伯裔议员奥费尔·卡西夫警告说，内塔尼亚胡的言论类似1995年拉宾遇刺前的语言。艾森科特的联合政府计划撤销内塔尼亚胡司法改革的部分内容。",
+     "据悉，艾森科特一方组建联合政府的期限为12月6日。内塔尼亚胡还面临国际刑事法院的逮捕令和国内的腐败审判，结果预计将左右其政治命运。"
     ]
    }
   }
  },
  "country": "world",
- "last_updated": "2026-12-02T15:27:00+09:00"
+ "last_updated": "2026-12-03T01:29:00+09:00"
 }

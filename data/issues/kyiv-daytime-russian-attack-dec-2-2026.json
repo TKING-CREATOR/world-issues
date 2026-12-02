@@ -1,55 +1,76 @@
 {
  "first_seen": "2026-12-02T15:27:00+09:00",
  "dates": [
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "item": {
   "id": "kyiv-daytime-russian-attack-dec-2-2026",
   "field": "incidents",
   "scores": [
-   8,
-   8,
    10,
-   7
+   9,
+   10,
+   8
   ],
   "youth": false,
   "links": [
    {
     "p": "x",
-    "q": "Kyiv Russian attack"
+    "q": "Kyiv attack"
    },
    {
-    "p": "rd",
-    "q": "Kyiv attack"
+    "p": "x",
+    "q": "German embassy Kyiv"
    }
   ],
   "source": {
-   "name": "BBC 12/2",
-   "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo"
+   "name": "Euronews 12/2",
+   "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"
   },
   "text": {
    "ko": {
-    "title": "러시아, 키이우 대낮 대규모 공습…5명 사망·50여 명 부상",
-    "summary": "BBC는 화요일(12월 1일) 러시아의 대규모 공습으로 우크라이나에서 최소 5명이 숨지고 50명 넘게 다쳤다고 현지 당국 발표를 전했습니다. 요미우리신문은 사상자를 사망 5명·부상 63명으로 보도했고, 영국 대사관저도 피해를 입었다고 전했습니다.",
-    "body": []
+    "title": "러시아, 키이우 공습…8명 사망·27명 부상, 독일대사관 인근 피해",
+    "summary": "12월 2일 러시아의 키이우 공습으로 최소 8명이 숨지고 27명이 다쳤다. 주우크라이나 독일대사관이 경미한 피해를 입었고 인근 오페라극장도 손상됐다.",
+    "body": [
+     "유로뉴스에 따르면 12월 2일 러시아의 공습으로 키이우에서 최소 8명이 숨지고 27명이 다쳤다. 셰우첸키우스키구에 있는 독일대사관은 창문이 깨지는 경미한 피해를 입었고 인근 오페라극장도 손상됐다. 하르키우의 버스터미널과 자포리자의 주거용 건물도 공격받았다.",
+     "전날(화요일) 공격에서는 6명이 숨지고 영국 대사 관저가 드론 파편에 피해를 입었는데, 영국은 의도적 공격이 아니라고 평가했다. 외교 공관 인근 피해가 이어지면서 국제적 관심이 커졌다.",
+     "젤렌스키 대통령은 이번 공격을 \"명백히 의도적이고 뻔뻔하며 비열한 러시아의 테러\"라고 규탄하고 방공망, F-16용 탄약, 요격미사일 증산을 요청했다. 뤼터 나토 사무총장은 우크라이나가 겨울을 날 수 있도록 지원하겠다고 밝혔다.",
+     "러시아의 대규모 공습이 이어지는 가운데 서방의 방공 지원 확대 여부가 관건이다. 루비오 미 국무장관은 전쟁이 다른 나라로 번질 위험을 경고했다고 BBC가 전했다."
+    ]
    },
    "en": {
-    "title": "Deadly Daytime Russian Attack on Kyiv Kills at Least Five, Injures More Than 50",
-    "summary": "BBC reported that at least five people were killed and more than 50 injured in a major Russian attack on Ukraine, citing local authorities. Yomiuri Shimbun put the toll at five dead and 63 injured and said the British ambassador's residence was also damaged.",
-    "body": []
+    "title": "Russian Strike on Kyiv Kills 8, Injures 27, Damaging Area Near German Embassy",
+    "summary": "A Russian attack on Kyiv on Dec. 2 killed at least 8 people and injured 27. The German embassy in Ukraine suffered minor damage and a nearby opera house was also damaged.",
+    "body": [
+     "According to Euronews, a Russian attack on Kyiv on Dec. 2 killed at least 8 people and injured 27. The German embassy in the Shevchenkivskyi district had minor damage including broken windows, and a nearby opera house was also damaged. A bus terminal in Kharkiv and a residential building in Zaporizhzhia were also hit.",
+     "In the previous day's (Tuesday) attack, 6 people were killed and the British ambassador's residence was damaged by drone debris, though Britain judged it was not a deliberate attack. Damage near diplomatic missions has continued, drawing growing international attention.",
+     "President Zelensky condemned the attack as \"obviously deliberate, brazen and vile Russian terror\" and asked for more air defense, F-16 ammunition and interceptor missiles. NATO Secretary General Rutte said the alliance will help Ukraine get through the winter.",
+     "As large-scale Russian strikes continue, the question is whether the West will expand air defense support. The BBC reported that U.S. Secretary of State Rubio warned of the risk of the war spreading to other countries."
+    ]
    },
    "ja": {
-    "title": "ロシアがキーウを昼間に大規模攻撃、5人死亡・50人超負傷",
-    "summary": "BBCは、ロシアの大規模攻撃でウクライナで少なくとも5人が死亡し50人超が負傷したと、地元当局の発表として伝えました。読売新聞は死者5人・負傷者63人とし、英国大使公邸も被害を受けたと報じました。",
-    "body": []
+    "title": "ロシアがキーウを空爆…8人死亡、27人負傷、ドイツ大使館近くにも被害",
+    "summary": "12月2日のロシアによるキーウ空爆で、少なくとも8人が死亡し27人が負傷した。在ウクライナ・ドイツ大使館が軽微な被害を受け、近くのオペラ劇場も損傷した。",
+    "body": [
+     "ユーロニュースによると、12月2日のロシアの攻撃でキーウでは少なくとも8人が死亡し、27人が負傷した。シェフチェンキウスキー区にあるドイツ大使館は窓が割れるなど軽微な被害を受け、近くのオペラ劇場も損傷した。ハルキウのバスターミナルとザポリージャの住宅も攻撃された。",
+     "前日(火曜日)の攻撃では6人が死亡し、英国大使公邸がドローンの破片で被害を受けたが、英国は意図的な攻撃ではないと評価した。外交公館の近くで被害が相次ぎ、国際的な関心が高まっている。",
+     "ゼレンスキー大統領は今回の攻撃を「明らかに意図的で恥知らずな卑劣なロシアのテロ」と非難し、防空システム、F-16向け弾薬、迎撃ミサイルの増産を求めた。ルッテNATO事務総長は、ウクライナが冬を越せるよう支援すると述べた。",
+     "ロシアの大規模空爆が続くなか、西側の防空支援が拡大されるかが焦点だ。BBCは、ルビオ米国務長官が戦争がほかの国に広がる危険を警告したと伝えた。"
+    ]
    },
    "zh": {
-    "title": "俄罗斯白天大规模袭击基辅，至少5人死亡、50多人受伤",
-    "summary": "BBC援引当地官员称，俄罗斯的大规模袭击已造成乌克兰至少5人死亡、50多人受伤。《读卖新闻》报道称死亡5人、受伤63人，英国大使官邸也受损。",
-    "body": []
+    "title": "俄罗斯空袭基辅致8死27伤，德国使馆附近受损",
+    "summary": "12月2日俄罗斯对基辅发动空袭，至少造成8人死亡、27人受伤。德国驻乌克兰使馆轻微受损，附近的歌剧院也遭到破坏。",
+    "body": [
+     "据欧洲新闻台报道，12月2日俄罗斯的空袭造成基辅至少8人死亡、27人受伤。位于舍甫琴科区的德国使馆窗户破碎，受轻微损害，附近的歌剧院也受损。哈尔科夫的汽车站和扎波罗热的居民楼同样遭到袭击。",
+     "前一天（周二）的袭击造成6人死亡，英国大使官邸被无人机碎片损坏，但英国判断这并非蓄意攻击。外交使团附近接连受损，使国际社会的关注度上升。",
+     "泽连斯基总统谴责此次袭击是“明显蓄意、肆无忌惮、卑劣的俄罗斯恐怖行为”，并要求增产防空系统、F-16弹药和拦截导弹。北约秘书长吕特表示，将帮助乌克兰熬过冬天。",
+     "在俄罗斯大规模空袭持续之际，西方是否扩大防空援助成为关键。据BBC报道，美国国务卿鲁比奥警告称，战争有蔓延到其他国家的风险。"
+    ]
    }
   }
  },
  "country": "world",
- "last_updated": "2026-12-02T15:27:00+09:00"
+ "last_updated": "2026-12-03T01:29:00+09:00"
 }

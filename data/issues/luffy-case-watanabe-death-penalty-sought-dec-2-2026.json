@@ -1,16 +1,17 @@
 {
  "first_seen": "2026-12-02T15:27:00+09:00",
  "dates": [
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "item": {
   "id": "luffy-case-watanabe-death-penalty-sought-dec-2-2026",
   "field": "incidents",
   "scores": [
-   8,
-   6,
    9,
-   6
+   8,
+   10,
+   7
   ],
   "youth": false,
   "links": [
@@ -19,37 +20,57 @@
     "q": "ルフィ事件 死刑求刑"
    },
    {
-    "p": "x",
-    "q": "渡辺優樹 求刑"
+    "p": "tt",
+    "q": "ルフィ事件"
    }
   ],
   "source": {
    "name": "Yahoo!ニュース 12/2",
-   "url": "https://news.yahoo.co.jp/pickup/6604787"
+   "url": "https://news.yahoo.co.jp/pickup/6604849?source=rss"
   },
   "text": {
    "ko": {
     "title": "「루피 사건」 리더격 와타나베 피고에 검찰 사형 구형",
-    "summary": "도쿄지방법원에서 열린 재판에서 검찰이 「루피 사건」 리더격 와타나베 유키 피고에게 사형을 구형했다고 TBS 등이 보도했습니다. 도쿄 고마에시에서 90세 여성이 숨진 사건 등 강도치사 혐의입니다.",
-    "body": []
+    "summary": "필리핀을 거점으로 한 광역 강도 사건 '루피 사건'의 리더격 와타나베 유키 피고에게 검찰이 12월 2일 사형을 구형했다. 판결은 12월 14일로 예정돼 있다.",
+    "body": [
+     "도쿄지방법원 재판원 재판에서 12월 2일 검찰의 논고와 변호인 변론이 진행되며 리더격 와타나베 유키(42) 피고에게 사형이 구형된 것으로 전해졌다. 피고는 강도치사 등의 죄로 기소됐고, 판결은 12월 14일로 잡혀 있다.",
+     "기소장에 따르면 와타나베 피고는 2022년 10월부터 2023년 1월 사이 4개 도현에서 일어난 강도 7건에 지시역으로 관여했고, 이 중 도쿄 고마에시에서는 90세 여성이 폭행당해 숨졌다. 필리핀에서 2023년 송환된 간부 4명 중 한 명이다. 이 사건은 '어두운 아르바이트' 모집으로 젊은이를 실행역으로 모은 특수사기 조직의 연쇄 강도로 알려졌다.",
+     "야후 뉴스는 이번 구형을 '이례적인 사형 구형'으로 다뤘다. 피고는 첫 공판에서 일부 혐의를 부인한 것으로 구마니치 신문이 전했다.",
+     "12월 14일 도쿄지방법원 판결에서 사형이 선고될지, 무기징역 등 다른 형이 나올지가 관건이다. 앞서 실행역 리더에게는 무기징역이 선고된 바 있다."
+    ]
    },
    "en": {
-    "title": "Prosecutors Seek Death Penalty for Watanabe, Leader of Japan's \"Luffy\" Robbery Ring",
-    "summary": "At the Tokyo District Court, prosecutors sought the death penalty for Yuki Watanabe, a leader of the \"Luffy\" robbery ring, TBS and others reported. The charges include robbery resulting in death over the killing of a 90-year-old woman in Komae, Tokyo.",
-    "body": []
+    "title": "Prosecutors Seek Death Penalty for Leader Watanabe in Japan's 'Luffy' Robbery Case",
+    "summary": "On Dec. 2, prosecutors sought the death penalty for Yuki Watanabe, a leader in the 'Luffy' wide-area robbery case run from the Philippines. The verdict is scheduled for Dec. 14.",
+    "body": [
+     "At the lay-judge trial in the Tokyo District Court on Dec. 2, prosecutors made their closing arguments and the defense gave its plea, and the death penalty was reportedly sought for Yuki Watanabe, 42, a leader of the group. He is charged with robbery resulting in death and other crimes, and the verdict is set for Dec. 14.",
+     "According to the indictment, Watanabe directed seven robberies in four prefectures between October 2022 and January 2023, including one in Komae, Tokyo, in which a 90-year-old woman was beaten to death. He is one of four senior members sent back from the Philippines in 2023. The case is known as a string of robberies by a fraud ring that recruited young people as perpetrators through 'dark part-time job' ads.",
+     "Yahoo News treated the demand as an 'unusual call for the death penalty.' Kumamoto Nichinichi Shimbun reported that he denied some of the charges at the first hearing.",
+     "The question is whether the Tokyo District Court will sentence him to death on Dec. 14 or hand down another sentence such as life imprisonment. A life sentence was previously handed down to a leader of the on-the-ground perpetrators."
+    ]
    },
    "ja": {
-    "title": "「ルフィ事件」リーダー格の渡辺優樹被告に検察が死刑求刑",
-    "summary": "東京地裁での公判で、検察側が「ルフィ事件」のリーダー格・渡辺優樹被告に死刑を求刑したと、TBSなどが報じました。東京・狛江市で90歳の女性が死亡した事件などの強盗致死罪に問われています。",
-    "body": []
+    "title": "「ルフィ事件」リーダー格の渡辺被告に検察が死刑求刑",
+    "summary": "フィリピンを拠点とした広域強盗事件「ルフィ事件」のリーダー格、渡辺優樹被告に対し、検察は12月2日に死刑を求刑した。判決は12月14日に言い渡される予定だ。",
+    "body": [
+     "東京地裁の裁判員裁判で12月2日、検察側の論告と弁護側の弁論が行われ、リーダー格の渡辺優樹被告(42)に死刑が求刑されたと伝えられた。被告は強盗致死などの罪で起訴されており、判決は12月14日に予定されている。",
+     "起訴状によると、渡辺被告は2022年10月から2023年1月にかけて4都県で起きた強盗7件に指示役として関与し、このうち東京都狛江市では90歳の女性が暴行を受けて死亡した。2023年にフィリピンから移送された幹部4人のうちの1人だ。この事件は、「闇バイト」の募集で若者を実行役として集めた特殊詐欺グループによる連続強盗として知られる。",
+     "Yahoo!ニュースは今回の求刑を「異例の死刑求刑」として取り上げた。被告は初公判で一部の起訴内容を否認したと熊本日日新聞が伝えた。",
+     "12月14日の東京地裁判決で死刑が言い渡されるのか、無期懲役などほかの刑となるのかが焦点だ。先に実行役のリーダーには無期懲役が言い渡されている。"
+    ]
    },
    "zh": {
-    "title": "“路飞”系列抢劫案：检方对头目渡边优树求处死刑",
-    "summary": "据TBS等报道，在东京地方法院的审理中，检方对“路飞”系列抢劫案头目渡边优树求处死刑。他被控东京狛江市一名90岁女性死亡案等强盗致死罪。",
-    "body": []
+    "title": "日本“鲁夫”系列抢劫案主犯渡边被告被检方求处死刑",
+    "summary": "以菲律宾为据点的跨区域抢劫案“鲁夫事件”中，检方12月2日对主犯之一渡边优树被告求处死刑。判决定于12月14日宣布。",
+    "body": [
+     "在东京地方法院的陪审员审判中，12月2日检方发表论告、辩方进行辩论，据报道检方对主犯之一渡边优树（42岁）被告求处死刑。被告因抢劫致死等罪被起诉，判决定于12月14日宣布。",
+     "起诉书显示，渡边被告自2022年10月至2023年1月，以指挥者身份参与了四个都县发生的7起抢劫案，其中东京都狛江市一名90岁女性遭殴打致死。他是2023年从菲律宾被遣返的4名头目之一。该案被称为诈骗集团通过“黑暗兼职”招募年轻人充当实行犯而实施的连环抢劫案。",
+     "雅虎新闻称此次求刑为“罕见的死刑求刑”。《熊本日日新闻》报道称，被告在首次开庭时否认了部分指控。",
+     "关键在于12月14日东京地方法院的判决是判处死刑，还是无期徒刑等其他刑罚。此前，实行犯的头目已被判处无期徒刑。"
+    ]
    }
   }
  },
  "country": "japan",
- "last_updated": "2026-12-02T15:27:00+09:00"
+ "last_updated": "2026-12-03T01:29:00+09:00"
 }
